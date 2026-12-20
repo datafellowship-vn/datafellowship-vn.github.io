@@ -1,0 +1,35 @@
+.theme-toggle {
+  position: absolute;
+  inset-block-start: clamp(1rem, 3vw, 2rem);
+  inset-inline-end: var(--gutter);
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  padding: 0.45rem 0.75rem;
+  color: var(--color-text);
+  background: var(--color-raised);
+  border: 2px solid var(--color-border);
+  box-shadow: 3px 3px 0 var(--color-shadow);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.theme-toggle:hover {
+  background: var(--color-surface);
+}
+
+.theme-toggle-icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+  background: currentColor;
+  clip-path: polygon(0 25%, 25% 25%, 25% 0, 50% 0, 50% 50%, 100% 50%, 100% 75%, 75% 75%, 75% 100%, 25% 100%, 25% 75%, 0 75%);
+}
+
+.theme-toggle[data-rendered-theme="dark"] .theme-toggle-icon {
+  clip-path: polygon(37.5% 0, 62.5% 0, 62.5% 25%, 75% 25%, 75% 37.5%, 100% 37.5%, 100% 62.5%, 75% 62.5%, 75% 75%, 62.5% 75%, 62.5% 100%, 37.5% 100%, 37.5% 75%, 25% 75%, 25% 62.5%, 0 62.5%, 0 37.5%, 25% 37.5%, 25% 25%, 37.5% 25%);
+}

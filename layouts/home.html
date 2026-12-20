@@ -1,0 +1,27 @@
+{{ define "main" }}
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-logo" aria-hidden="true">
+      <img class="hero-logo-light" src="{{ site.Params.brand.light | relURL }}" width="64" height="64" alt="">
+      <img class="hero-logo-dark" src="{{ site.Params.brand.dark | relURL }}" width="64" height="64" alt="">
+    </div>
+    <button class="theme-toggle" type="button" data-theme-toggle hidden>
+      <span class="theme-toggle-icon" aria-hidden="true"></span>
+      <span data-theme-label>Dark mode</span>
+    </button>
+
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <h1 id="hero-title" class="hero-title">Data<br>Engineering<br>Fellowship<br>Vietnam<span class="hero-period">.</span></h1>
+        <p class="hero-teaser">Cooking something big…</p>
+      </div>
+      <div class="hero-art">
+        {{ with resources.Get "images/fellowship-lakeside-16.svg" }}
+          {{ .Content | safeHTML }}
+        {{ end }}
+        {{ with resources.Get "images/fellowship-mobile-lakeside.svg" }}
+          {{ .Content | safeHTML }}
+        {{ end }}
+      </div>
+    </div>
+  </section>
+{{ end }}

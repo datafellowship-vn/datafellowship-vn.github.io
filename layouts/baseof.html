@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{ site.Language.Lang }}">
+<head>
+  {{ partial "metadata.html" . }}
+  <script>
+    try {
+      const theme = localStorage.getItem('fellowship-theme');
+      if (theme === 'light' || theme === 'dark') {
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="color-scheme"]').content = theme;
+      }
+    } catch {}
+  </script>
+  <link rel="preload" href="{{ "fonts/press-start-2p-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  {{ $styles := slice
+    (resources.Get "css/theme.css")
+    (resources.Get "css/base.css")
+    (resources.Get "css/theme-toggle.css")
+    (resources.Get "css/hero.css") }}
+  {{ with $styles | resources.Concat "css/main.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+  {{ end }}
+  {{ with resources.Get "js/theme.js" | minify | fingerprint }}
+    <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+  {{ end }}
+</head>
+<body>
+  <main id="main">
+    {{ block "main" . }}{{ end }}
+  </main>
+</body>
+</html>

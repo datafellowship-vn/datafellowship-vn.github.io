@@ -1,0 +1,14 @@
+baseURL = 'https://datafellowship-vn.github.io/'
+locale = 'en-us'
+title = 'Data Engineering Fellowship Vietnam'
+disableKinds = ['taxonomy', 'term']
+
+[params]
+  description = 'A community-driven initiative empowering aspiring data engineers through structured learning, hands-on projects, and mentorship.'
+
+  [params.brand]
+    light = 'fellowship-favicon-light.svg'
+    dark = 'fellowship-favicon-dark.svg'
+
+  [params.og]
+    tagline = ['Learn together.', 'Build together.', 'Grow together.']

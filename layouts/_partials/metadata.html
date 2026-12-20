@@ -1,0 +1,41 @@
+{{ $title := .Title | default site.Title }}
+{{ $description := .Description | default site.Params.description | plainify }}
+{{ $image := .Params.socialimage | default site.Params.socialimage }}
+{{ $generatedImage := false }}
+{{ if not $image }}
+  {{ $preview := partial "og-image.html" . }}
+  {{ $image = $preview.Permalink }}
+  {{ $generatedImage = true }}
+{{ end }}
+{{ $lightIcon := site.Params.brand.light | relURL }}
+{{ $darkIcon := site.Params.brand.dark | relURL }}
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+<link rel="canonical" href="{{ .Permalink }}">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+
+<meta name="twitter:card" content="{{ if $image }}summary_large_image{{ else }}summary{{ end }}">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $description }}">
+{{ with $image }}
+  <meta property="og:image" content="{{ . | absURL }}">
+  <meta name="twitter:image" content="{{ . | absURL }}">
+{{ end }}
+{{ if $generatedImage }}
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ $title }} — lakeside workshop illustration">
+{{ end }}
+
+<link rel="icon" type="image/svg+xml" href="{{ $lightIcon }}" data-theme-favicon data-light-href="{{ $lightIcon }}" data-dark-href="{{ $darkIcon }}">
+<link rel="icon" type="image/svg+xml" href="{{ $darkIcon }}" media="(prefers-color-scheme: dark)" data-system-dark-favicon>
