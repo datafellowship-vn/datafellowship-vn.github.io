@@ -1,27 +1,122 @@
 {{ define "main" }}
   <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-logo" aria-hidden="true">
-      <img class="hero-logo-light" src="{{ site.Params.brand.light | relURL }}" width="64" height="64" alt="">
-      <img class="hero-logo-dark" src="{{ site.Params.brand.dark | relURL }}" width="64" height="64" alt="">
-    </div>
-    <button class="theme-toggle" type="button" data-theme-toggle hidden>
-      <span class="theme-toggle-icon" aria-hidden="true"></span>
-      <span data-theme-label>Dark mode</span>
-    </button>
-
     <div class="hero-inner">
       <div class="hero-copy">
-        <h1 id="hero-title" class="hero-title">Data<br>Engineering<br>Fellowship<br>Vietnam<span class="hero-period">.</span></h1>
-        <p class="hero-teaser">Cooking something big…</p>
-      </div>
-      <div class="hero-art">
-        {{ with resources.Get "images/fellowship-lakeside-16.svg" }}
-          {{ .Content | safeHTML }}
-        {{ end }}
-        {{ with resources.Get "images/fellowship-mobile-lakeside.svg" }}
-          {{ .Content | safeHTML }}
-        {{ end }}
+        <h1 id="hero-title" class="hero-title">{{ site.Title }}<span class="hero-period">.</span></h1>
+        <p class="hero-tagline">{{ site.Params.tagline }}</p>
       </div>
     </div>
+    {{ partial "home/bamboo-forest.html" . }}
   </section>
+
+  <section class="home-mission" aria-labelledby="mission-title">
+    {{ partial "shared/section-transition.html" . }}
+    <div class="home-section-inner">
+      <h2 id="mission-title" class="home-detail-title">Sứ mệnh</h2>
+      <p>{{ .Params.mission }}</p>
+    </div>
+  </section>
+
+  <section class="home-activities" aria-labelledby="activities-title">
+    {{ partial "shared/section-transition.html" . }}
+    <div class="home-section-inner">
+      <h2 id="activities-title" class="home-detail-title">Hoạt động</h2>
+      <ul role="list">
+        <li>
+          <article class="home-activity">
+            <svg class="home-activity-art" width="80" height="64" viewBox="0 0 40 32"
+              fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+              <path d="M5 8h11v2h4v2h2v-2h3V8h10v18H24v2h-8v-2H5z"/>
+              <path fill="var(--activity-paper)" d="M8 11h8v2h3v12h-3v-2H8zm14 2h3v-2h7v12h-7v2h-3z"/>
+              <path opacity=".65" d="M10 15h6v2h-6zm0 4h6v2h-6zm15-4h5v2h-5zm0 4h5v2h-5z"/>
+            </svg>
+            <h3>Học liệu mở</h3>
+            <p>Xây dựng và chia sẻ học liệu mở.</p>
+          </article>
+        </li>
+        <li>
+          <article class="home-activity home-activity--projects">
+            <svg class="home-activity-art" width="80" height="64" viewBox="0 0 40 32"
+              fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+              <path d="M6 8h12v10H6zm16 0h12v10H22zM9 21h22v6H9zM11 18h3v3h-3zm15 0h3v3h-3z"/>
+              <path fill="var(--activity-paper)" d="M9 11h6v4H9zm16 0h6v4h-6zM12 23h4v2h-4zm7 0h2v2h-2zm5 0h4v2h-4z"/>
+            </svg>
+            <h3>Dự án thực hành</h3>
+            <p>Thực hành kỹ thuật dữ liệu qua các dự án thực tế.</p>
+          </article>
+        </li>
+        <li>
+          <article class="home-activity home-activity--mentorship">
+            <svg class="home-activity-art" width="80" height="64" viewBox="0 0 40 32"
+              fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+              <path opacity=".7" d="M25 10h7v8h-7zm-1 10h9v2h2v5H23v-5h1z"/>
+              <path d="M10 7h9v10h-9zm-2 12h13v2h2v6H6v-6h2z"/>
+              <path fill="var(--activity-paper)" d="M12 12h5v3h-5zm15 2h3v2h-3zM13 20h3v3h-3z"/>
+            </svg>
+            <h3>Hướng dẫn chuyên môn</h3>
+            <p>Kết nối học viên với cố vấn có kinh nghiệm.</p>
+          </article>
+        </li>
+        <li>
+          <article class="home-activity home-activity--collaboration">
+            <svg class="home-activity-art" width="80" height="64" viewBox="0 0 40 32"
+              fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+              <path opacity=".65" d="M9 12h3v6h16v-6h3v9h-9v4h-3v-4H9z"/>
+              <path d="M5 6h10v9H5zm20 0h10v9H25zM15 21h10v8H15z"/>
+              <path fill="var(--activity-paper)" d="M8 9h4v3H8zm20 0h4v3h-4zm-10 15h4v2h-4z"/>
+            </svg>
+            <h3>Học cùng nhau</h3>
+            <p>Hợp tác và chia sẻ kiến thức với bạn học.</p>
+          </article>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="home-mentors" aria-labelledby="mentors-title">
+    {{ partial "shared/section-transition.html" . }}
+    <div class="home-section-inner">
+      <h2 id="mentors-title" class="home-detail-title">Đội ngũ cố vấn</h2>
+      {{ with hugo.Data.mentors }}
+        <ul role="list">
+          {{ range . }}
+            {{ $name := .name }}
+            <li>
+              <article class="home-activity home-mentor">
+                <header class="home-mentor-title-bar">
+                  <p>{{ .role | default "Cố vấn" }}</p>
+                </header>
+                <div class="home-mentor-body">
+                  {{ with .image }}
+                    <img class="home-mentor-portrait" src="{{ . | relURL }}" width="144" height="144" loading="lazy" decoding="async" alt="">
+                  {{ end }}
+                  <h3>{{ $name }}</h3>
+                  {{ with .bio }}<p>{{ . }}</p>{{ end }}
+                  {{ if or .website .github .email }}
+                    <div class="social-links">
+                      {{ with .website }}
+                        {{ partial "shared/social-link.html" (dict "icon" "globe" "href" . "label" (printf "Trang cá nhân của %s" $name)) }}
+                      {{ end }}
+                      {{ with .github }}
+                        {{ partial "shared/social-link.html" (dict "icon" "github" "href" . "label" (printf "%s trên GitHub" $name)) }}
+                      {{ end }}
+                      {{ with .email }}
+                        {{ partial "shared/social-link.html" (dict "icon" "email" "href" (printf "mailto:%s" .) "label" (printf "Gửi thư cho %s" $name)) }}
+                      {{ end }}
+                    </div>
+                  {{ end }}
+                </div>
+              </article>
+            </li>
+          {{ end }}
+        </ul>
+      {{ else }}
+        <p class="home-mentors-empty">Chưa có hồ sơ cố vấn.</p>
+      {{ end }}
+    </div>
+  </section>
+
+  {{ with resources.Get "js/bamboo-forest.js" | js.Build (dict "minify" true) | fingerprint }}
+    <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+  {{ end }}
 {{ end }}

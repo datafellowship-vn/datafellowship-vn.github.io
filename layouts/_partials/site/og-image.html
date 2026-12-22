@@ -1,0 +1,46 @@
+{{ $background := resources.Get "images/fellowship-og-background.png" }}
+{{ $font := resources.Get "fonts/fellowship-og-pixel.ttf" }}
+{{ $title := .Title | default site.Title | upper }}
+{{ $lines := .Params.ogtitlelines | default (findRE "\\S+(?:\\s+\\S+){0,4}" $title) }}
+{{ $subtitle := delimit (.Params.ogtagline | default site.Params.og.tagline) " " | upper }}
+{{ if and .IsPage .Description (not .Params.ogtagline) }}
+  {{ $subtitle = .Description | plainify }}
+{{ end }}
+{{ $filters := slice }}
+
+{{ $longest := 1 }}
+{{ range $lines }}
+  {{ $longest = math.Max $longest (add (strings.RuneCount .) 1) }}
+{{ end }}
+
+{{ $size := int (math.Max 1 (math.Min 68 (div 1450 $longest) (div 148 (len $lines)))) }}
+{{ $lineHeight := add $size (int (math.Round (mul $size 0.107142857))) }}
+{{ $titleTop := sub 136 (div (mul $lineHeight (len $lines)) 2) }}
+{{ $center := div $background.Width 2 }}
+{{ range $index, $line := $lines }}
+  {{ $text := upper $line }}
+  {{ if and (eq $index (sub (len $lines) 1)) (not (strings.HasSuffix $text ".")) }}
+    {{ $text = printf "%s." $text }}
+  {{ end }}
+  {{ $y := add $titleTop (mul $index $lineHeight) }}
+  {{ $filters = $filters | append (images.Text $text (dict "font" $font "size" $size "color" "#1D202C" "x" $center "y" $y "alignx" "center")) }}
+{{ end }}
+
+{{ with $subtitle }}
+  {{ $subtitleLines := slice . }}
+  {{ $words := findRE "\\S+" . }}
+  {{ if and (gt (strings.RuneCount .) 60) (gt (len $words) 1) }}
+    {{ $midpoint := div (add (len $words) 1) 2 }}
+    {{ $subtitleLines = slice (delimit (first $midpoint $words) " ") (delimit (after $midpoint $words) " ") }}
+  {{ end }}
+
+  {{ $subtitleWidth := 1 }}
+  {{ range $subtitleLines }}
+    {{ $subtitleWidth = math.Max $subtitleWidth (strings.RuneCount .) }}
+  {{ end }}
+  {{ $subtitleSize := int (math.Max 1 (math.Min 32 (div 1450 $subtitleWidth) (div 58 (len $subtitleLines)))) }}
+  {{ $subtitleTop := sub 241 (div (mul (add $subtitleSize 2) (len $subtitleLines)) 2) }}
+  {{ $filters = $filters | append (images.Text (delimit $subtitleLines "\n") (dict "font" $font "size" $subtitleSize "color" "#356F62" "x" $center "y" $subtitleTop "alignx" "center")) }}
+{{ end }}
+
+{{ return ($background.Filter $filters) }}

@@ -1,0 +1,16 @@
+<a class="pixel-control" href="{{ .href }}" aria-label="{{ .label }}" title="{{ .label }}">
+  {{ $github := eq .icon "github" }}
+  {{ $size := cond $github 24 20 }}
+  {{ $viewBox := cond $github "0 0 24 24" "0 0 16 16" }}
+  <svg width="{{ $size }}" height="{{ $size }}" viewBox="{{ $viewBox }}" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+    {{ if eq .icon "globe" }}
+      <path fill-rule="evenodd" d="M5 0h6v1h2v2h2v2h1v6h-1v2h-2v2h-2v1H5v-1H3v-2H1v-2H0V5h1V3h2V1h2zM4 3h2v2H5v2H2V5h1V4h1zm4-1h1v2h1v3H7V4h1zm3 1h1v1h1v1h1v2h-2V5h-1zM2 9h3v2h1v2H4v-1H3v-1H2zm5 0h3v3H9v2H8v-2H7zm5 0h2v2h-1v1h-1v1h-1v-2h1z"/>
+    {{ else if $github }}
+      <path d="M9 0H16V1H18V2H20V3H21V5H22V6H23V9H24V16H23V18H22V20H21V21H20V22H18V23H15V18H14V17H15V16H17V15H18V13H19V9H18V5H16V6H7V5H6V10H5V14H6V15H7V16H9V17H10V18H8V19H7V18H6V17H4V18H5V19H6V20H8V21H9V23H6V22H4V21H3V19H2V18H1V15H0V8H1V6H2V4H3V3H5V2H6V1H9z"/>
+    {{ else if eq .icon "email" }}
+      <path fill-rule="evenodd" d="M0 2h16v12H0zm3 2v1h1v1h2v2h4V6h2V5h1V4zm-1 3v5h12V7h-2v2h-2v1H6V9H4V7z"/>
+    {{ else if eq .icon "policies" }}
+      <path fill-rule="evenodd" d="M2 0h8v2h2v2h2v12H2zm2 2v12h8V6H8V2zm1 6h6v1H5zm0 3h6v1H5z"/>
+    {{ end }}
+  </svg>
+</a>

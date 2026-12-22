@@ -1,0 +1,203 @@
+{{ $stalks := slice
+  (dict "x" 26 "y" 304 "height" 190 "width" 12)
+  (dict "x" 66 "y" 300 "height" 250 "width" 16)
+  (dict "x" 108 "y" 292 "height" 224 "width" 14)
+  (dict "x" 154 "y" 302 "height" 202 "width" 12)
+  (dict "x" 204 "y" 286 "height" 260 "width" 16 "flag" true)
+  (dict "x" 252 "y" 298 "height" 234 "width" 16)
+  (dict "x" 300 "y" 302 "height" 204 "width" 14)
+  (dict "x" 346 "y" 294 "height" 248 "width" 16)
+  (dict "x" 392 "y" 306 "height" 192 "width" 12)
+}}
+{{ $distant := slice 5 19 33 48 63 78 93 109 124 139 154 169 185 200 214 230 245 259 274 290 305 320 335 351 365 381 396 411 }}
+{{ $sideStalks := slice 23 78 130 188 245 303 352 398 }}
+{{ $ants := slice
+  (dict "name" "JSON" "x" 34 "y" 347)
+  (dict "name" "CSV" "x" 64 "y" 366)
+  (dict "name" "SQL" "x" 82 "y" 329)
+  (dict "name" "LOG" "x" 139 "y" 343)
+  (dict "name" "XML" "x" 157 "y" 324)
+  (dict "name" "TSV" "x" 192 "y" 363)
+  (dict "name" "YAML" "x" 245 "y" 334)
+  (dict "name" "AVRO" "x" 296 "y" 355)
+  (dict "name" "PARQUET" "x" 320 "y" 328)
+  (dict "name" "TOML" "x" 382 "y" 362)
+}}
+<figure class="bamboo-forest">
+  <div class="bamboo-scene" data-bamboo-scene>
+    <svg xmlns="http://www.w3.org/2000/svg" width="420" height="384" viewBox="0 0 420 384"
+      shape-rendering="crispEdges" role="img" aria-labelledby="bamboo-art-title bamboo-art-description">
+      <title id="bamboo-art-title">Rừng tre với đom đóm và kiến dữ liệu</title>
+      <desc id="bamboo-art-description">Cờ Việt Nam bay trên ngọn tre cao nhất trong màn sương. Những đốm sáng tụ lại thành một mạng lưới rồi tản ra. Khi tương tác với từng chú kiến, bạn sẽ thấy nhãn dữ liệu của nó.</desc>
+      <defs>
+        <linearGradient id="bamboo-depth" x2="0" y2="1">
+          <stop stop-color="var(--bamboo-paper)"/>
+          <stop offset=".65" stop-color="var(--bamboo-mist)"/>
+          <stop offset="1" stop-color="var(--bamboo-hill-back)"/>
+        </linearGradient>
+        <g id="bamboo-spray">
+          <path fill="var(--bamboo-branch)" d="M0 0h12v-4h10v-4h10v-4h8v-4h3v5H33v6H23v5H12v3H0z"/>
+          <path fill="var(--bamboo-leaf)" d="M20-8v-6h4v-6h8v-6h10v-2h12v4h-8v4h-6v4h-8v4zm13-5v-7h7v-5h12v-3h14v4h-7v4h-7v4H42zm-7 7h12v2h10v4h10v4H46V2H37v-4H26zm-9 6h10v5h8v6h9v5h-9v-3h-8V8h-5V4h-5z"/>
+          <path fill="var(--bamboo-leaf-light)" d="M28-14h5v-5h9v-3h7v-3h-9v3h-9v4h-4zm13 4h9v3h9v4h7v4H56v-2h-7v-4h-8zM18 1h9v5h7v4h7v3h-8V9h-8V5h-7z"/>
+        </g>
+        <g id="bamboo-distant-tuft" fill="currentColor">
+          <path d="M0 0h9v-4h6v-5h13v-4h9v4h-9v4h-9v6h12v4H20V2H9v2H0z"/>
+        </g>
+        <g id="bamboo-ant-block">
+          <path class="bamboo-ant-shadow" d="M-6 6H8v3H-6z"/>
+          <path class="bamboo-ant-shell" d="M-7-7H7V7H-7z"/>
+          <path class="bamboo-ant-face" d="M-4-4H4V3H-4z"/>
+        </g>
+
+        <g id="bamboo-landscape">
+          <path fill="url(#bamboo-depth)" d="M0 0h420v384H0z"/>
+          <path fill="var(--bamboo-canopy-far)" d="M0 0h420v103h-16v7h-9V91h-18V81h-24V69h-13v-7h-16V48h-16v6h-13V39h-21V27h-17v11h-24v7h-16v-9h-17V25h-23v12h-14v11h-23v-7h-12v14h-20v10h-16v12H82v-6H72v18H57v15H39v-7H27v17H13v11H0z"/>
+          <path fill="var(--bamboo-canopy-near)" d="M0 0h178v8h-15v7h-19v-5h-13v12h-18v8H95v10H78v9H61v-5H49v15H35v10H21v-5H11v17H0z
+            M281 0h139v78h-10V68h-17V56h-14v6h-13V47h-17V34h-19v5h-13V24h-18V13h-18z"/>
+          <path fill="var(--bamboo-canopy-far)" d="M2 134h12v-4h21v4H24v4H2zm56-22h12v-4h19v4H76v4H58zm56-34h14v-5h18v5h-11v4h-21zm177-27h16v4h12v4h-21v-4h-7zm70 49h15v4h12v4h-20v-4h-7zm30 17h20v4h9v5h-18v-5h-11z"/>
+          <path fill="var(--bamboo-hill-back)" d="M0 174h20v-8h20v-12h25v-11h33v7h25v11h22v13h26v11h38v-8h24v-10h23v-13h24v-12h38v8h31v12h25v12h22v10h24v96H0z"/>
+
+          {{ range $i, $x := $distant }}
+            {{ $top := add 65 (mod (mul $i 43) 111) }}
+            {{ $base := add 252 (mod (mul $i 13) 35) }}
+            {{ $width := add 3 (mod $i 4) }}
+            {{ $branchY := add $top 36 }}
+            <g class="bamboo-distance bamboo-distance--{{ mod $i 3 }}">
+              <path fill="currentColor" d="M{{ $x }} {{ $top }}h{{ $width }}V{{ $base }}h-{{ $width }}z"/>
+              <path stroke="var(--bamboo-hill-back)" stroke-width="2" d="M{{ $x }} {{ add $top 25 }}h{{ $width }}m-{{ $width }} 38h{{ $width }}m-{{ $width }} 38h{{ $width }}"/>
+              {{ if eq (mod $i 2) 0 }}
+                <use href="#bamboo-distant-tuft" x="{{ $x }}" y="{{ $branchY }}"/>
+              {{ else }}
+                <use href="#bamboo-distant-tuft" transform="translate({{ add $x $width }} {{ $branchY }}) scale(-1 1)"/>
+              {{ end }}
+            </g>
+          {{ end }}
+
+          <path fill="var(--bamboo-hill-front)" d="M0 282h23v-6h22v-7h29v-6h35v3h27v6h31v7h33v-6h29v-4h27v-8h41v5h27v7h30v5h35v5h31v101H0z"/>
+          <path fill="var(--bamboo-ground)" d="M0 322h36v-7h49v4h24v-6h32v4h48v-4h51v3h37v-5h32v7h44v-5h35v6h32v65H0z"/>
+          <path fill="var(--bamboo-landline)" opacity=".6" d="M21 329h24v2H21zm82 13h17v2h-17zm-28 20h30v2H75zm60-32h21v2h-21zm80 42h27v2h-27zm76-41h21v2h-21zm62 19h26v2h-26zm24 15h24v2h-24z"/>
+        </g>
+        <pattern id="bamboo-landscape-repeat" patternUnits="userSpaceOnUse" width="840" height="384">
+          <use href="#bamboo-landscape"/>
+          <use href="#bamboo-landscape" transform="translate(840 0) scale(-1 1)"/>
+        </pattern>
+        <g id="bamboo-side-stalk-shapes">
+          {{ range $i, $x := $sideStalks }}
+            {{ $base := add 282 (mod (mul $i 17) 26) }}
+            {{ $height := add 153 (mod (mul $i 29) 76) }}
+            {{ $half := add 4 (mod (mul $i 2) 3) }}
+            <g class="bamboo-stalk--{{ mod $i 3 }}" id="bamboo-side-stalk-{{ $i }}" data-side-stalk data-x="{{ $x }}" data-y="{{ $base }}"
+              data-height="{{ $height }}" data-width="{{ mul $half 2 }}">
+              <path fill="var(--bamboo-shadow)" opacity=".17" d="M-8 0H8v4H3v3h-15V4h4z"/>
+              <path fill="var(--bamboo-stem)" d="M-{{ $half }} 0V-{{ sub $height 6 }}h2v-6h{{ sub (mul $half 2) 4 }}v6h2V0z"/>
+              <path fill="var(--bamboo-stem-light)" d="M-{{ sub $half 2 }}-2v-{{ sub $height 9 }}h2V-2z"/>
+              <path fill="var(--bamboo-stem-shade)" d="M{{ sub $half 2 }}-2v-{{ sub $height 8 }}h2V-2z"/>
+              {{ range $joint := seq 1 5 }}
+                <rect class="bamboo-joint" data-bamboo-joint x="-{{ $half }}" y="-{{ div (mul $height $joint) 4 }}"
+                  width="{{ mul $half 2 }}" height="2"{{ if gt $joint 3 }} display="none"{{ end }}/>
+              {{ end }}
+              {{ if eq (mod $i 2) 0 }}
+                <use href="#bamboo-spray" transform="translate(2 -{{ sub $height 24 }}) scale(.65)"/>
+              {{ else }}
+                <use href="#bamboo-spray" transform="translate(-2 -{{ sub $height 32 }}) scale(-.7 .7)"/>
+              {{ end }}
+            </g>
+          {{ end }}
+        </g>
+        <pattern id="bamboo-side-grove" patternUnits="userSpaceOnUse" width="420" height="384">
+          {{ range $i, $x := $sideStalks }}
+            <use href="#bamboo-side-stalk-{{ $i }}" x="{{ $x }}" y="{{ add 282 (mod (mul $i 17) 26) }}"/>
+          {{ end }}
+        </pattern>
+        <pattern id="bamboo-sky-clouds" patternUnits="userSpaceOnUse" width="620" height="260">
+          <path fill="var(--bamboo-canopy-far)" opacity=".33"
+            d="M27 70h24v-5h30v-5h36v5h20v5h19v5H27zM463 109h18v-5h27v-5h40v5h19v5h26v5H463z
+               M-18 193h54v-5h39v-5h51v5h39v5h24v5H-18zM292 215h25v-5h42v-5h27v5h27v5h34v5H292z"/>
+        </pattern>
+        <linearGradient id="bamboo-landscape-fade" x2="0" y2="16%">
+          <stop stop-color="white" stop-opacity="0"/>
+          <stop offset="1" stop-color="white"/>
+        </linearGradient>
+        <mask id="bamboo-landscape-edge" maskContentUnits="objectBoundingBox" x="0" y="0" width="1" height="1">
+          <rect fill="url(#bamboo-landscape-fade)" width="1" height="1"/>
+        </mask>
+      </defs>
+
+      <g aria-hidden="true">
+        <rect data-bamboo-sky fill="url(#bamboo-sky-clouds)" x="-4200" y="-1300" width="8820" height="1300"/>
+        <rect data-bamboo-landscape fill="url(#bamboo-landscape-repeat)" mask="url(#bamboo-landscape-edge)" x="-4200" width="8820" height="384"/>
+        <path data-side-stalk-fallback fill="url(#bamboo-side-grove)" d="M-4200 0H0v384h-4200zM420 0h4200v384H420z"/>
+      </g>
+
+      <g class="bamboo-shadows" aria-hidden="true">
+        <path data-bamboo-shadow/>
+        <path class="bamboo-shadow-overlap" data-bamboo-overlap/>
+      </g>
+      <g data-side-stalk-layer aria-hidden="true"/>
+
+      {{ range $index, $stalk := $stalks }}
+        {{ $half := div $stalk.width 2 }}
+        {{ $width := $stalk.width }}
+        <g transform="translate({{ $stalk.x }} {{ $stalk.y }})">
+          <path fill="var(--bamboo-landline)" opacity=".4" d="M-12 0h24v2H8v2H-8V2h-4z"/>
+          <g class="bamboo-stalk bamboo-stalk--{{ mod $index 3 }}" data-stalk="{{ $index }}" data-x="{{ $stalk.x }}"
+            data-y="{{ $stalk.y }}" data-width="{{ $width }}" data-height="{{ $stalk.height }}">
+            <path fill="var(--bamboo-stem)" d="M-{{ $half }} 0V-{{ sub $stalk.height 8 }}h2v-8h{{ sub $width 4 }}v8h2V0z"/>
+            <path fill="var(--bamboo-stem-light)" d="M-{{ sub $half 2 }}-2v-{{ sub $stalk.height 12 }}h3V-2z"/>
+            <path fill="var(--bamboo-stem-shade)" d="M{{ sub $half 3 }}-2v-{{ sub $stalk.height 10 }}h3V-2z"/>
+            {{ range $joint := seq 1 7 }}
+              <rect class="bamboo-joint" data-bamboo-joint x="-{{ add $half 1 }}" y="-{{ div (mul $stalk.height $joint) 5 }}"
+                width="{{ add $width 2 }}" height="3"{{ if gt $joint 4 }} display="none"{{ end }}/>
+            {{ end }}
+            {{ if eq (mod $index 2) 0 }}
+              <use data-stalk-branch href="#bamboo-spray" transform="translate({{ $half }} -{{ sub $stalk.height 20 }})"/>
+              <use data-stalk-branch href="#bamboo-spray" transform="translate(-{{ $half }} -{{ sub $stalk.height 78 }}) scale(-1 1)"/>
+            {{ else }}
+              <use data-stalk-branch href="#bamboo-spray" transform="translate(-{{ $half }} -{{ sub $stalk.height 22 }}) scale(-1 1)"/>
+              <use data-stalk-branch href="#bamboo-spray" transform="translate({{ $half }} -{{ sub $stalk.height 88 }})"/>
+            {{ end }}
+            <use data-stalk-branch data-extra-branch href="#bamboo-spray" display="none"
+              transform="translate({{ if mod $index 2 }}-{{ end }}{{ $half }} -{{ div $stalk.height 3 }}) scale({{ if mod $index 2 }}-{{ end }}.8 .8)"/>
+            {{ if $stalk.flag }}
+              <g transform="translate(0 -{{ add $stalk.height 17 }})" data-bamboo-flag aria-hidden="true">
+                <path fill="var(--bamboo-stem-light)" d="M0 0h4v22H0z"/>
+                <g transform="translate(3 1) scale(1.5) translate(-3 -1)">
+                  <path fill="#b63535" d="M3 1h8v20H3z"/>
+                  <g data-flag-fold transform="translate(0 1)">
+                    <path fill="#c53e3c" d="M11 1h16v20H11z"/>
+                    <path fill="#f4cf66" d="M18 4h2v3h1v2h5v2h-2v1h-2v3h1v3h-2v-2h-2v-1h-1v1h-2v2h-2v-3h1v-3h-2v-1h-2V9h6V7h1z"/>
+                  </g>
+                  <path data-flag-fold transform="translate(0 2)" fill="#a92e34" d="M27 1h6v1h2v18h-2v1h-6z"/>
+                </g>
+              </g>
+            {{ end }}
+          </g>
+        </g>
+      {{ end }}
+
+      <g class="bamboo-swarm" aria-hidden="true">
+        <path class="bamboo-swarm-graph" data-swarm-graph opacity="0"/>
+        <g data-swarm-particles></g>
+      </g>
+      <g class="bamboo-data-ants" aria-hidden="true">
+        {{ range $i, $ant := $ants }}
+          <g class="bamboo-data-ant" data-data-ant="{{ $i }}" data-x="{{ $ant.x }}" data-y="{{ $ant.y }}"
+            transform="translate({{ $ant.x }} {{ $ant.y }})">
+            <use href="#bamboo-ant-block"/>
+            <g class="bamboo-ant-identity">
+              {{ $labelWidth := add (mul (len $ant.name) 10) 13 }}
+              {{ $labelLeft := div $labelWidth 2 }}
+              <path class="bamboo-ant-tag" d="M-{{ sub $labelLeft 2 }}-10h{{ sub $labelWidth 4 }}v2h2V8h-2v2h-{{ sub $labelWidth 4 }}V8h-2V-8h2z"/>
+              <text class="bamboo-ant-label" x="0" y="1" text-anchor="middle" dominant-baseline="middle">{{ $ant.name }}</text>
+            </g>
+          </g>
+        {{ end }}
+      </g>
+    </svg>
+    <button type="button" class="bamboo-target" data-gather-swarm
+      aria-label="Tập hợp những đốm sáng" aria-describedby="bamboo-art-description" hidden></button>
+    {{ range $i, $ant := $ants }}
+      <button type="button" class="bamboo-ant-target" data-ant-target="{{ $i }}" aria-label="Xem khối dữ liệu {{ $ant.name }}" aria-pressed="false" hidden></button>
+    {{ end }}
+  </div>
+</figure>

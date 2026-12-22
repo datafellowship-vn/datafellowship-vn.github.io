@@ -1,0 +1,16 @@
+{{ $styles := slice }}
+{{ range resources.Match "fonts/*/*.css" }}
+  {{ $name := strings.TrimPrefix "/" .Name }}
+  {{ $fontURL := printf "../%s/files/" (path.Dir $name) }}
+  {{ $css := replace .Content "./files/" $fontURL }}
+  {{ $styles = $styles | append (resources.FromString (printf "css/%s" $name) $css) }}
+{{ end }}
+
+{{ range resources.Match "fonts/*/files/*.woff2" }}
+  {{ .Publish }}
+{{ end }}
+{{ range resources.Match "fonts/*/LICENSE" }}
+  {{ .Publish }}
+{{ end }}
+
+{{ return $styles }}

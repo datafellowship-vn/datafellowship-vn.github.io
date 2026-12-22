@@ -3,7 +3,7 @@
 {{ $image := .Params.socialimage | default site.Params.socialimage }}
 {{ $generatedImage := false }}
 {{ if not $image }}
-  {{ $preview := partial "og-image.html" . }}
+  {{ $preview := partial "site/og-image.html" . }}
   {{ $image = $preview.Permalink }}
   {{ $generatedImage = true }}
 {{ end }}
@@ -34,7 +34,7 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="{{ $title }} — lakeside workshop illustration">
+  <meta property="og:image:alt" content="{{ $title }} — rừng tre pixel-art với cờ Việt Nam">
 {{ end }}
 
 <link rel="icon" type="image/svg+xml" href="{{ $lightIcon }}" data-theme-favicon data-light-href="{{ $lightIcon }}" data-dark-href="{{ $darkIcon }}">

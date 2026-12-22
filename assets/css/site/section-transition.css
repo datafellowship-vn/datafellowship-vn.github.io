@@ -1,0 +1,10 @@
+.section-transition {
+  --section-transition-blend: color-mix(in oklab, var(--section-transition-from) 43%, var(--section-background));
+
+  /* Overlap the previous section so subpixel rounding cannot leave a seam. */
+  position: relative;
+  inset-block-start: -2px;
+  display: block;
+  inline-size: 100%;
+  block-size: clamp(1.5rem, 3vw, 3rem);
+}

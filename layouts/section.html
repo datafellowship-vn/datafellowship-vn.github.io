@@ -1,0 +1,40 @@
+{{ define "main" }}
+  <section class="site-page site-index" aria-labelledby="page-title">
+    <h1 id="page-title" class="site-page-title">{{ .Title }}</h1>
+    {{ with .Content }}<div class="site-page-prose">{{ . }}</div>{{ end }}
+    {{ with .RegularPages }}
+      <ul class="site-page-list" role="list">
+        {{ range . }}
+          <li{{ with .Params.lang }} lang="{{ . }}"{{ end }}>
+            <svg class="site-notice-pin" width="24" height="24" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+              <path fill="var(--color-muted)" d="M5 9h2v2H6v1H5v1H4v-1H3v-1h1v-1h1z"/>
+              <path fill="var(--p9)" d="M9 1h2v1h1v1h1v1h1v1h1v2h-1v1h-3v4H8v-1H7V9H5V8H4V5h5V4H8V2h1z"/>
+              <path fill="var(--p4)" d="M4 6h1v1h1v1h1v1H5V8H4zm3 3h1v1h1v1h2v1H8v-1H7z"/>
+              <path fill="var(--p14)" d="M10 3h1v1h-1zm1 1h1v1h-1zm1 1h1v1h-1z"/>
+            </svg>
+            {{ if or (eq .Section "announcements") (eq .Section "blog") }}
+              {{ $date := .PublishDate }}
+              {{ if $date.IsZero }}
+                {{ $date = .Date }}
+              {{ end }}
+              {{ if not $date.IsZero }}
+                <time class="site-notice-date" datetime="{{ $date.Format "2006-01-02" }}">{{ $date.Format "02/01/2006" }}</time>
+              {{ end }}
+            {{ end }}
+            <h2>
+              <a href="{{ .RelPermalink }}">
+                {{ .LinkTitle }}
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+                  <path d="M8 2h2v2h2v2h2v4h-2v2h-2v2H8v-4H2V6h6z"/>
+                </svg>
+              </a>
+            </h2>
+            {{ with or .Params.listing_summary .Description }}<p>{{ . }}</p>{{ end }}
+          </li>
+        {{ end }}
+      </ul>
+    {{ else }}
+      {{ with .Params.emptyMessage }}<p class="site-page-empty">{{ . }}</p>{{ end }}
+    {{ end }}
+  </section>
+{{ end }}

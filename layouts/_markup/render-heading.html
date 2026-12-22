@@ -1,0 +1,9 @@
+<h{{ .Level }} id="{{ .Anchor }}" aria-label="{{ .PlainText }}" tabindex="-1"
+  {{- with .Attributes.class }} class="{{ . }}"{{ end }}>
+  {{- .Text -}}
+  <a class="prose-heading-link" href="#{{ .Anchor }}" aria-label="Liên kết đến mục: {{ .PlainText }}">
+    <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+      <path d="M3 4h4v2H3v1H2v2h1v1h4v2H3v-1H2v-1H1V6h1V5h1zM13 4H9v2h4v1h1v2h-1v1H9v2h4v-1h1v-1h1V6h-1V5h-1zM5 7h6v2H5z"/>
+    </svg>
+  </a>
+</h{{ .Level }}>

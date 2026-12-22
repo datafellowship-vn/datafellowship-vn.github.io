@@ -1,0 +1,74 @@
+:root {
+  --font-display: 'Handjet Variable', 'Handjet Variable fallback', sans-serif;
+  --font-body: 'Hanken Grotesk Variable', 'Hanken Grotesk Variable fallback', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono Variable fallback', ui-monospace, monospace;
+  --gutter: clamp(1.25rem, 4.5vw, 4.5rem);
+  --content-width: 72rem;
+  --pixel-border-width: 2px;
+  --pixel-shadow: 3px 3px 0 color-mix(in oklab, var(--color-shadow) 65%, transparent);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-background);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body, h1, p {
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 100svh;
+}
+
+main {
+  flex: 1;
+}
+
+code, kbd, pre, samp {
+  font-family: var(--font-mono);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-text);
+  outline-offset: 4px;
+}
+
+.pixel-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  border: var(--pixel-border-width) solid light-dark(var(--color-accent), var(--color-border));
+  background: var(--color-raised);
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+.pixel-control:hover {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    scroll-behavior: smooth;
+  }
+}

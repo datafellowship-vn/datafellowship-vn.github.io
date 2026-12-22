@@ -1,0 +1,29 @@
+{{- /* Preserve Hugo's embedded link resolution before adding the external-link indicator. */ -}}
+{{- $url := urls.Parse .Destination -}}
+{{- $href := $url.String -}}
+{{- if strings.HasPrefix .Destination "#" -}}
+  {{- $href = printf "%s#%s" .PageInner.RelPermalink $url.EscapedFragment -}}
+{{- else if and $href (not $url.IsAbs) (not (strings.HasPrefix .Destination "//")) -}}
+  {{- $path := strings.TrimPrefix "./" $url.Path -}}
+  {{- with or ($.PageInner.GetPage $path) ($.PageInner.Resources.Get $path) (resources.Get $path) -}}
+    {{- $href = .RelPermalink -}}
+    {{- with $url.RawQuery -}}
+      {{- $href = printf "%s?%s" $href . -}}
+    {{- end -}}
+    {{- with $url.EscapedFragment -}}
+      {{- $href = printf "%s#%s" $href . -}}
+    {{- end -}}
+  {{- end -}}
+{{- else if and $url.IsAbs (not (eq $url.Scheme "javascript" "vbscript" "file" "data")) -}}
+  {{- $href = $href | safeURL -}}
+{{- end -}}
+{{- $external := and $url.Host (ne $url.Host (urls.Parse site.BaseURL).Host) (eq $url.Scheme "" "http" "https") -}}
+<a href="{{ $href }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $external }} class="prose-external-link"{{ end }}>
+  {{- .Text -}}
+  {{- if $external -}}
+    <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <path d="M9 2h5v5m0-5L7 9m7 0v5H2V2h5"/>
+    </svg>
+  {{- end -}}
+</a>
+{{- /* Keep the markup inline with adjacent punctuation. */ -}}

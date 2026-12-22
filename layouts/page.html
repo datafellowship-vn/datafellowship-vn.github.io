@@ -1,0 +1,30 @@
+{{ define "main" }}
+  <article class="site-page site-article" aria-labelledby="page-title"{{ with .Params.lang }} lang="{{ . }}"{{ end }}>
+    <header class="site-article-header">
+      {{ with .Params.publisher }}<p class="site-article-publisher">{{ . }}</p>{{ end }}
+      <h1 id="page-title" class="site-page-title">{{ .Title }}</h1>
+      {{ with .Description }}<p class="site-article-description">{{ . }}</p>{{ end }}
+    </header>
+
+    <div class="site-article-content">
+      {{ if .Params.toc }}
+        <div class="site-article-contents" data-article-toc>
+          <details>
+            <summary>Mục lục</summary>
+            <div class="site-article-contents-scroll">
+              <div class="site-article-contents-body">
+                <svg class="site-article-contents-guide" aria-hidden="true"><path/></svg>
+                {{ .TableOfContents }}
+              </div>
+            </div>
+          </details>
+        </div>
+        {{ with resources.Get "js/article-toc.js" | js.Build (dict "minify" true) | fingerprint }}
+          <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+        {{ end }}
+      {{ end }}
+
+      <div class="site-page-prose">{{ .Content }}</div>
+    </div>
+  </article>
+{{ end }}

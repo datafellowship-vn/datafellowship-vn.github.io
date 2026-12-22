@@ -1,14 +1,25 @@
 baseURL = 'https://datafellowship-vn.github.io/'
-locale = 'en-us'
-title = 'Data Engineering Fellowship Vietnam'
+defaultContentLanguage = 'vi'
+locale = 'vi-VN'
+title = 'Data Fellowship Vietnam'
 disableKinds = ['taxonomy', 'term']
 
 [params]
-  description = 'A community-driven initiative empowering aspiring data engineers through structured learning, hands-on projects, and mentorship.'
+  description = 'Cộng đồng học kỹ thuật dữ liệu qua các khóa học có lộ trình, dự án thực hành và sự hướng dẫn của cố vấn.'
+  tagline = 'Cùng học, cùng làm, cùng tiến bộ.'
 
   [params.brand]
-    light = 'fellowship-favicon-light.svg'
-    dark = 'fellowship-favicon-dark.svg'
+    light = 'def-bamboo-icon.svg'
+    dark = 'def-icon.svg'
 
   [params.og]
-    tagline = ['Learn together.', 'Build together.', 'Grow together.']
+    tagline = ['Cùng học.', 'Cùng làm.', 'Cùng tiến bộ.']
+
+[[module.mounts]]
+  source = 'assets'
+  target = 'assets'
+
+[[module.mounts]]
+  source = 'node_modules/@fontsource-variable'
+  target = 'assets/fonts'
+  files = ['*/index.css', '*/wght-italic.css', '*/files/*-wght-*.woff2', '*/LICENSE']

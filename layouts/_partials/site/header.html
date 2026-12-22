@@ -1,0 +1,24 @@
+<header class="site-header{{ if .IsHome }} site-header--overlay{{ end }}">
+  <a class="site-logo" href="{{ site.Home.RelPermalink }}" aria-label="Trang chủ {{ site.Title }}">
+    <img class="site-logo-light" src="{{ site.Params.brand.light | relURL }}" width="64" height="64" alt="">
+    <img class="site-logo-dark" src="{{ site.Params.brand.dark | relURL }}" width="64" height="64" alt="">
+  </a>
+  <nav class="site-nav" aria-label="Điều hướng chính">
+    <ul role="list">
+      {{ range slice "/announcements" "/blog" "/volunteer" }}
+        {{ with site.GetPage . }}
+          <li>
+            <a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} aria-current="page"{{ else if and .IsSection (eq $.Section .Section) }} aria-current="location"{{ end }}>{{ .LinkTitle }}</a>
+          </li>
+        {{ end }}
+      {{ end }}
+    </ul>
+  </nav>
+  <button class="theme-toggle pixel-control" type="button" data-theme-toggle hidden>
+    <svg class="theme-toggle-icon" width="16" height="16" viewBox="0 0 16 16"
+      fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+      <path class="theme-toggle-sun" d="M6 0h4v4h2v2h4v4h-4v2h-2v4H6v-4H4v-2H0V6h4V4h2z"/>
+      <path class="theme-toggle-moon" d="M0 4h4V0h4v8h8v4h-4v4H4v-4H0z"/>
+    </svg>
+  </button>
+</header>

@@ -1,7 +1,10 @@
+{{- $recruitment := site.GetPage "/announcements/tuyen-sinh-khoa-01-lop-k01-01" -}}
+{{- $showRecruitment := and $recruitment (ne .RelPermalink $recruitment.RelPermalink) -}}
+{{- $recruitmentKey := "fellowship-dismissed-tuyen-sinh-khoa-01" -}}
 <!doctype html>
 <html lang="{{ site.Language.Lang }}">
 <head>
-  {{ partial "metadata.html" . }}
+  {{ partial "site/metadata.html" . }}
   <script>
     try {
       const theme = localStorage.getItem('fellowship-theme');
@@ -9,24 +12,47 @@
         document.documentElement.dataset.theme = theme;
         document.querySelector('meta[name="color-scheme"]').content = theme;
       }
+      {{ if $showRecruitment }}
+        if (localStorage.getItem({{ $recruitmentKey }}) === '1') {
+          document.documentElement.dataset.recruitmentDismissed = '';
+        }
+      {{ end }}
     } catch {}
   </script>
-  <link rel="preload" href="{{ "fonts/press-start-2p-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-  {{ $styles := slice
-    (resources.Get "css/theme.css")
-    (resources.Get "css/base.css")
-    (resources.Get "css/theme-toggle.css")
-    (resources.Get "css/hero.css") }}
-  {{ with $styles | resources.Concat "css/main.css" | minify | fingerprint }}
+  <link rel="preload" href="{{ "fonts/handjet/files/handjet-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  {{ $styles := partialCached "site/font-styles.html" . }}
+  {{ $styles = $styles | append (slice
+    (resources.Get "css/base/theme.css")
+    (resources.Get "css/base/document.css")
+    (resources.Get "css/site/announcement-bar.css")
+    (resources.Get "css/site/header.css")
+    (resources.Get "css/home/hero.css")
+    (resources.Get "css/home/bamboo-forest.css")
+    (resources.Get "css/home/sections.css")
+    (resources.Get "css/site/section-transition.css")
+    (resources.Get "css/site/social-links.css")
+    (resources.Get "css/content/pages.css")
+    (resources.Get "css/site/footer.css")) }}
+  {{ with $styles | resources.Concat "css/main.css" | css.PostCSS | minify | fingerprint }}
     <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
   {{ end }}
-  {{ with resources.Get "js/theme.js" | minify | fingerprint }}
+  {{ with resources.Get "js/site.js" | js.Build (dict "minify" true) | fingerprint }}
     <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
   {{ end }}
 </head>
-<body>
+<body id="top">
+  <div class="site-top">
+    {{ if $showRecruitment }}
+      {{ partial "site/announcement-bar.html" (dict "page" $recruitment "key" $recruitmentKey) }}
+    {{ end }}
+    {{ partial "site/header.html" . }}
+  </div>
   <main id="main">
+    {{ if not .IsHome }}
+      {{ partial "shared/section-transition.html" . }}
+    {{ end }}
     {{ block "main" . }}{{ end }}
   </main>
+  {{ partial "site/footer.html" . }}
 </body>
 </html>

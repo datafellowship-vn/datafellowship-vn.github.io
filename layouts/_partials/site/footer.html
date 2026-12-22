@@ -1,0 +1,25 @@
+<footer class="site-footer">
+  {{ partial "shared/section-transition.html" . }}
+  <div class="site-footer-inner">
+    <div class="site-footer-brand">
+      <p class="site-footer-title">{{ site.Title }}</p>
+      <p>{{ site.Params.tagline }}</p>
+    </div>
+
+    <nav class="social-links" aria-label="Liên kết của chương trình">
+      {{ partial "shared/social-link.html" (dict "icon" "globe" "href" site.Home.RelPermalink "label" "Trang chủ") }}
+      {{ partial "shared/social-link.html" (dict "icon" "github" "href" "https://github.com/datafellowship-vn" "label" (printf "%s trên GitHub" site.Title)) }}
+      {{ partial "shared/social-link.html" (dict "icon" "email" "href" "mailto:datafellowship.vn@gmail.com" "label" "Gửi thư cho chương trình") }}
+      {{ with site.GetPage "/policies" }}
+        {{ partial "shared/social-link.html" (dict "icon" "policies" "href" .RelPermalink "label" .LinkTitle) }}
+      {{ end }}
+    </nav>
+
+    <a class="site-footer-top pixel-control" href="#top">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+        <path d="M7 2h2v2h2v2h2v2h-3v6H6V8H3V6h2V4h2z"/>
+      </svg>
+      Về đầu trang
+    </a>
+  </div>
+</footer>

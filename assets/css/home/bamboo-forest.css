@@ -1,0 +1,161 @@
+.bamboo-forest {
+  --bamboo-paper: var(--color-background);
+  --bamboo-mist: color-mix(in oklab, var(--p10) 30%, var(--bamboo-paper));
+  --bamboo-canopy-far: color-mix(in oklab, var(--p5) 25%, var(--bamboo-paper));
+  --bamboo-canopy-near: color-mix(in oklab, var(--p5) 47%, var(--bamboo-paper));
+  --bamboo-hill-back: color-mix(in oklab, var(--p5) 28%, var(--bamboo-mist));
+  --bamboo-hill-front: color-mix(in srgb, var(--p5) 18%, var(--bamboo-paper));
+  --bamboo-landline: color-mix(in srgb, var(--p5) 56%, var(--bamboo-paper));
+  --bamboo-distance: var(--p5);
+  --bamboo-stem: color-mix(in srgb, var(--p5) 75%, var(--p3));
+  --bamboo-stem-light: color-mix(in srgb, var(--p8) 72%, var(--p10));
+  --bamboo-stem-shade: color-mix(in srgb, var(--p3) 62%, var(--p1));
+  --bamboo-leaf: color-mix(in srgb, var(--p5) 65%, var(--p3));
+  --bamboo-leaf-light: color-mix(in srgb, var(--p8) 76%, var(--p5));
+  --bamboo-line: var(--p15);
+  --bamboo-branch: var(--p4);
+  --bamboo-shadow: light-dark(color-mix(in srgb, var(--p3) 72%, var(--p1)), var(--color-shadow));
+  --bamboo-mote-ink: light-dark(#3c5b42, #ffe0a0);
+  --bamboo-mote-halo: light-dark(transparent, #dbaa59);
+  --bamboo-graph-ink: light-dark(#374a3d, #88a892);
+  container-type: size;
+  display: grid;
+  place-items: end center;
+  min-inline-size: 0;
+  margin: 0;
+}
+
+.bamboo-scene {
+  position: relative;
+  inline-size: min(100%, calc(100cqh * 420 / 384));
+  touch-action: pan-y pinch-zoom;
+}
+
+.bamboo-scene svg {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  overflow: visible;
+}
+
+.bamboo-distance {
+  color: color-mix(in srgb, var(--bamboo-distance) 23%, var(--bamboo-hill-back));
+}
+
+.bamboo-distance--1 {
+  color: color-mix(in srgb, var(--bamboo-distance) 32%, var(--bamboo-hill-back));
+}
+
+.bamboo-distance--2 {
+  color: color-mix(in srgb, var(--bamboo-distance) 42%, var(--bamboo-hill-back));
+}
+
+.bamboo-stalk--1 {
+  --bamboo-stem: color-mix(in srgb, var(--p8) 31%, var(--p5));
+}
+
+.bamboo-stalk--2 {
+  --bamboo-stem: color-mix(in srgb, var(--p3) 63%, var(--p5));
+}
+
+.bamboo-target {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  border: 0;
+  border-radius: 2px;
+  padding: 0;
+  background: transparent;
+  cursor: inherit;
+}
+
+.bamboo-target:focus-visible,
+.bamboo-ant-target:focus-visible {
+  outline: 2px dashed var(--color-accent);
+  outline-offset: -2px;
+}
+
+.bamboo-joint {
+  fill: var(--bamboo-line);
+}
+
+.bamboo-shadows {
+  fill: var(--bamboo-shadow);
+  opacity: .26;
+}
+
+.bamboo-shadow-overlap {
+  opacity: .32;
+}
+
+.bamboo-swarm {
+  pointer-events: none;
+}
+
+.bamboo-swarm-graph {
+  fill: none;
+  stroke: var(--bamboo-graph-ink);
+  stroke-width: 1px;
+}
+
+.bamboo-mote-ink {
+  fill: var(--bamboo-mote-ink);
+}
+
+.bamboo-mote-halo {
+  fill: var(--bamboo-mote-halo);
+}
+
+.bamboo-data-ants {
+  --ant-ink: light-dark(#315546, #233f37);
+  --ant-face: light-dark(#eee0ab, #ddca93);
+  --ant-type: light-dark(#fff5db, #f9edd4);
+  pointer-events: none;
+}
+
+.bamboo-ant-shadow {
+  fill: var(--bamboo-shadow);
+  opacity: .34;
+}
+
+.bamboo-ant-shell,
+.bamboo-ant-tag {
+  fill: var(--ant-ink);
+}
+
+.bamboo-ant-face {
+  fill: var(--ant-face);
+}
+
+.bamboo-ant-identity {
+  visibility: hidden;
+}
+
+.bamboo-data-ant[data-inspected] .bamboo-ant-identity {
+  visibility: visible;
+}
+
+.bamboo-ant-label {
+  fill: var(--ant-type);
+  font: 700 13px/1 var(--font-mono);
+}
+
+.bamboo-ant-target {
+  position: absolute;
+  z-index: 1;
+  inset: 0 auto auto 0;
+  translate: -50% -50%;
+  inline-size: 44px;
+  block-size: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: inherit;
+}
+
+@media (max-width: 35rem) {
+  .bamboo-ant-label {
+    font-size: 16px;
+  }
+}

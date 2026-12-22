@@ -1,0 +1,32 @@
+.site-footer {
+  --section-background: var(--bamboo-ground);
+  --section-transition-from: var(--color-background);
+  background: var(--section-background);
+}
+
+.site-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  column-gap: clamp(1.5rem, 5vw, 4rem);
+  row-gap: 1.5rem;
+  inline-size: min(100%, var(--content-width));
+  margin-inline: auto;
+  padding: clamp(1.75rem, 4vw, 3rem) var(--gutter) clamp(2rem, 5vw, 4rem);
+}
+
+.site-footer-brand {
+  flex: 1 1 17rem;
+}
+
+.site-footer-title {
+  margin-block-end: .5rem;
+  color: var(--color-accent);
+  font: 600 clamp(1.75rem, 1.25rem + 1.5vw, 2.5rem)/1 var(--font-display);
+}
+
+.site-footer-top {
+  gap: .5rem;
+  padding-inline: .75rem;
+  box-shadow: var(--pixel-shadow);
+}

@@ -60,6 +60,18 @@
   initial-value: #1D202C;
 }
 
+@property --color-notice-date {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #E7D9AF;
+}
+
+@property --color-notice-date-text {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #254E4B;
+}
+
 @property --color-shadow {
   syntax: "<color>";
   inherits: true;
@@ -165,6 +177,7 @@
 :root {
   color-scheme: light dark;
 
+  --bamboo-ground: color-mix(in oklab, var(--p8) 18%, var(--color-background));
   --color-background: #F3F0E4;
   --color-surface: #F5E3C4;
   --color-raised: #FFF9EE;
@@ -175,6 +188,8 @@
   --color-accent-text: #F3F0E4;
   --color-highlight: #F1C649;
   --color-highlight-text: #1D202C;
+  --color-notice-date: #E7D9AF;
+  --color-notice-date-text: #254E4B;
   --color-shadow: #1D202C;
   --p0: #F3F0E4;
   --p1: #1D202C;
@@ -198,16 +213,18 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
 
-  --color-background: #171B26;
-  --color-surface: #242A39;
-  --color-raised: #30394B;
-  --color-text: #E9DECB;
-  --color-muted: #B9C4D2;
-  --color-border: #83A5BB;
-  --color-accent: #70A6A6;
+  --color-background: #1B1D23;
+  --color-surface: #21242B;
+  --color-raised: #292C34;
+  --color-text: #F0E6D6;
+  --color-muted: #BEBAB0;
+  --color-border: #777D85;
+  --color-accent: #C1D0A8;
   --color-accent-text: #171B26;
   --color-highlight: #F0C86A;
   --color-highlight-text: #171B26;
+  --color-notice-date: #454E3C;
+  --color-notice-date-text: #F0E6D6;
   --color-shadow: #0B0E17;
   --p0: #171B26;
   --p1: #111520;
@@ -230,16 +247,18 @@
 /* Follow the system preference until a visitor chooses a theme. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
-    --color-background: #171B26;
-    --color-surface: #242A39;
-    --color-raised: #30394B;
-    --color-text: #E9DECB;
-    --color-muted: #B9C4D2;
-    --color-border: #83A5BB;
-    --color-accent: #70A6A6;
+    --color-background: #1B1D23;
+    --color-surface: #21242B;
+    --color-raised: #292C34;
+    --color-text: #F0E6D6;
+    --color-muted: #BEBAB0;
+    --color-border: #777D85;
+    --color-accent: #C1D0A8;
     --color-accent-text: #171B26;
     --color-highlight: #F0C86A;
     --color-highlight-text: #171B26;
+    --color-notice-date: #454E3C;
+    --color-notice-date-text: #F0E6D6;
     --color-shadow: #0B0E17;
     --p0: #171B26;
     --p1: #111520;
@@ -265,7 +284,8 @@
     transition-property:
       --color-background, --color-surface, --color-raised, --color-text,
       --color-muted, --color-border, --color-accent, --color-accent-text,
-      --color-highlight, --color-highlight-text, --color-shadow, --p0,
+      --color-highlight, --color-highlight-text, --color-notice-date,
+      --color-notice-date-text, --color-shadow, --p0,
       --p1, --p2, --p3, --p4,
       --p5, --p6, --p7, --p8,
       --p9, --p10, --p11, --p12,

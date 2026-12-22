@@ -1,0 +1,13 @@
+# Add one list item per mentor. Only name is required.
+# Optional fields: role, bio, image (site-relative path), website, github, email.
+- name: Trần Quốc Khánh
+  role: Nhà sáng lập và cố vấn
+  bio: Nghiên cứu sinh tiến sĩ tại School of Computing, Đại học Quốc gia Singapore.
+  image: images/mentors/khanhtq29vn.jpg
+  website: https://khanhtq29vn.github.io/
+  github: https://github.com/khanhtq29vn
+- name: Lưu Đức Cảnh
+  role: Cố vấn
+  bio: Kỹ sư ngành Khoa học dữ liệu, Trường Đại học Công nghệ Thông tin, Đại học Quốc gia TP.HCM.
+  image: images/mentors/luuduccanh34.jpg
+  github: https://github.com/luuduccanh34

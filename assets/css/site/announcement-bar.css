@@ -1,0 +1,44 @@
+.announcement-bar {
+  display: flex;
+  align-items: center;
+  gap: .625rem;
+  padding: .125rem var(--gutter);
+  background: var(--color-highlight);
+  color: var(--color-highlight-text);
+}
+
+:root[data-recruitment-dismissed] .announcement-bar {
+  display: none;
+}
+
+.announcement-bar a {
+  display: grid;
+  flex: 1;
+  min-block-size: 44px;
+  place-content: center;
+  color: inherit;
+  line-height: 1.35;
+  text-align: center;
+  text-underline-offset: .2em;
+}
+
+.announcement-bar button {
+  display: grid;
+  flex: none;
+  inline-size: 44px;
+  block-size: 44px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+}
+
+.announcement-bar button:hover {
+  background: color-mix(in srgb, currentColor 14%, transparent);
+}
+
+.announcement-bar :focus-visible {
+  outline-color: currentColor;
+  outline-offset: -3px;
+}

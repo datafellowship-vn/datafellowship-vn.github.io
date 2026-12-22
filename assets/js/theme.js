@@ -1,7 +1,6 @@
 const themeRoot = document.documentElement;
 const themeMeta = document.querySelector('meta[name="color-scheme"]');
 const themeButton = document.querySelector('[data-theme-toggle]');
-const themeLabel = themeButton?.querySelector('[data-theme-label]');
 const themeFavicon = document.querySelector('[data-theme-favicon]');
 const systemDarkFavicon = document.querySelector('[data-system-dark-favicon]');
 const systemTheme = matchMedia('(prefers-color-scheme: dark)');
@@ -30,8 +29,7 @@ function applyTheme(theme) {
 
   if (themeButton) {
     themeButton.dataset.renderedTheme = rendered;
-    themeLabel.textContent = rendered === 'dark' ? 'Light mode' : 'Dark mode';
-    themeButton.setAttribute('aria-label', rendered === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+    themeButton.setAttribute('aria-label', rendered === 'dark' ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối');
   }
 }
 

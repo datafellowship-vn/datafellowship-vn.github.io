@@ -3,5 +3,17 @@
 /resources/_gen/
 /.hugo_build.lock
 
-# macOS
+# Node dependencies
+/node_modules/
+npm-debug.log*
+
+# Local environment files
+/.env
+/.env.*
+!/.env.example
+!/.env.sample
+
+# OS metadata and Word lock files
 .DS_Store
+._*
+Thumbs.db
