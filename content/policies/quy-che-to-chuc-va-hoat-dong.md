@@ -117,7 +117,7 @@ b\) Chính sách bảo vệ dữ liệu cá nhân (Văn bản số 02/2027/CS);
 
 c\) Nguyên tắc đóng góp vì cộng đồng (Văn bản số 03/2027/NT);
 
-d\) Chương trình đào tạo (Văn bản số 04/2027/CTĐT);
+d\) [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/) (Văn bản số 04/2027/CTĐT);
 
 đ) Thông báo tuyển sinh của từng Lớp và các thông báo khác.
 
@@ -215,7 +215,7 @@ d\) Thiết lập quan hệ tài chính (như cho vay, vay, góp vốn) hoặc q
 
 ### Điều 11. Hệ thống Khóa học
 
-1.  Chương trình tổ chức các Khóa học theo lộ trình nâng dần chiều sâu chuyên môn. Danh mục Khóa học, mục tiêu và đề cương được công bố tại Chương trình đào tạo trước khi tuyển sinh để Ứng viên lựa chọn phù hợp.
+1.  Chương trình tổ chức các Khóa học theo lộ trình nâng dần chiều sâu chuyên môn. Danh mục Khóa học, mục tiêu và đề cương được công bố tại [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/) trước khi tuyển sinh để Ứng viên lựa chọn phù hợp.
 
 2.  Mỗi Khóa học có thể được tổ chức thành nhiều Lớp. Thời gian, quy mô và hình thức của từng Lớp được công bố trong Thông báo tuyển sinh.
 
@@ -375,7 +375,7 @@ d\) Cung cấp dịch vụ tư vấn tâm lý, pháp lý chuyên nghiệp.
 
 ### Điều 22. Điều kiện hoàn thành
 
-1.  Điều kiện hoàn thành của từng Khóa học được quy định trong Chương trình đào tạo và Sổ tay Học viên, được công bố trước ngày Lớp bắt đầu và không được thay đổi theo hướng bất lợi cho Học viên sau thời điểm đó.
+1.  Điều kiện hoàn thành của từng Khóa học được quy định trong [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/) và Sổ tay Học viên, được công bố trước ngày Lớp bắt đầu và không được thay đổi theo hướng bất lợi cho Học viên sau thời điểm đó.
 
 2.  Điều kiện hoàn thành bao gồm tối thiểu các nội dung sau:
 

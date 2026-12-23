@@ -172,6 +172,7 @@
 }
 
 .home-mentors ul {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
   margin-block-start: clamp(1rem, 2vw, 1.5rem);
 }
 

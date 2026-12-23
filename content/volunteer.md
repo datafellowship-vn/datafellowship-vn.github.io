@@ -36,7 +36,7 @@ c\) công cụ sử dụng, ưu tiên phần mềm mã nguồn mở hoặc miễ
 
 d\) người phụ trách, thời gian và nguồn lực dự kiến.
 
-Ban Điều hành xem xét đề xuất căn cứ vào mục tiêu của Chương trình, chất lượng đề cương và nguồn lực thực hiện, theo Điều 11 Quy chế tổ chức và hoạt động. Đề xuất được chấp thuận sẽ được cùng hoàn thiện đề cương chi tiết, có thể chạy thử, trước khi công bố trong Chương trình đào tạo.
+Ban Điều hành xem xét đề xuất căn cứ vào mục tiêu của Chương trình, chất lượng đề cương và nguồn lực thực hiện, theo Điều 11 Quy chế tổ chức và hoạt động. Đề xuất được chấp thuận sẽ được cùng hoàn thiện đề cương chi tiết, có thể chạy thử, trước khi công bố trong [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/).
 
 ## 3. Nguyên tắc tham gia
 

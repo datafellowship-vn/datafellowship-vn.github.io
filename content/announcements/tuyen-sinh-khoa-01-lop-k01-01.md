@@ -43,7 +43,7 @@ Chương trình hoạt động độc lập, không thuộc và không đại di
 
 | Mục | Nội dung |
 |----|----|
-| Khóa học | Khóa 01: Hệ thống dữ liệu qua góc nhìn Data Engineer. Đề cương chi tiết tại Chương trình đào tạo (Văn bản số [04/2027/CTĐT](https://docs.google.com/document/d/18PzsqOxFfuiRjT05jgiTE6BeO8w3c-r5/edit?usp=share_link&ouid=112341804538702904984&rtpof=true&sd=true)) |
+| Khóa học | Khóa 01: Hệ thống dữ liệu qua góc nhìn Data Engineer. Đề cương chi tiết tại [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/) (Văn bản số 04/2027/CTĐT) |
 | Hình thức | Trực tuyến: buổi sinh hoạt hằng tuần, tự học có hướng dẫn, dự án nhóm 3–4 người, hỏi đáp trên kênh trao đổi của Lớp |
 | Thời gian | Tuần định hướng 15/02 – 21/02/2027; học từ 22/02/2027 đến 23/05/2027, gồm 12 tuần học và 01 tuần nghỉ (26/04 – 02/05/2027) |
 | Buổi sinh hoạt | 19:30–21:30 tối thứ Sáu hằng tuần, giờ Việt Nam. Buổi đầu tiên: 19:30 thứ Sáu, 26/02/2027. Buổi trùng ngày nghỉ lễ được dời sang thời điểm khác |
@@ -209,7 +209,7 @@ Lịch chi tiết từng buổi sinh hoạt và hạn nộp bài trong thời gi
 
 ## 8. Hướng dẫn nộp hồ sơ
 
-Bước 1. Đọc Thông báo này cùng [Quy chế tổ chức và hoạt động](https://docs.google.com/document/d/1yaFkKe6ra-km_s52RLhe9yl_LDv8mm2Y/edit?usp=share_link&ouid=112341804538702904984&rtpof=true&sd=true), [Chính sách bảo vệ dữ liệu cá nhân](https://docs.google.com/document/d/1NoZcxuWcfV4VwUaqcwxzCHKg60ypxTCp/edit?usp=sharing&ouid=112341804538702904984&rtpof=true&sd=true) và [Chương trình đào tạo](https://docs.google.com/document/d/18PzsqOxFfuiRjT05jgiTE6BeO8w3c-r5/edit?usp=share_link&ouid=112341804538702904984&rtpof=true&sd=true).
+Bước 1. Đọc Thông báo này cùng [Quy chế tổ chức và hoạt động](/policies/quy-che-to-chuc-va-hoat-dong/), [Chính sách bảo vệ dữ liệu cá nhân](/policies/chinh-sach-bao-ve-du-lieu-ca-nhan/) và [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/).
 
 Bước 2. Chuẩn bị CV dạng PDF, khuyến nghị không quá 02 trang. Bạn có thể lược bỏ ảnh, ngày sinh, địa chỉ, số điện thoại và điểm trung bình; Chương trình không dùng các thông tin này để đánh giá.
 
@@ -231,7 +231,7 @@ Chương trình không thu học phí và không nhận tiền dưới bất k�
 
 - đóng góp khoảng 8 giờ công sức tình nguyện, như làm Trợ giảng cho Lớp sau.
 
-Cam kết này không được hỏi trong quá trình tuyển chọn và không ảnh hưởng tới kết quả tuyển chọn, đánh giá hay hoàn thành. Chương trình không hỏi số tiền và không nhận chứng từ. Chi tiết tại Nguyên tắc đóng góp vì cộng đồng (Văn bản số [03/2027/NT](https://docs.google.com/document/d/19tPtZyJt5eqew7mh6EM8xAzlTPBp7sWf/edit?usp=share_link&ouid=112341804538702904984&rtpof=true&sd=true)).
+Cam kết này không được hỏi trong quá trình tuyển chọn và không ảnh hưởng tới kết quả tuyển chọn, đánh giá hay hoàn thành. Chương trình không hỏi số tiền và không nhận chứng từ. Chi tiết tại [Nguyên tắc đóng góp vì cộng đồng](/policies/nguyen-tac-dong-gop/) (Văn bản số 03/2027/NT).
 
 ## 10. Dữ liệu cá nhân
 
@@ -313,7 +313,7 @@ Không. Chương trình hoạt động độc lập, do các thành viên Ban Đ
 
 - Thư điện tử: [datafellowship.vn@gmail.com](mailto:datafellowship.vn@gmail.com)
 
-- Trang thông tin chính thức: [https://datafellowship-vn.github.io/](https://datafellowship-vn.github.io/)
+- Trang thông tin chính thức: [https://datafellowship-vn.github.io/](/)
 
 Chúng tôi phản hồi thư trong khoảng 02 ngày làm việc. Chương trình chỉ liên hệ với Ứng viên qua Kênh thông tin chính thức.
 
