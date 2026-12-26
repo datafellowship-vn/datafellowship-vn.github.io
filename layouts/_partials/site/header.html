@@ -4,7 +4,13 @@
     <img class="site-logo-dark" src="{{ site.Params.brand.dark | relURL }}" width="64" height="64" alt="">
   </a>
   <nav class="site-nav" aria-label="Điều hướng chính">
-    <ul role="list">
+    <button type="button" class="nav-toggle pixel-control" popovertarget="site-links"
+      aria-controls="site-links" aria-label="Trình đơn" title="Trình đơn" hidden>
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+        <path d="M1 3h18v2H1zM1 9h18v2H1zM1 15h18v2H1z"/>
+      </svg>
+    </button>
+    <ul role="list" id="site-links">
       {{ range slice "/announcements" "/courses" "/blog" "/volunteer" }}
         {{ with site.GetPage . }}
           <li>

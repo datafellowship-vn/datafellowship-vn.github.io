@@ -48,13 +48,14 @@
   {{ end }}
 </head>
 <body id="top">
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
   <div class="site-top">
     {{ if $showRecruitment }}
       {{ partial "site/announcement-bar.html" (dict "page" $recruitment "key" $recruitmentKey) }}
     {{ end }}
     {{ partial "site/header.html" . }}
   </div>
-  <main id="main">
+  <main id="main" tabindex="-1">
     {{ if not .IsHome }}
       {{ partial "shared/section-transition.html" . }}
     {{ end }}

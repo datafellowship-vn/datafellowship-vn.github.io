@@ -2,6 +2,19 @@
   --site-header-background: light-dark(var(--color-raised), var(--color-surface));
 }
 
+.skip-link {
+  position: fixed;
+  inset: .5rem auto auto .5rem;
+  z-index: 3;
+  padding: .5rem 1rem;
+  background: var(--color-raised);
+  color: var(--color-text);
+}
+
+.skip-link:not(:focus) {
+  transform: translateY(calc(-100% - 1rem));
+}
+
 .site-top {
   position: relative;
 }
@@ -10,7 +23,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  gap: .5rem;
+  gap: .625rem;
   padding: clamp(1rem, 3vw, 2rem) var(--gutter);
 }
 
@@ -108,7 +121,7 @@
   justify-self: end;
 }
 
-.site-controls button {
+.site-controls button, .nav-toggle {
   padding: 0;
   box-shadow: var(--pixel-shadow);
 }
@@ -122,24 +135,54 @@
   display: inline;
 }
 
-@media (max-width: 24rem) {
-  .site-header {
-    --nav-area: 2 / 1 / 3 / -1;
-    --controls-area: 1 / 2 / 2 / -1;
+@media (max-width: 35rem) {
+  .site-nav:has(.nav-toggle[hidden]) {
+    grid-area: 2 / 1 / 3 / -1;
   }
 }
 
-@media (max-width: 35rem) {
-  .site-header--overlay {
-    --nav-area: 2 / 1 / 3 / -1;
-    --controls-area: 1 / 2 / 2 / -1;
+.site-header:has(.nav-toggle:not([hidden])) {
+  grid-template-columns: 1fr auto auto;
+}
+
+.site-nav ul.measuring {
+  position: fixed;
+  display: flex;
+  inline-size: max-content;
+  max-inline-size: none;
+  border: 0;
+  flex-wrap: nowrap;
+}
+
+.site-nav ul[popover]:not(.measuring) {
+  &:not(:popover-open) {
+    display: none;
   }
 
-  .site-nav {
-    grid-area: var(--nav-area, auto);
+  &:popover-open {
+    position: fixed;
+    inset: auto var(--gutter) auto auto;
+    inline-size: min(14rem, 90vw);
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: start;
+    overflow-y: auto;
+    padding: .25rem;
+    border: var(--pixel-border-width) solid var(--color-accent);
+    background: var(--color-raised);
+    box-shadow: var(--pixel-shadow);
+    color: var(--color-text);
   }
 
-  .site-controls {
-    grid-area: var(--controls-area, auto);
+  & a {
+    display: flex;
+    padding-inline: 1rem;
+    font-size: 1.375rem;
+    outline-offset: -3px;
+  }
+
+  & a:is(:hover, :focus-visible, [aria-current]) {
+    background: var(--color-surface);
   }
 }

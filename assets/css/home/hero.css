@@ -63,6 +63,14 @@
 
 @media (max-width: 35rem) {
   .hero-inner {
-    padding-block-start: clamp(8rem, 18svh, 10rem);
+    padding-block-start: clamp(8rem, 15svh, 8.75rem);
+  }
+
+  body:has(.nav-toggle:not([hidden])) .hero-inner {
+    padding-block-start: clamp(6rem, 12svh, 7rem);
+  }
+
+  .hero-title {
+    font-size: clamp(2rem, 10.7vw, 3.375rem);
   }
 }

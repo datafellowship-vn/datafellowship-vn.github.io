@@ -423,12 +423,12 @@ export function forestEvents(scene, motion, ground) {
   }
 
   function launch(px) {
-    const { margin, titleY, scale, twoRows, headerX, headerY } = fireworkSky;
+    const { margin, titleY, scale, compact, headerX, headerY, headerGap } = fireworkSky;
     const side = px < center ? -1 : 1;
-    if (twoRows) {
-      // On phones the space between the logo and controls sits above the navigation.
-      burst(headerX + side * 24 / scale, headerY - 5 / scale);
-      bursts.at(-1).radius = 26 / scale;
+    if (compact) {
+      const radius = Math.min(26 / scale, headerGap * .22);
+      burst(headerX + side * radius * .9, headerY - 5 / scale);
+      bursts.at(-1).radius = radius;
     } else {
       const radius = Math.min(62, margin * .41);
       const inset = clamp(Math.min(px - left, right - px), radius + 5, margin - radius - 5);

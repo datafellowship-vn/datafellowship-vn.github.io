@@ -43,6 +43,7 @@ export function forestEffects(scene, ground, motion) {
   let nextDrop = 0;
   let skyStart = 0;
   let skyX, skyY;
+  let launchArea;
   let nextLeaf = 1;
   let nextGustLeaf = 0;
   let wind = 0;
@@ -90,6 +91,7 @@ export function forestEffects(scene, ground, motion) {
         outgoing.setAttribute('d', d);
         outgoing.setAttribute('fill', fill);
         outgoing.setAttribute('fill-rule', fillRule);
+        if (path.hasAttribute('transform')) outgoing.setAttribute('transform', path.getAttribute('transform'));
         path.before(outgoing);
         fading.set(path, outgoing);
         outgoing.animate({ opacity: [Number(opacity), 0] }, 220).onfinish = () => {
@@ -147,11 +149,31 @@ export function forestEffects(scene, ground, motion) {
     else updateLabel();
   }).observe(theme, { attributeFilter: ['data-rendered-theme'] });
 
+  function positionSky(first) {
+    // Fit the entire meteor trail and lightning between the logo and controls.
+    const { compact, headerX, headerY, headerGap, scale } = launchArea;
+    if (compact) {
+      const size = Math.min(.72 / scale, headerGap / 150);
+      sky.setAttribute('transform', `translate(${headerX} ${headerY}) scale(${size})`);
+      const spread = Math.max(0, headerGap / (2 * size) - 70);
+      skyX = random(-spread, spread);
+      skyY = mode === 'storm' ? -23 : 0;
+      return;
+    }
+
+    sky.removeAttribute('transform');
+    skyX = (left + right) / 2;
+    skyY = top + (ground - top) * .27;
+    if (!first) {
+      skyX = random(left + 75, right - 50);
+      skyY = top + (ground - top) * random(.16, .39);
+    }
+  }
+
   function resetWeather() {
     drops = [];
     nextDrop = skyStart = time;
-    skyX = (left + right) / 2;
-    skyY = top + (ground - top) * .27;
+    positionSky(true);
     draw(sky, '');
     sky.style.opacity = '';
     let water = '';
@@ -169,7 +191,7 @@ export function forestEffects(scene, ground, motion) {
       }
       if (mode === 'storm') draw(sky, point(skyX, skyY) + bolt);
     } else if (motion.matches && mode === 'meteors') {
-      draw(sky, meteor(skyX, skyY) + meteor(left + 55, skyY + 65));
+      draw(sky, launchArea.compact ? meteor(0, 0) : meteor(skyX, skyY) + meteor(left + 55, skyY + 65));
     } else if (motion.matches && mode === 'wind') {
       for (const stalk of grove) path += `${point(stalk.x + 18, stalk.y - 85)}h6v2h-4v2h-5v-2h3Z`;
     }
@@ -191,13 +213,14 @@ export function forestEffects(scene, ground, motion) {
     if (t >= 1) {
       draw(sky, '');
       skyStart = time + (storm ? random(3, 7) : random(.4, 1.5));
-      skyX = random(left + 75, right - 50);
-      skyY = top + (ground - top) * random(.16, .39);
+      positionSky(false);
       return;
     }
     // Keep lightning local to the bolt; never flash the whole screen.
     sky.style.opacity = Math.min(1, t * 6, (1 - t) * 2).toFixed(2);
-    draw(sky, storm ? point(skyX, skyY) + bolt : meteor(skyX - t * 125, skyY + t * 94));
+    if (storm) draw(sky, point(skyX, skyY) + bolt);
+    else if (launchArea.compact) draw(sky, meteor(skyX - t * 52, skyY + t * 39));
+    else draw(sky, meteor(skyX - t * 125, skyY + t * 94));
   }
 
   function reset() {
@@ -215,7 +238,8 @@ export function forestEffects(scene, ground, motion) {
     for (const path of [trail, signal]) draw(path, '');
   }
 
-  function resize(stalks, start, end, skyHeight) {
+  function resize(stalks, start, end, skyHeight, area) {
+    launchArea = area;
     left = start;
     right = end;
     top = -skyHeight;

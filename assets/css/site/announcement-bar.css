@@ -1,5 +1,6 @@
 .announcement-bar {
-  display: flex;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
   align-items: center;
   gap: .625rem;
   padding: .125rem var(--gutter);
@@ -13,7 +14,7 @@
 
 .announcement-bar a {
   display: grid;
-  flex: 1;
+  grid-column: 2;
   min-block-size: 44px;
   place-content: center;
   color: inherit;
@@ -24,7 +25,8 @@
 
 .announcement-bar button {
   display: grid;
-  flex: none;
+  grid-column: 3;
+  grid-row: 1;
   inline-size: 44px;
   block-size: 44px;
   place-items: center;
@@ -36,6 +38,14 @@
 
 .announcement-bar button:hover {
   background: color-mix(in srgb, currentColor 14%, transparent);
+}
+
+@media (max-width: 26rem) {
+  .announcement-bar {
+    padding-inline: .25rem;
+    gap: .125rem;
+    font-size: clamp(.8125rem, 4vw, 1rem);
+  }
 }
 
 .announcement-bar :focus-visible {

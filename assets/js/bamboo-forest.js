@@ -769,12 +769,16 @@ function fitScene() {
   title.selectNodeContents(heroCopy.querySelector('.hero-title'));
   const logo = document.querySelector('.site-logo').getBoundingClientRect();
   const controls = document.querySelector('.site-controls').getBoundingClientRect();
+  const nav = document.querySelector('.site-nav').getBoundingClientRect();
+  const compact = !document.querySelector('.nav-toggle').hidden;
+  const gapEnd = compact ? nav.left : controls.left;
   fireworkSky = {
     margin: (heroBounds.width - title.getBoundingClientRect().width) / (2 * sceneScale),
     titleY: (copy.top - bounds.top) / sceneScale,
-    headerX: ((logo.right + controls.left) / 2 - bounds.left) / sceneScale,
+    headerX: ((logo.right + gapEnd) / 2 - bounds.left) / sceneScale,
     headerY: ((controls.top + controls.bottom) / 2 - bounds.top) / sceneScale,
-    twoRows: document.querySelector('.site-nav').getBoundingClientRect().top >= controls.bottom,
+    headerGap: (gapEnd - logo.right) / sceneScale,
+    compact: compact || nav.top >= controls.bottom,
     scale: sceneScale,
   };
   scenePageX = bounds.left + window.scrollX;
@@ -815,7 +819,7 @@ function fitScene() {
   fitSideStalks();
   fitAnts([8, 12, 16][density], previousLeft, previousWidth, sceneWidth);
   fitParticles([13, 18, 24][density], [6, 8, 12][density], sceneWidth);
-  effects.resize([...stalks, ...sideStalks], sceneLeft, sceneRight, skyHeight);
+  effects.resize([...stalks, ...sideStalks], sceneLeft, sceneRight, skyHeight, fireworkSky);
   if (sender?.button.hidden) selectSender();
   paintShadows();
   resetEvents();
