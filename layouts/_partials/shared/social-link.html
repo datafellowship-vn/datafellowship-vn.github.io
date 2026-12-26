@@ -1,4 +1,5 @@
-<a class="pixel-control" href="{{ .href }}" aria-label="{{ .label }}" title="{{ .label }}">
+{{- $external := partial "shared/is-external.html" (urls.Parse .href) -}}
+<a class="pixel-control" href="{{ .href }}" aria-label="{{ .label }}" title="{{ .label }}"{{ if $external }} target="_blank" rel="noopener" aria-description="Mở trong thẻ mới"{{ end }}>
   {{ $github := eq .icon "github" }}
   {{ $size := cond $github 24 20 }}
   {{ $viewBox := cond $github "0 0 24 24" "0 0 16 16" }}

@@ -1,0 +1,1 @@
+{{- return (and (ne .Host "") (ne (lower .Host) (lower (urls.Parse site.BaseURL).Host)) (eq .Scheme "" "http" "https")) -}}

@@ -17,8 +17,8 @@
 {{- else if and $url.IsAbs (not (eq $url.Scheme "javascript" "vbscript" "file" "data")) -}}
   {{- $href = $href | safeURL -}}
 {{- end -}}
-{{- $external := and $url.Host (ne $url.Host (urls.Parse site.BaseURL).Host) (eq $url.Scheme "" "http" "https") -}}
-<a href="{{ $href }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $external }} class="prose-external-link"{{ end }}>
+{{- $external := partial "shared/is-external.html" $url -}}
+<a href="{{ $href }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $external }} class="prose-external-link" target="_blank" rel="noopener" aria-description="Mở trong thẻ mới"{{ end }}>
   {{- .Text -}}
   {{- if $external -}}
     <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
