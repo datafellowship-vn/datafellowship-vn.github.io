@@ -3,6 +3,11 @@
   {{ $name := strings.TrimPrefix "/" .Name }}
   {{ $fontURL := printf "../%s/files/" (path.Dir $name) }}
   {{ $css := replace .Content "./files/" $fontURL }}
+  {{/* Prefer the Vietnamese face for glyphs also covered by Latin Extended. */}}
+  {{ $vietnamese := findRE `@font-face\s*\{[^}]*-vietnamese-[^}]*\}` $css }}
+  {{ range $vietnamese }}
+    {{ $css = printf "%s\n%s" (replace $css . "") . }}
+  {{ end }}
   {{ $styles = $styles | append (resources.FromString (printf "css/%s" $name) $css) }}
 {{ end }}
 

@@ -1,23 +1,4 @@
 .bamboo-forest {
-  --bamboo-paper: var(--color-background);
-  --bamboo-mist: color-mix(in oklab, var(--p10) 30%, var(--bamboo-paper));
-  --bamboo-canopy-far: color-mix(in oklab, var(--p5) 25%, var(--bamboo-paper));
-  --bamboo-canopy-near: color-mix(in oklab, var(--p5) 47%, var(--bamboo-paper));
-  --bamboo-hill-back: color-mix(in oklab, var(--p5) 28%, var(--bamboo-mist));
-  --bamboo-hill-front: color-mix(in srgb, var(--p5) 18%, var(--bamboo-paper));
-  --bamboo-landline: color-mix(in srgb, var(--p5) 56%, var(--bamboo-paper));
-  --bamboo-distance: var(--p5);
-  --bamboo-stem: color-mix(in srgb, var(--p5) 75%, var(--p3));
-  --bamboo-stem-light: color-mix(in srgb, var(--p8) 72%, var(--p10));
-  --bamboo-stem-shade: color-mix(in srgb, var(--p3) 62%, var(--p1));
-  --bamboo-leaf: color-mix(in srgb, var(--p5) 65%, var(--p3));
-  --bamboo-leaf-light: color-mix(in srgb, var(--p8) 76%, var(--p5));
-  --bamboo-line: var(--p15);
-  --bamboo-branch: var(--p4);
-  --bamboo-shadow: light-dark(color-mix(in srgb, var(--p3) 72%, var(--p1)), var(--color-shadow));
-  --bamboo-mote-ink: light-dark(#3c5b42, #ffe0a0);
-  --bamboo-mote-halo: light-dark(transparent, #dbaa59);
-  --bamboo-graph-ink: light-dark(#374a3d, #88a892);
   container-type: size;
   display: grid;
   place-items: end center;
@@ -51,11 +32,11 @@
 }
 
 .bamboo-stalk--1 {
-  --bamboo-stem: color-mix(in srgb, var(--p8) 31%, var(--p5));
+  --bamboo-stem: var(--stem-light-variant);
 }
 
 .bamboo-stalk--2 {
-  --bamboo-stem: color-mix(in srgb, var(--p3) 63%, var(--p5));
+  --bamboo-stem: var(--stem-dark-variant);
 }
 
 .bamboo-target {
@@ -107,6 +88,178 @@
   fill: var(--bamboo-mote-halo);
 }
 
+.bamboo-scene:not([data-weather="tide"]) .ant-raft {
+  display: none;
+}
+
+@property --forest-daylight {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 100%;
+}
+
+/* Animate the palette once, including artwork instantiated through SVG <use>. */
+@property --autumn { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
+@property --snow { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
+@property --rain { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
+@property --storm { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
+
+.hero, .home-mission {
+  --autumn: 0%;
+  --snow: 0%;
+  --dry-ground: color-mix(in srgb, color-mix(in srgb, #efd39e var(--forest-daylight), #62432f) var(--autumn), color-mix(in oklab, var(--p8) 18%, var(--color-background)));
+  --bamboo-ground: color-mix(in srgb, color-mix(in srgb, #f7fcff var(--forest-daylight), #8aa2b6) var(--snow), var(--dry-ground));
+}
+
+.hero:has([data-weather="autumn"]),
+.hero:has([data-weather="autumn"]) + .home-mission {
+  --autumn: 100%;
+}
+
+.hero:has([data-weather="snow"]),
+.hero:has([data-weather="snow"]) + .home-mission {
+  --snow: 100%;
+}
+
+.bamboo-scene {
+  --rain: 0%;
+  --storm: 0%;
+  --day: var(--forest-daylight);
+  --bamboo-paper: color-mix(in oklab, var(--p13) var(--storm), var(--color-background));
+  --clear-mist: color-mix(in oklab, var(--p10) 30%, var(--bamboo-paper));
+  --rain-mist: color-mix(in oklab, var(--p13) 45%, var(--bamboo-paper));
+  --sky-mist: color-mix(in oklab, var(--rain-mist) var(--rain), var(--clear-mist));
+  --bamboo-mist: color-mix(in srgb, color-mix(in srgb, #f3e2bf var(--day), #393137) var(--autumn), var(--sky-mist));
+  --bamboo-canopy-far: color-mix(in srgb, color-mix(in srgb, #efdfbc var(--day), #352e32) var(--autumn), color-mix(in oklab, var(--p5) 25%, var(--bamboo-paper)));
+  --bamboo-canopy-near: color-mix(in srgb, color-mix(in srgb, #e4c996 var(--day), #473936) var(--autumn), color-mix(in oklab, var(--p5) 47%, var(--bamboo-paper)));
+  --bamboo-hill-back: color-mix(in srgb, color-mix(in srgb, #e8cc99 var(--day), #493731) var(--autumn), color-mix(in oklab, var(--p5) 28%, var(--bamboo-mist)));
+  --bamboo-distance: color-mix(in srgb, color-mix(in srgb, #98612c var(--day), #cb8c4e) var(--autumn), var(--p5));
+
+  --dry-hill: color-mix(in srgb, color-mix(in srgb, #e3c289 var(--day), #50392b) var(--autumn), color-mix(in srgb, var(--p5) 18%, var(--bamboo-paper)));
+  --dry-landline: color-mix(in srgb, color-mix(in srgb, #b77c40 var(--day), #89603a) var(--autumn), color-mix(in srgb, var(--p5) 56%, var(--bamboo-paper)));
+  --day-shadow: color-mix(in srgb, var(--p3) 72%, var(--p1));
+  --dry-shadow: color-mix(in srgb, color-mix(in srgb, #704126 var(--day), #170f10) var(--autumn), color-mix(in srgb, var(--day-shadow) var(--day), var(--color-shadow)));
+  --bamboo-hill-front: color-mix(in srgb, color-mix(in srgb, #dbeaf3 var(--day), #647e94) var(--snow), var(--dry-hill));
+  --bamboo-landline: color-mix(in srgb, color-mix(in srgb, #b4cede var(--day), #456078) var(--snow), var(--dry-landline));
+  --bamboo-shadow: color-mix(in srgb, color-mix(in srgb, #6589a2 var(--day), #1b374c) var(--snow), var(--dry-shadow));
+
+  --bamboo-leaf: color-mix(in srgb, color-mix(in srgb, #b46c2d var(--day), #c37d38) var(--autumn), color-mix(in srgb, var(--p5) 65%, var(--p3)));
+  --bamboo-leaf-light: color-mix(in srgb, color-mix(in srgb, #e4ac42 var(--day), #f5c263) var(--autumn), color-mix(in srgb, var(--p8) 76%, var(--p5)));
+  --bamboo-branch: color-mix(in srgb, color-mix(in srgb, #875730 var(--day), #bc8751) var(--autumn), var(--p4));
+  --bamboo-stem-light: color-mix(in srgb, color-mix(in srgb, #c6a24c var(--day), #ad8a48) var(--autumn), color-mix(in srgb, var(--p8) 72%, var(--p10)));
+  --bamboo-stem-shade: color-mix(in srgb, color-mix(in srgb, #5b5030 var(--day), #362e22) var(--autumn), color-mix(in srgb, var(--p3) 62%, var(--p1)));
+  --bamboo-line: color-mix(in srgb, color-mix(in srgb, #f8dfaa var(--day), #d2a974) var(--autumn), var(--p15));
+  --bamboo-stem: color-mix(in srgb, color-mix(in srgb, #897733 var(--day), #705934) var(--autumn), color-mix(in srgb, var(--p5) 75%, var(--p3)));
+  --stem-light-variant: color-mix(in srgb, color-mix(in srgb, #a0823d var(--day), #876438) var(--autumn), color-mix(in srgb, var(--p8) 31%, var(--p5)));
+  --stem-dark-variant: color-mix(in srgb, color-mix(in srgb, #79612f var(--day), #5e472d) var(--autumn), color-mix(in srgb, var(--p3) 63%, var(--p5)));
+  --bamboo-mote-ink: color-mix(in srgb, #3c5b42 var(--day), #ffe0a0);
+  --bamboo-mote-halo: color-mix(in srgb, transparent var(--day), #dbaa59);
+  --bamboo-graph-ink: color-mix(in srgb, #374a3d var(--day), #88a892);
+}
+
+.forest-floor-snow {
+  opacity: var(--snow);
+}
+
+.forest-floor-leaves {
+  opacity: var(--autumn);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero, .home-mission {
+    transition: --autumn .35s ease, --snow .35s ease;
+  }
+
+  .bamboo-scene {
+    transition: --rain .35s ease, --storm .35s ease;
+  }
+}
+
+.bamboo-rain {
+  fill: color-mix(in srgb, #477e88 var(--day), #acd4df);
+  opacity: .55;
+}
+
+.bamboo-scene:is([data-weather="rain"], [data-weather="storm"]) {
+  --rain: 100%;
+}
+
+.bamboo-scene[data-weather="storm"] {
+  --storm: 38%;
+}
+
+[data-sky-effect] {
+  fill: color-mix(in srgb, #a2722d var(--day), #ffeab4);
+}
+
+[data-weather="storm"] [data-sky-effect] {
+  fill: color-mix(in srgb, #6f839d var(--day), #c4d9ff);
+}
+
+[data-weather="spring"] .bamboo-rain {
+  fill: color-mix(in srgb, #ce6382 var(--day), #ffacbd);
+  opacity: .92;
+}
+
+[data-weather="binary"] .bamboo-rain {
+  fill: color-mix(in srgb, #115643 var(--day), #a6f7ba);
+  fill-rule: evenodd;
+  opacity: .8;
+}
+
+.bamboo-leaves {
+  fill: color-mix(in srgb, var(--bamboo-leaf-light) var(--autumn), color-mix(in srgb, #708738 var(--day), #a2b96a));
+}
+
+.bamboo-signals {
+  fill: light-dark(#fff3aa, #fff2bd);
+  stroke: light-dark(#af651e, #d89636);
+  stroke-width: 1.5;
+  paint-order: stroke fill;
+  pointer-events: none;
+}
+
+.bamboo-signals [data-signal-trail] {
+  fill: var(--p11);
+  opacity: .72;
+}
+
+.bamboo-data-ant[data-variant="rows"] {
+  --ant-ink: light-dark(#365568, #263e58);
+  --ant-face: #a7e3ee;
+}
+
+.bamboo-data-ant[data-variant="grid"] {
+  --ant-ink: light-dark(#70442e, #583625);
+  --ant-face: #ffc581;
+}
+
+.bamboo-data-ant[data-variant="bit"] {
+  --ant-ink: light-dark(#554369, #463257);
+  --ant-face: #e3c9ff;
+}
+
+.bamboo-data-ant[data-sender] {
+  --ant-face: #fff58b;
+  --ant-highlight: #fff58b;
+}
+
+.bamboo-data-ant[data-left] use {
+  transform: scaleX(-1);
+}
+
+.bamboo-data-ant[data-step] .bamboo-ant-feet {
+  transform: translateX(1px);
+}
+
+.bamboo-data-ant[data-step] .ant-middle-leg {
+  transform: translateX(-2px);
+}
+
+[data-weather="tide"] :is(.bamboo-ant-feet, .bamboo-ant-shadow) {
+  display: none;
+}
+
 .bamboo-data-ants {
   --ant-ink: light-dark(#315546, #233f37);
   --ant-face: light-dark(#eee0ab, #ddca93);
@@ -120,23 +273,25 @@
 }
 
 .bamboo-ant-shell,
+.bamboo-ant-feet,
 .bamboo-ant-tag {
   fill: var(--ant-ink);
 }
 
 .bamboo-ant-face {
   fill: var(--ant-face);
+  stroke: var(--ant-highlight, none);
 }
 
 .bamboo-ant-identity {
-  visibility: hidden;
+  display: none;
 }
 
 .bamboo-data-ant[data-inspected] .bamboo-ant-identity {
-  visibility: visible;
+  display: inline;
 }
 
-.bamboo-ant-label {
+.bamboo-data-ant[data-inspected] .bamboo-ant-label {
   fill: var(--ant-type);
   font: 700 13px/1 var(--font-mono);
 }
@@ -155,7 +310,7 @@
 }
 
 @media (max-width: 35rem) {
-  .bamboo-ant-label {
+  .bamboo-data-ant[data-inspected] .bamboo-ant-label {
     font-size: 16px;
   }
 }

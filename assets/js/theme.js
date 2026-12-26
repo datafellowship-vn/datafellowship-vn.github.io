@@ -29,7 +29,8 @@ function applyTheme(theme) {
 
   if (themeButton) {
     themeButton.dataset.renderedTheme = rendered;
-    themeButton.setAttribute('aria-label', rendered === 'dark' ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối');
+    themeButton.title = rendered === 'dark' ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối';
+    themeButton.setAttribute('aria-label', themeButton.title);
   }
 }
 

@@ -47,6 +47,10 @@
   text-wrap: balance;
 }
 
+.hero:has([data-weather="aurora"]) .hero-tagline {
+  text-shadow: 0 1px 2px var(--color-background), 0 0 6px var(--color-background);
+}
+
 @media (max-width: 56rem) {
   .hero-inner {
     padding-block-start: clamp(5rem, 18svh, 10rem);
@@ -57,7 +61,7 @@
   }
 }
 
-@media (max-width: 24rem) {
+@media (max-width: 35rem) {
   .hero-inner {
     padding-block-start: clamp(8rem, 18svh, 10rem);
   }

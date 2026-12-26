@@ -176,6 +176,7 @@
 
 :root {
   color-scheme: light dark;
+  --forest-daylight: 100%;
 
   --bamboo-ground: color-mix(in oklab, var(--p8) 18%, var(--color-background));
   --color-background: #F3F0E4;
@@ -212,6 +213,7 @@
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] {
   color-scheme: dark;
+  --forest-daylight: 0%;
 
   --color-background: #1B1D23;
   --color-surface: #21242B;
@@ -247,6 +249,7 @@
 /* Follow the system preference until a visitor chooses a theme. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
+    --forest-daylight: 0%;
     --color-background: #1B1D23;
     --color-surface: #21242B;
     --color-raised: #292C34;
@@ -289,7 +292,7 @@
       --p1, --p2, --p3, --p4,
       --p5, --p6, --p7, --p8,
       --p9, --p10, --p11, --p12,
-      --p13, --p14, --p15;
+      --p13, --p14, --p15, --forest-daylight;
     transition-duration: 450ms;
     transition-timing-function: ease-in-out;
   }

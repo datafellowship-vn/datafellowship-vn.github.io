@@ -20,20 +20,27 @@
     } catch {}
   </script>
   <link rel="preload" href="{{ "fonts/handjet/files/handjet-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ "fonts/handjet/files/handjet-vietnamese-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
   {{ $styles := partialCached "site/font-styles.html" . }}
   {{ $styles = $styles | append (slice
     (resources.Get "css/base/theme.css")
     (resources.Get "css/base/document.css")
     (resources.Get "css/site/announcement-bar.css")
     (resources.Get "css/site/header.css")
-    (resources.Get "css/home/hero.css")
-    (resources.Get "css/home/bamboo-forest.css")
-    (resources.Get "css/home/sections.css")
     (resources.Get "css/site/section-transition.css")
     (resources.Get "css/site/social-links.css")
-    (resources.Get "css/content/pages.css")
     (resources.Get "css/site/footer.css")) }}
   {{ with $styles | resources.Concat "css/main.css" | css.PostCSS | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+  {{ end }}
+  {{ $pageStyles := resources.Get "css/content/pages.css" }}
+  {{ if .IsHome }}
+    {{ $pageStyles = slice
+      (resources.Get "css/home/hero.css")
+      (resources.Get "css/home/bamboo-forest.css")
+      (resources.Get "css/home/sections.css") | resources.Concat "css/home.css" }}
+  {{ end }}
+  {{ with $pageStyles | minify | fingerprint }}
     <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
   {{ end }}
   {{ with resources.Get "js/site.js" | js.Build (dict "minify" true) | fingerprint }}

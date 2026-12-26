@@ -102,8 +102,13 @@
   }
 }
 
-.theme-toggle {
+.site-controls {
+  display: flex;
+  gap: .625rem;
   justify-self: end;
+}
+
+.site-controls button {
   padding: 0;
   box-shadow: var(--pixel-shadow);
 }
@@ -119,14 +124,22 @@
 
 @media (max-width: 24rem) {
   .site-header {
-    grid-template-columns: 3rem minmax(0, 1fr) 3rem;
+    --nav-area: 2 / 1 / 3 / -1;
+    --controls-area: 1 / 2 / 2 / -1;
+  }
+}
+
+@media (max-width: 35rem) {
+  .site-header--overlay {
+    --nav-area: 2 / 1 / 3 / -1;
+    --controls-area: 1 / 2 / 2 / -1;
   }
 
   .site-nav {
-    grid-area: 2 / 1 / 3 / -1;
+    grid-area: var(--nav-area, auto);
   }
 
-  .theme-toggle {
-    grid-area: 1 / 3;
+  .site-controls {
+    grid-area: var(--controls-area, auto);
   }
 }
