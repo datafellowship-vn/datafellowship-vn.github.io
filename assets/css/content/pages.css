@@ -299,6 +299,10 @@
   font-weight: 700;
 }
 
+.site-page-prose em {
+  font-synthesis: style;
+}
+
 .site-page-prose blockquote {
   padding-inline-start: 1em;
   border-inline-start: 3px solid light-dark(var(--color-accent), var(--color-border));
@@ -369,13 +373,18 @@
   min-inline-size: 8em;
 }
 
-.site-page-prose th {
+.site-page-prose thead th {
   border-block-end: var(--pixel-border-width) solid var(--color-border);
   background: var(--color-surface);
   color: light-dark(var(--color-accent), var(--color-text));
   font-weight: 700;
 }
 
+.site-page-prose tbody th {
+  font-weight: 600;
+}
+
+.site-page-prose tbody + tbody,
 .site-page-prose tbody tr + tr {
   border-block-start: 1px solid var(--color-border);
 }

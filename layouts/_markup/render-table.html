@@ -13,10 +13,26 @@
     {{- end }}
   </thead>
   <tbody>
-    {{- range .TBody }}
+    {{- /* A ^ in column one continues the previous row header. Other blanks are data. */}}
+    {{- range $i, $row := .TBody }}
+      {{- $continued := and $i (eq (index $row 0).Text "^") }}
+      {{- $span := 1 }}
+      {{- if not $continued }}
+        {{- range after (add $i 1) $.TBody }}
+          {{- if ne (index . 0).Text "^" }}{{ break }}{{ end }}
+          {{- $span = add $span 1 }}
+        {{- end }}
+        {{- if and $i (or (gt $span 1) (eq (index $.TBody (sub $i 1) 0).Text "^")) }}
+          </tbody><tbody>
+        {{- end }}
+      {{- end }}
       <tr>
-        {{- range . }}
-          <td{{ with .Alignment }} style="text-align: {{ . }}"{{ end }}>{{ .Text }}</td>
+        {{- range $column, $cell := $row }}
+          {{- if $column }}
+            <td{{ with .Alignment }} style="text-align: {{ . }}"{{ end }}>{{ .Text }}</td>
+          {{- else if not $continued }}
+            <th {{ if gt $span 1 }}scope="rowgroup" rowspan="{{ $span }}"{{ else }}scope="row"{{ end }}{{ with .Alignment }} style="text-align: {{ . }}"{{ end }}>{{ .Text }}</th>
+          {{- end }}
         {{- end }}
       </tr>
     {{- end }}

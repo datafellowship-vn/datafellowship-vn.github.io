@@ -9,9 +9,7 @@ params:
   toc: true
 ---
 
-Văn bản số 02/2027/CS
-
-Chính sách này được xây dựng trên cơ sở Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15, Nghị định số 356/2025/NĐ-CP của Chính phủ và Quy chế tổ chức và hoạt động của Chương trình (Văn bản số 01/2027/QC). Chính sách cho biết Chương trình thu thập dữ liệu cá nhân nào, để làm gì, ai được xem, lưu ở đâu, lưu trong bao lâu và chủ thể dữ liệu có những quyền gì.
+Chính sách này được xây dựng trên cơ sở Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15, Nghị định số 356/2025/NĐ-CP của Chính phủ và Quy chế tổ chức và hoạt động của Chương trình. Chính sách cho biết Chương trình thu thập dữ liệu cá nhân nào, để làm gì, ai được xem, lưu ở đâu, lưu trong bao lâu và chủ thể dữ liệu có những quyền gì.
 
 ## Điều 1. Phạm vi và đối tượng áp dụng
 
@@ -23,15 +21,15 @@ Chính sách này được xây dựng trên cơ sở Luật Bảo vệ dữ li�
 
 ## Điều 2. Giải thích từ ngữ
 
-1.  Dữ liệu cá nhân là thông tin dưới dạng số hoặc dạng khác xác định hoặc giúp xác định một con người cụ thể.
+1.  **Dữ liệu cá nhân** là thông tin dưới dạng số hoặc dạng khác xác định hoặc giúp xác định một con người cụ thể.
 
-2.  Dữ liệu cá nhân nhạy cảm là dữ liệu cá nhân mà khi bị xâm phạm có thể gây ảnh hưởng nghiêm trọng tới quyền, lợi ích của chủ thể dữ liệu, như dữ liệu về sức khỏe, tài khoản ngân hàng và giao dịch tài chính, giấy tờ tùy thân, thông tin đăng nhập, theo quy định của pháp luật.
+2.  **Dữ liệu cá nhân nhạy cảm** là dữ liệu cá nhân mà khi bị xâm phạm có thể gây ảnh hưởng nghiêm trọng tới quyền, lợi ích của chủ thể dữ liệu, như dữ liệu về sức khỏe, tài khoản ngân hàng và giao dịch tài chính, giấy tờ tùy thân, thông tin đăng nhập, theo quy định của pháp luật.
 
-3.  Chủ thể dữ liệu là người được dữ liệu cá nhân phản ánh.
+3.  **Chủ thể dữ liệu** là người được dữ liệu cá nhân phản ánh.
 
-4.  Xử lý dữ liệu cá nhân là một hoặc nhiều hoạt động như thu thập, ghi, phân tích, lưu trữ, chỉnh sửa, chia sẻ, chuyển giao, công khai, xóa, hủy dữ liệu cá nhân.
+4.  **Xử lý dữ liệu cá nhân** là một hoặc nhiều hoạt động như thu thập, ghi, phân tích, lưu trữ, chỉnh sửa, chia sẻ, chuyển giao, công khai, xóa, hủy dữ liệu cá nhân.
 
-5.  Ẩn danh hóa, trong Chính sách này, là việc loại bỏ hoặc thay thế các thông tin trong dữ liệu để dữ liệu không còn xác định hoặc giúp xác định được chủ thể dữ liệu.
+5.  **Ẩn danh hóa**, trong Chính sách này, là việc loại bỏ hoặc thay thế các thông tin trong dữ liệu để dữ liệu không còn xác định hoặc giúp xác định được chủ thể dữ liệu.
 
 6.  Các từ ngữ khác được hiểu theo Điều 2 Quy chế tổ chức và hoạt động.
 
@@ -43,19 +41,19 @@ Chính sách này được xây dựng trên cơ sở Luật Bảo vệ dữ li�
 
 ## Điều 4. Nguyên tắc xử lý dữ liệu
 
-1.  Tối thiểu: chỉ thu thập dữ liệu cần thiết cho mục đích cụ thể và có việc sử dụng đi kèm; thông tin không bắt buộc được ghi rõ là tùy chọn.
+1.  **Tối thiểu:** chỉ thu thập dữ liệu cần thiết cho mục đích cụ thể và có việc sử dụng đi kèm; thông tin không bắt buộc được ghi rõ là tùy chọn.
 
-2.  Đúng mục đích: chỉ sử dụng dữ liệu cho mục đích đã thông báo. Việc sử dụng cho mục đích mới chỉ được thực hiện sau khi thông báo và có sự đồng ý của chủ thể dữ liệu.
+2.  **Đúng mục đích:** chỉ sử dụng dữ liệu cho mục đích đã thông báo. Việc sử dụng cho mục đích mới chỉ được thực hiện sau khi thông báo và có sự đồng ý của chủ thể dữ liệu.
 
-3.  Con người quyết định: Chương trình không đưa hồ sơ, bài làm hay Hội thoại AI của Ứng viên, Học viên vào Công cụ AI để chấm điểm, xếp hạng hoặc ra quyết định về người đó.
+3.  **Con người quyết định:** Chương trình không đưa hồ sơ, bài làm hay Hội thoại AI của Ứng viên, Học viên vào Công cụ AI để chấm điểm, xếp hạng hoặc ra quyết định về người đó.
 
-4.  Hạn chế truy cập: dữ liệu chỉ được truy cập bởi người cần sử dụng cho công việc, theo Điều 8 Chính sách này.
+4.  **Hạn chế truy cập:** dữ liệu chỉ được truy cập bởi người cần sử dụng cho công việc, theo Điều 8 Chính sách này.
 
-5.  Không mua bán, trao đổi: Chương trình không bán, cho thuê, trao đổi hoặc cung cấp dữ liệu cá nhân cho nhà tuyển dụng, cơ sở đào tạo, đơn vị quảng cáo hay bất kỳ tổ chức, cá nhân nào khác, trừ khi chủ thể dữ liệu đồng ý hoặc pháp luật có yêu cầu.
+5.  **Không mua bán, trao đổi:** Chương trình không bán, cho thuê, trao đổi hoặc cung cấp dữ liệu cá nhân cho nhà tuyển dụng, cơ sở đào tạo, đơn vị quảng cáo hay bất kỳ tổ chức, cá nhân nào khác, trừ khi chủ thể dữ liệu đồng ý hoặc pháp luật có yêu cầu.
 
-6.  Có thời hạn: dữ liệu được xóa khi hết thời hạn lưu trữ quy định tại Điều 12 Chính sách này.
+6.  **Có thời hạn:** dữ liệu được xóa khi hết thời hạn lưu trữ quy định tại Điều 12 Chính sách này.
 
-7.  Minh bạch: mọi thay đổi Chính sách được công bố và thông báo theo Điều 16 Chính sách này.
+7.  **Minh bạch:** mọi thay đổi Chính sách được công bố và thông báo theo Điều 16 Chính sách này.
 
 ## Điều 5. Dữ liệu thu thập và mục đích sử dụng
 
@@ -64,12 +62,12 @@ Chính sách này được xây dựng trên cơ sở Luật Bảo vệ dữ li�
 | Giai đoạn | Dữ liệu | Mục đích sử dụng |
 |:---|:---|:---|
 | Đăng ký vòng 1 | Họ và tên; địa chỉ thư điện tử (xác minh qua tài khoản Google khi nộp) | Liên hệ, thông báo kết quả |
-| Đăng ký vòng 1 | Xác nhận đủ 18 tuổi; cơ sở đào tạo, ngành học, năm học hoặc thời điểm tốt nghiệp | Kiểm tra đối tượng tuyển sinh; thống kê tổng hợp. Tên cơ sở đào tạo không phải là tiêu chí tuyển chọn |
-| Đăng ký vòng 1 | Khả năng tham gia buổi sinh hoạt tối thứ Sáu; số giờ học dự kiến mỗi tuần; các tuần bận dự kiến (tùy chọn) | Đánh giá mức độ phù hợp về thời gian; sắp xếp lịch và nhóm |
-| Đăng ký vòng 1 | Dung lượng bộ nhớ (RAM) của máy tính; tự đánh giá kỹ năng Python, SQL, Git, Docker, dòng lệnh | Chuẩn bị hỗ trợ môi trường thực hành; tham khảo khi xét mức độ phù hợp. Cấu hình máy tính không phải là tiêu chí tuyển chọn |
-| Đăng ký vòng 1 | Sơ yếu lý lịch (CV, tệp PDF); đường liên kết hồ sơ mã nguồn như GitHub (tùy chọn) | Đánh giá vòng 1 |
-| Đăng ký vòng 1 | Bài viết ngắn; khai báo sử dụng AI; Đường liên kết hội thoại AI (nếu có sử dụng AI) | Đánh giá vòng 1 |
-| Đăng ký vòng 1 | Các xác nhận đồng ý; đăng ký nhận tin về các Khóa học sau (tùy chọn); kênh biết đến Chương trình (tùy chọn) | Ghi nhận sự đồng ý; gửi thông tin khi được đồng ý; thống kê tổng hợp |
+| ^ | Xác nhận đủ 18 tuổi; cơ sở đào tạo, ngành học, năm học hoặc thời điểm tốt nghiệp | Kiểm tra đối tượng tuyển sinh; thống kê tổng hợp. Tên cơ sở đào tạo không phải là tiêu chí tuyển chọn |
+| ^ | Khả năng tham gia buổi sinh hoạt tối thứ Sáu; số giờ học dự kiến mỗi tuần; các tuần bận dự kiến (tùy chọn) | Đánh giá mức độ phù hợp về thời gian; sắp xếp lịch và nhóm |
+| ^ | Dung lượng bộ nhớ (RAM) của máy tính; tự đánh giá kỹ năng Python, SQL, Git, Docker, dòng lệnh | Chuẩn bị hỗ trợ môi trường thực hành; tham khảo khi xét mức độ phù hợp. Cấu hình máy tính không phải là tiêu chí tuyển chọn |
+| ^ | Sơ yếu lý lịch (CV, tệp PDF); đường liên kết hồ sơ mã nguồn như GitHub (tùy chọn) | Đánh giá vòng 1 |
+| ^ | Bài viết ngắn; khai báo sử dụng AI; Đường liên kết hội thoại AI (nếu có sử dụng AI) | Đánh giá vòng 1 |
+| ^ | Các xác nhận đồng ý; đăng ký nhận tin về các Khóa học sau (tùy chọn); kênh biết đến Chương trình (tùy chọn) | Ghi nhận sự đồng ý; gửi thông tin khi được đồng ý; thống kê tổng hợp |
 | Vòng 2 | Bài làm; khai báo sử dụng AI; Đường liên kết hội thoại AI; khung giờ phỏng vấn; nhận xét của người đánh giá | Đánh giá vòng 2. Buổi phỏng vấn không ghi âm, không ghi hình |
 | Xác nhận nhập học | Tên gọi mong muốn; tên tài khoản Discord, GitHub; tài khoản Google dùng để truy cập tài liệu (nếu khác thư điện tử đã đăng ký); dự định về Đóng góp vì cộng đồng (tùy chọn, có lựa chọn “Quyết định sau”); lưu ý gửi Cố vấn (tùy chọn, không cần nêu thông tin sức khỏe) | Cấp quyền truy cập; sắp xếp nhóm; hỗ trợ phù hợp; thống kê tổng hợp về đóng góp |
 | Trong thời gian học | Thông tin tham gia buổi sinh hoạt; bài nộp và nhận xét; khai báo sử dụng AI và Đường liên kết hội thoại AI; ghi chú theo dõi tiến độ của Cố vấn; nội dung trao đổi trên kênh của Lớp | Hướng dẫn, đánh giá, hỗ trợ kịp thời; xét điều kiện hoàn thành |
@@ -97,21 +95,21 @@ Chính sách này được xây dựng trên cơ sở Luật Bảo vệ dữ li�
 
 1.  Chương trình xử lý dữ liệu cá nhân trên cơ sở sự đồng ý của chủ thể dữ liệu. Sự đồng ý được thể hiện bằng ô xác nhận riêng cho từng mục đích trong biểu mẫu, không được đánh dấu sẵn. Việc im lặng hoặc không phản hồi không được coi là đồng ý.
 
-2.  Sự đồng ý cần thiết để tham gia gồm:
+2.  **Sự đồng ý cần thiết** để tham gia gồm:
 
-a\) Đồng ý cho Chương trình xử lý dữ liệu tuyển sinh, học tập theo các mục đích nêu tại Điều 5 Chính sách này, bao gồm việc Ban Điều hành xem Đường liên kết hội thoại AI để đánh giá;
+    **a)** Đồng ý cho Chương trình xử lý dữ liệu tuyển sinh, học tập theo các mục đích nêu tại Điều 5 Chính sách này, bao gồm việc Ban Điều hành xem Đường liên kết hội thoại AI để đánh giá;
 
-b\) Đồng ý cho việc lưu trữ dữ liệu trên các nền tảng nêu tại Điều 9 Chính sách này, có máy chủ đặt ngoài lãnh thổ Việt Nam.
+    **b)** Đồng ý cho việc lưu trữ dữ liệu trên các nền tảng nêu tại Điều 9 Chính sách này, có máy chủ đặt ngoài lãnh thổ Việt Nam.
 
-3.  Các sự đồng ý tùy chọn được hỏi riêng; việc đồng ý hay không đồng ý không ảnh hưởng tới kết quả tuyển chọn, đánh giá hay hoàn thành:
+3.  Các **sự đồng ý tùy chọn** được hỏi riêng; việc đồng ý hay không đồng ý không ảnh hưởng tới kết quả tuyển chọn, đánh giá hay hoàn thành:
 
-a\) Nhận thông tin về các Khóa học, Lớp sau;
+    **a)** Nhận thông tin về các Khóa học, Lớp sau;
 
-b\) Cho phép lưu bản sao, ẩn danh hóa và phân tích tổng hợp nội dung Hội thoại AI theo Điều 10 Chính sách này;
+    **b)** Cho phép lưu bản sao, ẩn danh hóa và phân tích tổng hợp nội dung Hội thoại AI theo Điều 10 Chính sách này;
 
-c\) Xuất hiện trong phần thảo luận được ghi hình theo Điều 11 Chính sách này;
+    **c)** Xuất hiện trong phần thảo luận được ghi hình theo Điều 11 Chính sách này;
 
-d\) Công bố tên, hình ảnh, trích dẫn hoặc sản phẩm, được hỏi riêng cho từng mục.
+    **d)** Công bố tên, hình ảnh, trích dẫn hoặc sản phẩm, được hỏi riêng cho từng mục.
 
 4.  Chủ thể dữ liệu có thể rút lại sự đồng ý vào bất kỳ lúc nào bằng thư điện tử gửi Chương trình. Việc rút lại không ảnh hưởng tới tính hợp pháp của việc xử lý đã thực hiện trước đó. Rút lại sự đồng ý quy định tại khoản 2 Điều này trong thời gian tuyển sinh đồng nghĩa với việc rút hồ sơ; trong thời gian học, Ban Điều hành trao đổi với Học viên về hệ quả trước khi thực hiện.
 
@@ -122,8 +120,8 @@ d\) Công bố tên, hình ảnh, trích dẫn hoặc sản phẩm, được h�
 | Nhóm dữ liệu | Người được truy cập |
 |:---|:---|
 | Hồ sơ tuyển sinh: đơn đăng ký, CV, bài viết, bài làm vòng 2, nhận xét đánh giá | Ban Điều hành; Cố vấn được phân công đánh giá vòng 2 |
-| Đường liên kết và nội dung Hội thoại AI | Chỉ Ban Điều hành |
-| Lựa chọn và tự khai về Đóng góp vì cộng đồng | Chỉ Ban Điều hành |
+| Đường liên kết và nội dung Hội thoại AI | **Chỉ Ban Điều hành** |
+| Lựa chọn và tự khai về Đóng góp vì cộng đồng | **Chỉ Ban Điều hành** |
 | Ghi chú theo dõi tiến độ của từng Học viên | Ban Điều hành; Cố vấn phụ trách Lớp |
 | Bài nộp, nhận xét, khai báo sử dụng AI (không kèm đường liên kết) | Ban Điều hành; Cố vấn, Trợ giảng phụ trách; thành viên cùng nhóm đối với sản phẩm nhóm |
 | Nội dung đăng trên kênh trao đổi chung của Lớp | Học viên và Đội ngũ đồng hành của Lớp |
@@ -139,11 +137,11 @@ d\) Công bố tên, hình ảnh, trích dẫn hoặc sản phẩm, được h�
 
 1.  Chương trình sử dụng tài khoản riêng của Chương trình trên các dịch vụ sau:
 
-a\) Các dịch vụ của Google (thư điện tử, biểu mẫu, bảng tính, lưu trữ tài liệu, họp trực tuyến, lưu bản ghi hình ở chế độ riêng tư) cho tuyển sinh, quản lý hồ sơ, tài liệu và buổi sinh hoạt;
+    **a)** Các dịch vụ của Google (thư điện tử, biểu mẫu, bảng tính, lưu trữ tài liệu, họp trực tuyến, lưu bản ghi hình ở chế độ riêng tư) cho tuyển sinh, quản lý hồ sơ, tài liệu và buổi sinh hoạt;
 
-b\) Discord cho kênh trao đổi và buổi sinh hoạt trực tuyến của Lớp;
+    **b)** Discord cho kênh trao đổi và buổi sinh hoạt trực tuyến của Lớp;
 
-c\) GitHub cho học liệu, mã nguồn và sản phẩm dự án.
+    **c)** GitHub cho học liệu, mã nguồn và sản phẩm dự án.
 
 2.  Máy chủ của các nhà cung cấp nêu trên có thể đặt ngoài lãnh thổ Việt Nam, vì vậy dữ liệu cá nhân có thể được chuyển ra và lưu trữ ở nước ngoài. Chủ thể dữ liệu được thông báo và đồng ý về việc này khi đăng ký. Chương trình thực hiện các nghĩa vụ liên quan đến chuyển dữ liệu cá nhân ra nước ngoài theo quy định của pháp luật.
 

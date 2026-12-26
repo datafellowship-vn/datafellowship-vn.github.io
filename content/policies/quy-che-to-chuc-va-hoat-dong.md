@@ -9,8 +9,6 @@ params:
   toc: true
 ---
 
-Văn bản số 01/2027/QC
-
 ## Lời nói đầu
 
 DATA FELLOWSHIP VIETNAM được khởi xướng bởi những người đang làm nghề dữ liệu, với mong muốn chia sẻ cho sinh viên Việt Nam kinh nghiệm thực tế của nghề: một hệ thống dữ liệu được thiết kế, xây dựng, vận hành và phục vụ phân tích, trí tuệ nhân tạo như thế nào trong doanh nghiệp.
@@ -31,39 +29,39 @@ Quy chế này được ban hành để người tham gia hiểu rõ Chương tr
 
 Trong Quy chế này và các văn bản khác của Chương trình, các từ ngữ dưới đây được hiểu như sau:
 
-1.  Chương trình là DATA FELLOWSHIP VIETNAM, chương trình cố vấn và đào tạo thực hành phi lợi nhuận trong lĩnh vực dữ liệu và trí tuệ nhân tạo (AI) dành cho sinh viên Việt Nam.
+1.  **Chương trình** là DATA FELLOWSHIP VIETNAM, chương trình cố vấn và đào tạo thực hành phi lợi nhuận trong lĩnh vực dữ liệu và trí tuệ nhân tạo (AI) dành cho sinh viên Việt Nam.
 
-2.  Ban Điều hành là những người sáng lập và điều hành Chương trình theo Điều 7 Quy chế này.
+2.  **Ban Điều hành** là những người sáng lập và điều hành Chương trình theo Điều 7 Quy chế này.
 
-3.  Cố vấn (Mentor) là người có chuyên môn được Ban Điều hành mời phụ trách chuyên môn, hướng dẫn và đánh giá Học viên trong một Khóa học hoặc một Lớp. Thành viên Ban Điều hành có thể đồng thời là Cố vấn.
+3.  **Cố vấn** (*Mentor*) là người có chuyên môn được Ban Điều hành mời phụ trách chuyên môn, hướng dẫn và đánh giá Học viên trong một Khóa học hoặc một Lớp. Thành viên Ban Điều hành có thể đồng thời là Cố vấn.
 
-4.  Trợ giảng (Teaching Assistant) là người hỗ trợ Cố vấn trong một Lớp cụ thể.
+4.  **Trợ giảng** (*Teaching Assistant*) là người hỗ trợ Cố vấn trong một Lớp cụ thể.
 
-5.  Khách mời là người được mời chia sẻ chuyên đề trong một hoặc một số buổi sinh hoạt.
+5.  **Khách mời** là người được mời chia sẻ chuyên đề trong một hoặc một số buổi sinh hoạt.
 
-6.  Đội ngũ đồng hành gồm Ban Điều hành, Cố vấn, Trợ giảng và Khách mời.
+6.  **Đội ngũ đồng hành** gồm Ban Điều hành, Cố vấn, Trợ giảng và Khách mời.
 
-7.  Khóa học là một chương trình học có mục tiêu, đề cương và chuẩn đầu ra riêng, được đánh số theo thứ tự: Khóa 01, Khóa 02, Khóa 03.
+7.  **Khóa học** là một chương trình học có mục tiêu, đề cương và chuẩn đầu ra riêng, được đánh số theo thứ tự: Khóa 01, Khóa 02, Khóa 03.
 
-8.  Lớp là một lần tổ chức giảng dạy một Khóa học, ký hiệu K\[số Khóa học\]-\[số thứ tự Lớp\]. Ví dụ: Lớp K01-01 là Lớp đầu tiên của Khóa 01.
+8.  **Lớp** là một lần tổ chức giảng dạy một Khóa học, ký hiệu `K[số Khóa học]-[số thứ tự Lớp]`. Ví dụ: Lớp `K01-01` là Lớp đầu tiên của Khóa 01.
 
-9.  Ứng viên là người nộp hồ sơ đăng ký tham gia một Lớp.
+9.  **Ứng viên** là người nộp hồ sơ đăng ký tham gia một Lớp.
 
-10. Học viên (Fellow) là Ứng viên đã trúng tuyển và xác nhận nhập học, trong thời gian Lớp diễn ra.
+10. **Học viên** (*Fellow*) là Ứng viên đã trúng tuyển và xác nhận nhập học, trong thời gian Lớp diễn ra.
 
-11. Cựu học viên (Alumni) là người từng là Học viên của một Lớp đã kết thúc.
+11. **Cựu học viên** (*Alumni*) là người từng là Học viên của một Lớp đã kết thúc.
 
-12. Sản phẩm học tập là bài làm, mã nguồn, báo cáo, bài trình bày hoặc nội dung khác do Ứng viên, Học viên nộp để được đánh giá, gồm bài dự tuyển, bài thực hành, sản phẩm các mốc dự án và bài thu hoạch.
+12. **Sản phẩm học tập** là bài làm, mã nguồn, báo cáo, bài trình bày hoặc nội dung khác do Ứng viên, Học viên nộp để được đánh giá, gồm bài dự tuyển, bài thực hành, sản phẩm các mốc dự án và bài thu hoạch.
 
-13. Công cụ AI là phần mềm, dịch vụ ứng dụng trí tuệ nhân tạo có khả năng tạo, sửa hoặc gợi ý nội dung như văn bản, mã nguồn, hình ảnh, bao gồm trợ lý hội thoại và công cụ hỗ trợ lập trình.
+13. **Công cụ AI** là phần mềm, dịch vụ ứng dụng trí tuệ nhân tạo có khả năng tạo, sửa hoặc gợi ý nội dung như văn bản, mã nguồn, hình ảnh, bao gồm trợ lý hội thoại và công cụ hỗ trợ lập trình.
 
-14. Hội thoại AI là cuộc trò chuyện hoặc phiên làm việc với Công cụ AI. Đường liên kết hội thoại AI là đường liên kết chia sẻ của Hội thoại AI, hoặc bản xuất của Hội thoại AI khi công cụ không hỗ trợ chia sẻ.
+14. **Hội thoại AI** là cuộc trò chuyện hoặc phiên làm việc với Công cụ AI. **Đường liên kết hội thoại AI** là đường liên kết chia sẻ của Hội thoại AI, hoặc bản xuất của Hội thoại AI khi công cụ không hỗ trợ chia sẻ.
 
-15. Sổ tay Học viên là tài liệu hướng dẫn dành riêng cho Học viên của từng Lớp, gồm lịch học chi tiết, hạn nộp, công cụ, kênh trao đổi, đầu mối liên hệ và các quy trình thường dùng.
+15. **Sổ tay Học viên** là tài liệu hướng dẫn dành riêng cho Học viên của từng Lớp, gồm lịch học chi tiết, hạn nộp, công cụ, kênh trao đổi, đầu mối liên hệ và các quy trình thường dùng.
 
-16. Kênh thông tin chính thức là địa chỉ thư điện tử, trang thông tin và các kênh trao đổi do Ban Điều hành công bố tại trang thông tin chính thức của Chương trình. Thông tin từ nguồn khác không có giá trị thay thế thông tin trên Kênh thông tin chính thức.
+16. **Kênh thông tin chính thức** là địa chỉ thư điện tử, trang thông tin và các kênh trao đổi do Ban Điều hành công bố tại trang thông tin chính thức của Chương trình. Thông tin từ nguồn khác không có giá trị thay thế thông tin trên Kênh thông tin chính thức.
 
-17. Ngày là ngày theo dương lịch. Ngày làm việc là ngày từ thứ Hai đến thứ Sáu, trừ ngày nghỉ lễ, Tết theo quy định của pháp luật Việt Nam. Mọi thời hạn và giờ giấc được tính theo giờ Việt Nam (UTC+7).
+17. **Ngày** là ngày theo dương lịch. **Ngày làm việc** là ngày từ thứ Hai đến thứ Sáu, trừ ngày nghỉ lễ, Tết theo quy định của pháp luật Việt Nam. Mọi thời hạn và giờ giấc được tính theo giờ Việt Nam (UTC+7).
 
 ### Điều 3. Tên gọi, tính chất và vị thế độc lập
 
@@ -81,45 +79,45 @@ Trong Quy chế này và các văn bản khác của Chương trình, các từ 
 
 2.  Mục tiêu của Chương trình:
 
-a\) Giúp Học viên hình thành tư duy làm nghề và năng lực thực hành thông qua dự án gần với thực tế;
+    **a)** Giúp Học viên hình thành tư duy làm nghề và năng lực thực hành thông qua dự án gần với thực tế;
 
-b\) Rèn luyện năng lực tự học, làm việc nhóm và sử dụng công cụ, trong đó có Công cụ AI, một cách hiệu quả và có trách nhiệm;
+    **b)** Rèn luyện năng lực tự học, làm việc nhóm và sử dụng công cụ, trong đó có Công cụ AI, một cách hiệu quả và có trách nhiệm;
 
-c\) Xây dựng cộng đồng học tập cởi mở, an toàn, nơi người học hôm nay có thể trở thành người hướng dẫn ngày mai;
+    **c)** Xây dựng cộng đồng học tập cởi mở, an toàn, nơi người học hôm nay có thể trở thành người hướng dẫn ngày mai;
 
-d\) Hình thành hệ thống học liệu và quy trình có thể kế thừa, cải tiến qua từng Lớp.
+    **d)** Hình thành hệ thống học liệu và quy trình có thể kế thừa, cải tiến qua từng Lớp.
 
 3.  Chương trình không hứa hẹn hay bảo đảm việc làm, thực tập hoặc bất kỳ kết quả nghề nghiệp cụ thể nào.
 
 ### Điều 5. Nguyên tắc hoạt động
 
-1.  Phi lợi nhuận: không thu học phí hay bất kỳ khoản phí nào; không nhận, không giữ tiền của Ứng viên, Học viên hay bất kỳ ai khác.
+1.  **Phi lợi nhuận:** không thu học phí hay bất kỳ khoản phí nào; không nhận, không giữ tiền của Ứng viên, Học viên hay bất kỳ ai khác.
 
-2.  Thực chất: coi trọng năng lực thực hành, sản phẩm thật và sự hiểu biết của người học hơn hình thức, số lượng tài liệu hay chứng nhận.
+2.  **Thực chất:** coi trọng năng lực thực hành, sản phẩm thật và sự hiểu biết của người học hơn hình thức, số lượng tài liệu hay chứng nhận.
 
-3.  Bền vững cho con người: nhịp học, khối lượng công việc và cách vận hành được thiết kế để Học viên và Đội ngũ đồng hành duy trì được song song với việc học tập, công việc chuyên môn và đời sống riêng.
+3.  **Bền vững cho con người:** nhịp học, khối lượng công việc và cách vận hành được thiết kế để Học viên và Đội ngũ đồng hành duy trì được song song với việc học tập, công việc chuyên môn và đời sống riêng.
 
-4.  Trung thực và minh bạch: quyền lợi, kỳ vọng, tiêu chí đánh giá và cách sử dụng dữ liệu được công bố rõ trước khi áp dụng; không phóng đại kết quả hay cơ hội.
+4.  **Trung thực và minh bạch:** quyền lợi, kỳ vọng, tiêu chí đánh giá và cách sử dụng dữ liệu được công bố rõ trước khi áp dụng; không phóng đại kết quả hay cơ hội.
 
-5.  Tôn trọng và hòa nhập: mọi người được đối xử tôn trọng, công bằng, không bị phân biệt đối xử vì giới tính, dân tộc, tôn giáo, vùng miền, hoàn cảnh kinh tế, tình trạng sức khỏe, khuyết tật hay bất kỳ lý do nào khác; mọi câu hỏi, ở bất kỳ trình độ nào, đều được tiếp nhận nghiêm túc.
+5.  **Tôn trọng và hòa nhập:** mọi người được đối xử tôn trọng, công bằng, không bị phân biệt đối xử vì giới tính, dân tộc, tôn giáo, vùng miền, hoàn cảnh kinh tế, tình trạng sức khỏe, khuyết tật hay bất kỳ lý do nào khác; mọi câu hỏi, ở bất kỳ trình độ nào, đều được tiếp nhận nghiêm túc.
 
-6.  Bảo vệ dữ liệu cá nhân: chỉ thu thập dữ liệu cần thiết, sử dụng đúng mục đích đã thông báo và xóa khi hết thời hạn lưu trữ.
+6.  **Bảo vệ dữ liệu cá nhân:** chỉ thu thập dữ liệu cần thiết, sử dụng đúng mục đích đã thông báo và xóa khi hết thời hạn lưu trữ.
 
-7.  Kế thừa và cải tiến: rút kinh nghiệm sau mỗi Lớp để cập nhật văn bản, học liệu và cách vận hành cho các Lớp sau.
+7.  **Kế thừa và cải tiến:** rút kinh nghiệm sau mỗi Lớp để cập nhật văn bản, học liệu và cách vận hành cho các Lớp sau.
 
 ### Điều 6. Hệ thống văn bản và nguyên tắc áp dụng
 
 1.  Hệ thống văn bản công khai của Chương trình gồm:
 
-a\) Quy chế tổ chức và hoạt động (Văn bản số 01/2027/QC);
+    **a)** Quy chế tổ chức và hoạt động;
 
-b\) Chính sách bảo vệ dữ liệu cá nhân (Văn bản số 02/2027/CS);
+    **b)** Chính sách bảo vệ dữ liệu cá nhân;
 
-c\) Nguyên tắc đóng góp vì cộng đồng (Văn bản số 03/2027/NT);
+    **c)** Nguyên tắc đóng góp vì cộng đồng;
 
-d\) [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/) (Văn bản số 04/2027/CTĐT);
+    **d)** [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/);
 
-đ) Thông báo tuyển sinh của từng Lớp và các thông báo khác.
+    **đ)** Thông báo tuyển sinh của từng Lớp và các thông báo khác.
 
 2.  Sổ tay Học viên của từng Lớp hướng dẫn chi tiết việc thực hiện các văn bản nêu tại khoản 1 Điều này và chỉ cung cấp cho Học viên của Lớp đó.
 
@@ -137,31 +135,31 @@ d\) [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/) (Văn bản s�
 
 2.  Ban Điều hành có nhiệm vụ và quyền hạn sau:
 
-a\) Quyết định định hướng phát triển, danh mục Khóa học, kế hoạch mở Lớp và tuyển sinh;
+    **a)** Quyết định định hướng phát triển, danh mục Khóa học, kế hoạch mở Lớp và tuyển sinh;
 
-b\) Ban hành, sửa đổi, bổ sung các văn bản của Chương trình;
+    **b)** Ban hành, sửa đổi, bổ sung các văn bản của Chương trình;
 
-c\) Mời, phân công và chấm dứt hợp tác với Cố vấn, Trợ giảng, Khách mời;
+    **c)** Mời, phân công và chấm dứt hợp tác với Cố vấn, Trợ giảng, Khách mời;
 
-d\) Quyết định kết quả tuyển chọn, công nhận hoàn thành, xử lý vi phạm và giải quyết khiếu nại;
+    **d)** Quyết định kết quả tuyển chọn, công nhận hoàn thành, xử lý vi phạm và giải quyết khiếu nại;
 
-đ) Quản lý tài khoản, dữ liệu, học liệu và tài sản số của Chương trình;
+    **đ)** Quản lý tài khoản, dữ liệu, học liệu và tài sản số của Chương trình;
 
-e\) Đại diện Chương trình trong quan hệ với cá nhân, tổ chức bên ngoài.
+    **e)** Đại diện Chương trình trong quan hệ với cá nhân, tổ chức bên ngoài.
 
 3.  Ban Điều hành phân công mỗi thành viên phụ trách chính một số lĩnh vực công việc. Đầu mối phụ trách từng việc được nêu trong Sổ tay Học viên.
 
 4.  Ban Điều hành làm việc theo nguyên tắc đồng thuận. Các quyết định sau đây phải có sự đồng thuận của tất cả thành viên Ban Điều hành, trừ thành viên có xung đột lợi ích theo Điều 10 Quy chế này:
 
-a\) Ban hành, sửa đổi, bổ sung các văn bản quy định tại các điểm a, b và c khoản 1 Điều 6 Quy chế này;
+    **a)** Ban hành, sửa đổi, bổ sung các văn bản quy định tại các điểm a, b và c khoản 1 Điều 6 Quy chế này;
 
-b\) Tuyển chọn theo diện ngoại lệ quy định tại khoản 5 Điều 16 Quy chế này;
+    **b)** Tuyển chọn theo diện ngoại lệ quy định tại khoản 5 Điều 16 Quy chế này;
 
-c\) Chấm dứt tư cách Học viên;
+    **c)** Chấm dứt tư cách Học viên;
 
-d\) Tạm dừng, rút ngắn hoặc chấm dứt một Lớp;
+    **d)** Tạm dừng, rút ngắn hoặc chấm dứt một Lớp;
 
-đ) Thiết lập quan hệ hợp tác với tổ chức, cá nhân bên ngoài.
+    **đ)** Thiết lập quan hệ hợp tác với tổ chức, cá nhân bên ngoài.
 
 5.  Khi chưa đạt được đồng thuận, vấn đề được tiếp tục trao đổi và hiện trạng được giữ nguyên. Trường hợp cần quyết định ngay để bảo vệ an toàn của người tham gia, áp dụng khoản 4 Điều 40 Quy chế này.
 
@@ -187,15 +185,15 @@ d\) Tạm dừng, rút ngắn hoặc chấm dứt một Lớp;
 
 2.  Thành viên Đội ngũ đồng hành không được:
 
-a\) Nhận tiền, quà tặng hoặc lợi ích vật chất dưới bất kỳ hình thức nào từ Ứng viên, Học viên hoặc người thân của họ; lời cảm ơn, thư tay và sản phẩm tự làm không thuộc trường hợp này;
+    **a)** Nhận tiền, quà tặng hoặc lợi ích vật chất dưới bất kỳ hình thức nào từ Ứng viên, Học viên hoặc người thân của họ; lời cảm ơn, thư tay và sản phẩm tự làm không thuộc trường hợp này;
 
-b\) Lợi dụng vị trí trong Chương trình để mời chào Học viên mua khóa học, sản phẩm, dịch vụ hoặc tham gia hoạt động có mục đích thương mại;
+    **b)** Lợi dụng vị trí trong Chương trình để mời chào Học viên mua khóa học, sản phẩm, dịch vụ hoặc tham gia hoạt động có mục đích thương mại;
 
-c\) Sử dụng dữ liệu, mã nguồn, tài liệu nội bộ của nơi mình làm việc trong học liệu hoặc khi hướng dẫn, trừ khi các nội dung đó đã được phép công khai;
+    **c)** Sử dụng dữ liệu, mã nguồn, tài liệu nội bộ của nơi mình làm việc trong học liệu hoặc khi hướng dẫn, trừ khi các nội dung đó đã được phép công khai;
 
-d\) Thiết lập quan hệ tài chính (như cho vay, vay, góp vốn) hoặc quan hệ tình cảm với Học viên mà mình đang trực tiếp hướng dẫn, đánh giá;
+    **d)** Thiết lập quan hệ tài chính (như cho vay, vay, góp vốn) hoặc quan hệ tình cảm với Học viên mà mình đang trực tiếp hướng dẫn, đánh giá;
 
-đ) Tiết lộ thông tin cá nhân, nhận xét, đánh giá về Ứng viên, Học viên ra ngoài phạm vi công việc cần thiết.
+    **đ)** Tiết lộ thông tin cá nhân, nhận xét, đánh giá về Ứng viên, Học viên ra ngoài phạm vi công việc cần thiết.
 
 3.  Thành viên Đội ngũ đồng hành được tự do tham gia hoạt động chuyên môn khác, kể cả hoạt động có thu nhập, với điều kiện không sử dụng tên gọi, học liệu chưa công khai, dữ liệu hoặc danh sách Học viên của Chương trình cho hoạt động đó.
 
@@ -237,17 +235,17 @@ d\) Thiết lập quan hệ tài chính (như cho vay, vay, góp vốn) hoặc q
 
 1.  Chương trình cam kết:
 
-a\) Công bố đề cương, lịch học, tiêu chí đánh giá và điều kiện hoàn thành trước ngày Lớp bắt đầu;
+    **a)** Công bố đề cương, lịch học, tiêu chí đánh giá và điều kiện hoàn thành trước ngày Lớp bắt đầu;
 
-b\) Tổ chức buổi sinh hoạt theo lịch đã công bố; trường hợp phải hủy, bố trí buổi bù hoặc hình thức thay thế;
+    **b)** Tổ chức buổi sinh hoạt theo lịch đã công bố; trường hợp phải hủy, bố trí buổi bù hoặc hình thức thay thế;
 
-c\) Phản hồi câu hỏi chuyên môn trên kênh hỏi đáp trong thời hạn 02 ngày làm việc;
+    **c)** Phản hồi câu hỏi chuyên môn trên kênh hỏi đáp trong thời hạn 02 ngày làm việc;
 
-d\) Gửi nhận xét đối với sản phẩm các mốc dự án trong thời hạn 07 ngày kể từ hạn nộp;
+    **d)** Gửi nhận xét đối với sản phẩm các mốc dự án trong thời hạn 07 ngày kể từ hạn nộp;
 
-đ) Phản hồi đề nghị liên quan đến việc riêng của Học viên, như xin nghỉ, gia hạn, khó khăn cá nhân, trong thời hạn 01 ngày làm việc;
+    **đ)** Phản hồi đề nghị liên quan đến việc riêng của Học viên, như xin nghỉ, gia hạn, khó khăn cá nhân, trong thời hạn 01 ngày làm việc;
 
-e\) Gửi Thư xác nhận hoặc Thư ghi nhận trong thời hạn 14 ngày kể từ ngày Lớp kết thúc.
+    **e)** Gửi Thư xác nhận hoặc Thư ghi nhận trong thời hạn 14 ngày kể từ ngày Lớp kết thúc.
 
 2.  Đội ngũ đồng hành không có nghĩa vụ phản hồi tin nhắn từ 22 giờ đến 7 giờ sáng hôm sau; Học viên cũng không bị kỳ vọng phản hồi trong khoảng thời gian này.
 
@@ -257,13 +255,13 @@ e\) Gửi Thư xác nhận hoặc Thư ghi nhận trong thời hạn 14 ngày k�
 
 1.  Chương trình không:
 
-a\) Cấp văn bằng, chứng chỉ có giá trị pháp lý hoặc công nhận tín chỉ, kết quả học tập thay cho cơ sở giáo dục;
+    **a)** Cấp văn bằng, chứng chỉ có giá trị pháp lý hoặc công nhận tín chỉ, kết quả học tập thay cho cơ sở giáo dục;
 
-b\) Hứa hẹn, bảo đảm việc làm, thực tập hay thư giới thiệu;
+    **b)** Hứa hẹn, bảo đảm việc làm, thực tập hay thư giới thiệu;
 
-c\) Cung cấp máy tính, phần mềm trả phí, kết nối Internet hoặc hỗ trợ tài chính;
+    **c)** Cung cấp máy tính, phần mềm trả phí, kết nối Internet hoặc hỗ trợ tài chính;
 
-d\) Cung cấp dịch vụ tư vấn tâm lý, pháp lý chuyên nghiệp.
+    **d)** Cung cấp dịch vụ tư vấn tâm lý, pháp lý chuyên nghiệp.
 
 2.  Chương trình sử dụng một số dịch vụ của bên thứ ba như dịch vụ lưu trữ, trao đổi, quản lý mã nguồn và Công cụ AI. Khi các dịch vụ này gián đoạn hoặc thay đổi điều khoản, Chương trình thông báo và điều chỉnh phương án học tập phù hợp, nhưng không chịu trách nhiệm về hoạt động của các dịch vụ đó.
 
@@ -273,25 +271,25 @@ d\) Cung cấp dịch vụ tư vấn tâm lý, pháp lý chuyên nghiệp.
 
 ### Điều 15. Nguyên tắc tuyển sinh
 
-1.  Công khai: đối tượng, tiêu chí, quy trình và lịch tuyển sinh được công bố trong Thông báo tuyển sinh trước khi nhận hồ sơ và không thay đổi theo hướng bất lợi cho Ứng viên trong quá trình tuyển sinh.
+1.  **Công khai:** đối tượng, tiêu chí, quy trình và lịch tuyển sinh được công bố trong Thông báo tuyển sinh trước khi nhận hồ sơ và không thay đổi theo hướng bất lợi cho Ứng viên trong quá trình tuyển sinh.
 
-2.  Không thu phí: Ứng viên không phải nộp bất kỳ khoản phí nào. Đóng góp vì cộng đồng không được đề cập trong quá trình tuyển chọn và không ảnh hưởng tới kết quả tuyển chọn.
+2.  **Không thu phí:** Ứng viên không phải nộp bất kỳ khoản phí nào. Đóng góp vì cộng đồng không được đề cập trong quá trình tuyển chọn và không ảnh hưởng tới kết quả tuyển chọn.
 
-3.  Coi trọng thái độ và tiềm năng: Ứng viên được đánh giá dựa trên mức độ phù hợp với Khóa học, tinh thần tự học, bằng chứng thực hành và tính chân thực của hồ sơ. Điểm trung bình học tập, tên cơ sở đào tạo và hoàn cảnh kinh tế không phải là tiêu chí tuyển chọn.
+3.  **Coi trọng thái độ và tiềm năng:** Ứng viên được đánh giá dựa trên mức độ phù hợp với Khóa học, tinh thần tự học, bằng chứng thực hành và tính chân thực của hồ sơ. Điểm trung bình học tập, tên cơ sở đào tạo và hoàn cảnh kinh tế không phải là tiêu chí tuyển chọn.
 
-4.  Công bằng: mỗi Ứng viên vào vòng 2 được ít nhất 02 người đánh giá; người có xung đột lợi ích không tham gia đánh giá. Hồ sơ có thể được đọc trong thời gian nhận hồ sơ, nhưng kết quả chỉ được quyết định sau khi hết hạn nộp; thời điểm nộp hồ sơ không ảnh hưởng tới kết quả.
+4.  **Công bằng:** mỗi Ứng viên vào vòng 2 được ít nhất 02 người đánh giá; người có xung đột lợi ích không tham gia đánh giá. Hồ sơ có thể được đọc trong thời gian nhận hồ sơ, nhưng kết quả chỉ được quyết định sau khi hết hạn nộp; thời điểm nộp hồ sơ không ảnh hưởng tới kết quả.
 
-5.  Không dùng AI để ra quyết định: Chương trình không đưa hồ sơ, bài làm hay Hội thoại AI của Ứng viên vào Công cụ AI để chấm điểm, xếp hạng hoặc quyết định tuyển chọn.
+5.  **Không dùng AI để ra quyết định:** Chương trình không đưa hồ sơ, bài làm hay Hội thoại AI của Ứng viên vào Công cụ AI để chấm điểm, xếp hạng hoặc quyết định tuyển chọn.
 
-6.  Tôn trọng Ứng viên: mọi Ứng viên đều nhận được thông báo kết quả. Ứng viên tham gia vòng 2 nhưng không trúng tuyển được nhận nhận xét ngắn nếu có đề nghị.
+6.  **Tôn trọng Ứng viên:** mọi Ứng viên đều nhận được thông báo kết quả. Ứng viên tham gia vòng 2 nhưng không trúng tuyển được nhận nhận xét ngắn nếu có đề nghị.
 
 7.  Mỗi người chỉ nộp một hồ sơ cho mỗi Lớp.
 
 ### Điều 16. Quy trình tuyển chọn
 
-1.  Vòng 1, xét hồ sơ: Ứng viên nộp đơn đăng ký trực tuyến, sơ yếu lý lịch (CV) và bài viết ngắn theo đề bài nêu trong Thông báo tuyển sinh.
+1.  **Vòng 1, xét hồ sơ:** Ứng viên nộp đơn đăng ký trực tuyến, sơ yếu lý lịch (CV) và bài viết ngắn theo đề bài nêu trong Thông báo tuyển sinh.
 
-2.  Vòng 2, bài tập và phỏng vấn: Ứng viên vượt qua vòng 1 thực hiện bài tập thực hành tại nhà trong thời hạn quy định và tham gia phỏng vấn trực tuyến khoảng 15 phút. Trong phỏng vấn, Ứng viên có thể được đề nghị giải thích hoặc điều chỉnh bài làm của mình.
+2.  **Vòng 2, bài tập và phỏng vấn:** Ứng viên vượt qua vòng 1 thực hiện bài tập thực hành tại nhà trong thời hạn quy định và tham gia phỏng vấn trực tuyến khoảng 15 phút. Trong phỏng vấn, Ứng viên có thể được đề nghị giải thích hoặc điều chỉnh bài làm của mình.
 
 3.  Việc sử dụng Công cụ AI trong quá trình tuyển sinh thực hiện theo Điều 31 và Điều 32 Quy chế này.
 
@@ -379,15 +377,15 @@ d\) Cung cấp dịch vụ tư vấn tâm lý, pháp lý chuyên nghiệp.
 
 2.  Điều kiện hoàn thành bao gồm tối thiểu các nội dung sau:
 
-a\) Tham gia các buổi sinh hoạt hoặc hoạt động thay thế theo tỷ lệ quy định;
+    **a)** Tham gia các buổi sinh hoạt hoặc hoạt động thay thế theo tỷ lệ quy định;
 
-b\) Hoàn thành số bài thực hành tối thiểu theo quy định;
+    **b)** Hoàn thành số bài thực hành tối thiểu theo quy định;
 
-c\) Đạt yêu cầu tất cả các mốc dự án;
+    **c)** Đạt yêu cầu tất cả các mốc dự án;
 
-d\) Có đóng góp cá nhân kiểm chứng được vào dự án nhóm;
+    **d)** Có đóng góp cá nhân kiểm chứng được vào dự án nhóm;
 
-đ) Nộp bài thu hoạch cá nhân.
+    **đ)** Nộp bài thu hoạch cá nhân.
 
 3.  Vắng mặt có báo trước hoặc trong thời gian tạm nghỉ theo Điều 25 Quy chế này được bù bằng hoạt động thay thế quy định trong Sổ tay Học viên.
 
@@ -479,17 +477,17 @@ d\) Có đóng góp cá nhân kiểm chứng được vào dự án nhóm;
 
 2.  Các hành vi sau đây là vi phạm liêm chính học thuật:
 
-a\) Nộp sản phẩm của người khác, kể cả của Học viên các Lớp trước, như sản phẩm của mình; sao chép mà không ghi nguồn;
+    **a)** Nộp sản phẩm của người khác, kể cả của Học viên các Lớp trước, như sản phẩm của mình; sao chép mà không ghi nguồn;
 
-b\) Không khai báo hoặc khai báo không trung thực việc sử dụng Công cụ AI theo Điều 31 và Điều 32 Quy chế này;
+    **b)** Không khai báo hoặc khai báo không trung thực việc sử dụng Công cụ AI theo Điều 31 và Điều 32 Quy chế này;
 
-c\) Nhờ hoặc thuê người khác làm bài; làm bài thay người khác;
+    **c)** Nhờ hoặc thuê người khác làm bài; làm bài thay người khác;
 
-d\) Chia sẻ đề bài, lời giải của bài dự tuyển khi Chương trình chưa cho phép;
+    **d)** Chia sẻ đề bài, lời giải của bài dự tuyển khi Chương trình chưa cho phép;
 
-đ) Bịa đặt dữ liệu, kết quả, nhật ký thực hiện hoặc lịch sử thay đổi mã nguồn;
+    **đ)** Bịa đặt dữ liệu, kết quả, nhật ký thực hiện hoặc lịch sử thay đổi mã nguồn;
 
-e\) Kê khai không đúng thực tế về đóng góp cá nhân trong dự án nhóm.
+    **e)** Kê khai không đúng thực tế về đóng góp cá nhân trong dự án nhóm.
 
 3.  Người học được tham khảo và sử dụng lại mã nguồn mở, tài liệu công khai với điều kiện ghi rõ nguồn và tuân thủ giấy phép đi kèm.
 
@@ -501,21 +499,21 @@ e\) Kê khai không đúng thực tế về đóng góp cá nhân trong dự án
 
 2.  Khi nộp mỗi Sản phẩm học tập, người học khai báo các nội dung sau:
 
-a\) Có hay không sử dụng Công cụ AI;
+    **a)** Có hay không sử dụng Công cụ AI;
 
-b\) Tên Công cụ AI và mục đích sử dụng, như tìm hiểu khái niệm, gợi ý hướng giải, viết hoặc sửa mã nguồn, gỡ lỗi, soạn hoặc biên tập văn bản;
+    **b)** Tên Công cụ AI và mục đích sử dụng, như tìm hiểu khái niệm, gợi ý hướng giải, viết hoặc sửa mã nguồn, gỡ lỗi, soạn hoặc biên tập văn bản;
 
-c\) Cách người học đã kiểm chứng kết quả do Công cụ AI tạo ra;
+    **c)** Cách người học đã kiểm chứng kết quả do Công cụ AI tạo ra;
 
-d\) Đường liên kết hội thoại AI của các Hội thoại AI đã sử dụng cho Sản phẩm học tập đó, theo Điều 32 Quy chế này.
+    **d)** Đường liên kết hội thoại AI của các Hội thoại AI đã sử dụng cho Sản phẩm học tập đó, theo Điều 32 Quy chế này.
 
 3.  Mức độ sử dụng Công cụ AI đã được khai báo trung thực không tự nó là căn cứ để đánh giá bất lợi. Chương trình đánh giá:
 
-a\) Chất lượng Sản phẩm học tập;
+    **a)** Chất lượng Sản phẩm học tập;
 
-b\) Khả năng người học tự giải thích, kiểm chứng và điều chỉnh Sản phẩm học tập của mình;
+    **b)** Khả năng người học tự giải thích, kiểm chứng và điều chỉnh Sản phẩm học tập của mình;
 
-c\) Cách người học sử dụng Công cụ AI, gồm việc đặt vấn đề, phản biện và kiểm chứng kết quả thay vì sao chép thụ động.
+    **c)** Cách người học sử dụng Công cụ AI, gồm việc đặt vấn đề, phản biện và kiểm chứng kết quả thay vì sao chép thụ động.
 
 4.  Phỏng vấn, trình bày và trao đổi trực tiếp nhằm lắng nghe chính người học suy nghĩ và giải thích. Trong các hoạt động này, người học không sử dụng Công cụ AI, trừ khi người hướng dẫn cho phép.
 
@@ -601,7 +599,7 @@ c\) Cách người học sử dụng Công cụ AI, gồm việc đặt vấn đ
 
 2.  Chương trình không nhận tiền thay, không ấn định mức đóng góp và không yêu cầu nộp chứng từ. Việc thực hiện hay chưa thực hiện cam kết không ảnh hưởng tới kết quả tuyển chọn, đánh giá hay hoàn thành của Học viên.
 
-3.  Nội dung chi tiết được quy định tại Nguyên tắc đóng góp vì cộng đồng (Văn bản số 03/2027/NT).
+3.  Nội dung chi tiết được quy định tại Nguyên tắc đóng góp vì cộng đồng.
 
 ## Chương XI. XỬ LÝ VI PHẠM, XEM XÉT LẠI VÀ KHIẾU NẠI
 
@@ -623,13 +621,13 @@ c\) Cách người học sử dụng Công cụ AI, gồm việc đặt vấn đ
 
 1.  Các biện pháp xử lý đối với Học viên gồm:
 
-a\) Nhắc nhở riêng;
+    **a)** Nhắc nhở riêng;
 
-b\) Nhắc nhở bằng thư điện tử, có thể kèm yêu cầu khắc phục như chỉnh sửa, làm lại Sản phẩm học tập hoặc xin lỗi người bị ảnh hưởng;
+    **b)** Nhắc nhở bằng thư điện tử, có thể kèm yêu cầu khắc phục như chỉnh sửa, làm lại Sản phẩm học tập hoặc xin lỗi người bị ảnh hưởng;
 
-c\) Tạm đình chỉ quyền tham gia một số hoạt động hoặc kênh trao đổi trong thời hạn không quá 02 tuần;
+    **c)** Tạm đình chỉ quyền tham gia một số hoạt động hoặc kênh trao đổi trong thời hạn không quá 02 tuần;
 
-d\) Chấm dứt tư cách Học viên.
+    **d)** Chấm dứt tư cách Học viên.
 
 2.  Đối với Ứng viên, vi phạm liêm chính học thuật hoặc chuẩn mực ứng xử có thể dẫn đến việc dừng xét hồ sơ hoặc hủy kết quả tuyển chọn. Đối với thành viên Đội ngũ đồng hành, biện pháp cao nhất là chấm dứt hợp tác.
 

@@ -13,16 +13,16 @@ params:
 
 Data Fellowship Vietnam thông báo tuyển sinh Lớp K01-01 của Khóa 01: Hệ thống dữ liệu qua góc nhìn Data Engineer, dành cho sinh viên muốn hiểu nghề dữ liệu bằng cách tự tay xây dựng một hệ thống dữ liệu hoàn chỉnh, dưới sự hướng dẫn của những người đang làm nghề.
 
-### Tóm tắt
+## Tóm tắt
 
 | Mục | Thông tin |
 |----|----|
 | Dành cho | Sinh viên đại học từ năm thứ hai, người tốt nghiệp không quá 12 tháng; có nền tảng Python, SQL và cơ sở dữ liệu |
 | Học gì | Dựng một hệ thống dữ liệu từ nguồn tới dashboard và ứng dụng AI, qua góc nhìn Data Engineer |
 | Thời gian | 22/02 – 23/05/2027; sinh hoạt trực tuyến 19:30–21:30 tối thứ Sáu; khoảng 8–10 giờ mỗi tuần |
-| Chi phí | Miễn phí. Chương trình không thu bất kỳ khoản tiền nào |
+| Chi phí | **Miễn phí**. Chương trình không thu bất kỳ khoản tiền nào |
 | Tuyển chọn | Vòng 1: hồ sơ và bài viết ngắn. Vòng 2: bài tập tại nhà và phỏng vấn khoảng 15 phút |
-| Hạn nộp hồ sơ | 23:59 Chủ nhật, 24/01/2027 |
+| Hạn nộp hồ sơ | **23:59 Chủ nhật, 24/01/2027** |
 | Nộp hồ sơ tại | [https://forms.gle/2vqvLkwBfgCMuwbh8](https://forms.gle/2vqvLkwBfgCMuwbh8) |
 
 ## 1. Giới thiệu Chương trình
@@ -43,7 +43,7 @@ Chương trình hoạt động độc lập, không thuộc và không đại di
 
 | Mục | Nội dung |
 |----|----|
-| Khóa học | Khóa 01: Hệ thống dữ liệu qua góc nhìn Data Engineer. Đề cương chi tiết tại [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/) (Văn bản số 04/2027/CTĐT) |
+| Khóa học | Khóa 01: Hệ thống dữ liệu qua góc nhìn Data Engineer. Đề cương chi tiết tại [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/) |
 | Hình thức | Trực tuyến: buổi sinh hoạt hằng tuần, tự học có hướng dẫn, dự án nhóm 3–4 người, hỏi đáp trên kênh trao đổi của Lớp |
 | Thời gian | Tuần định hướng 15/02 – 21/02/2027; học từ 22/02/2027 đến 23/05/2027, gồm 12 tuần học và 01 tuần nghỉ (26/04 – 02/05/2027) |
 | Buổi sinh hoạt | 19:30–21:30 tối thứ Sáu hằng tuần, giờ Việt Nam. Buổi đầu tiên: 19:30 thứ Sáu, 26/02/2027. Buổi trùng ngày nghỉ lễ được dời sang thời điểm khác |
@@ -57,15 +57,15 @@ Chương trình hoạt động độc lập, không thuộc và không đại di
 
 Lớp K01-01 dành cho người đáp ứng đủ các điều kiện sau:
 
-a\) là sinh viên đại học từ năm thứ hai, kể cả sinh viên năm cuối; hoặc đã tốt nghiệp đại học không quá 12 tháng tính đến ngày 24/01/2027 và hiện chưa làm việc toàn thời gian trong lĩnh vực dữ liệu. Không giới hạn ngành học hay trường học;
+- là sinh viên đại học từ năm thứ hai, kể cả sinh viên năm cuối; hoặc đã tốt nghiệp đại học không quá 12 tháng tính đến ngày 24/01/2027 và hiện chưa làm việc toàn thời gian trong lĩnh vực dữ liệu. Không giới hạn ngành học hay trường học;
 
-b\) đủ 18 tuổi trở lên tại thời điểm nộp hồ sơ;
+- **đủ 18 tuổi trở lên** tại thời điểm nộp hồ sơ;
 
-c\) có kiến thức nền về Python (viết hàm, xử lý danh sách và từ điển, đọc ghi tệp), SQL (truy vấn có JOIN, GROUP BY) và cơ sở dữ liệu quan hệ;
+- có kiến thức nền về Python (viết hàm, xử lý danh sách và từ điển, đọc ghi tệp), SQL (truy vấn có `JOIN`, `GROUP BY`) và cơ sở dữ liệu quan hệ;
 
-d\) có thể dành khoảng 8–10 giờ mỗi tuần trong suốt thời gian học và tham gia phần lớn các buổi sinh hoạt tối thứ Sáu theo giờ Việt Nam;
+- có thể dành khoảng **8–10 giờ mỗi tuần** trong suốt thời gian học và tham gia phần lớn các buổi sinh hoạt tối thứ Sáu theo giờ Việt Nam;
 
-đ) có máy tính để thực hành và tài khoản Google để nộp hồ sơ.
+- có máy tính để thực hành và tài khoản Google để nộp hồ sơ.
 
 Khóa 01 không phải khóa nhập môn lập trình. Nếu bạn chưa vững Python và SQL, hãy dành thời gian củng cố và đăng ký ở Lớp sau; chúng tôi rất mong gặp lại bạn.
 
@@ -107,23 +107,23 @@ Quy trình gồm hai vòng. Hồ sơ có thể được đọc trong thời gian
 
 - khai báo sử dụng Công cụ AI theo mục 6.
 
-Đề bài viết: hãy xem phim hoạt hình Kung Fu Panda (phần 1, năm 2008) qua một kênh hợp pháp, sau đó viết một bài từ 300 đến 500 từ gồm hai phần:
+**Đề bài viết:** hãy xem phim hoạt hình *Kung Fu Panda* (phần 1, năm 2008) qua một kênh hợp pháp, sau đó viết một bài từ **300 đến 500 từ** gồm hai phần:
 
-a\) tóm tắt nội dung phim, không quá 100 từ;
+- tóm tắt nội dung phim, **không quá 100 từ**;
 
-b\) cảm nghĩ của bạn, gắn với một trải nghiệm có thật của chính bạn trong học tập hoặc cuộc sống.
+- cảm nghĩ của bạn, gắn với một trải nghiệm có thật của chính bạn trong học tập hoặc cuộc sống.
 
 Bài viết không có đáp án đúng hay sai. Chúng tôi muốn hiểu cách bạn nhìn nhận bản thân, việc học và sự kiên trì, những điều quan trọng không kém kỹ năng chuyên môn.
 
-Tiêu chí đánh giá vòng 1:
+**Tiêu chí đánh giá vòng 1:**
 
-a\) mức độ phù hợp với Khóa học, thể hiện qua kiến thức nền và định hướng học tập trong hồ sơ;
+- mức độ phù hợp với Khóa học, thể hiện qua kiến thức nền và định hướng học tập trong hồ sơ;
 
-b\) bằng chứng tự học và thực hành, như dự án cá nhân, bài tập, sản phẩm đã làm; không yêu cầu kinh nghiệm đi làm;
+- bằng chứng tự học và thực hành, như dự án cá nhân, bài tập, sản phẩm đã làm; không yêu cầu kinh nghiệm đi làm;
 
-c\) bài viết: sự chân thực, khả năng tự nhìn nhận và diễn đạt mạch lạc;
+- bài viết: sự chân thực, khả năng tự nhìn nhận và diễn đạt mạch lạc;
 
-d\) khả năng sắp xếp thời gian cho Khóa học một cách thực tế.
+- khả năng sắp xếp thời gian cho Khóa học một cách thực tế.
 
 Điểm trung bình học tập, tên trường, hoàn cảnh kinh tế và cấu hình máy tính không phải là tiêu chí tuyển chọn.
 
@@ -131,21 +131,21 @@ d\) khả năng sắp xếp thời gian cho Khóa học một cách thực tế.
 
 Ứng viên vượt qua vòng 1 nhận đề bài qua thư điện tử và thực hiện:
 
-a\) bài tập thực hành tại nhà gồm 05 câu: 03 câu lập trình giải thuật và 02 câu về dữ liệu, làm trong khoảng 05 ngày và nộp kèm khai báo sử dụng Công cụ AI qua biểu mẫu gửi cùng đề bài. Thời lượng làm bài ước tính: **180 phút**;
+- bài tập thực hành tại nhà gồm 05 câu: 03 câu lập trình giải thuật và 02 câu về dữ liệu, làm trong khoảng 05 ngày và nộp kèm khai báo sử dụng Công cụ AI qua biểu mẫu gửi cùng đề bài. Thời lượng làm bài ước tính: **180 phút**;
 
-b\) một buổi phỏng vấn trực tuyến khoảng 15 phút để trao đổi về bài làm, cách bạn học và làm việc. Bạn có thể được đề nghị giải thích hoặc điều chỉnh một phần bài làm của mình.
+- một buổi phỏng vấn trực tuyến khoảng **15 phút** để trao đổi về bài làm, cách bạn học và làm việc. Bạn có thể được đề nghị giải thích hoặc điều chỉnh một phần bài làm của mình.
 
 Buổi phỏng vấn không ghi âm, không ghi hình; bạn không bắt buộc bật camera. Mỗi Ứng viên vòng 2 được ít nhất 02 người đánh giá. Ứng viên có lý do chính đáng như ốm đau, việc gia đình hay lịch thi có thể đề nghị đổi lịch phỏng vấn hoặc gia hạn bài tập không quá 02 ngày; đề nghị được gửi trước thời hạn, mỗi Ứng viên được đề nghị một lần và không cần nộp minh chứng.
 
-Tiêu chí đánh giá vòng 2:
+**Tiêu chí đánh giá vòng 2:**
 
-a\) cách tiếp cận và tính đúng đắn của lời giải;
+- cách tiếp cận và tính đúng đắn của lời giải;
 
-b\) khả năng tự giải thích, kiểm chứng và điều chỉnh bài làm;
+- khả năng tự giải thích, kiểm chứng và điều chỉnh bài làm;
 
-c\) cách sử dụng Công cụ AI, nếu có: đặt vấn đề, phản biện và kiểm chứng thay vì sao chép thụ động;
+- cách sử dụng Công cụ AI, nếu có: đặt vấn đề, phản biện và kiểm chứng thay vì sao chép thụ động;
 
-d\) tinh thần học hỏi và cách đón nhận góp ý.
+- tinh thần học hỏi và cách đón nhận góp ý.
 
 ### Kết quả và danh sách chờ
 
@@ -155,19 +155,23 @@ d\) tinh thần học hỏi và cách đón nhận góp ý.
 
 Biết dùng AI tốt là một năng lực nghề nghiệp, và nền móng của năng lực ấy là sự hiểu biết của chính bạn. AI có thể viết hộ một đoạn mã, nhưng không thể hiểu hộ bạn: khi pipeline lỗi hay một con số trên dashboard sai, người lần ra nguyên nhân vẫn là bạn. Vì vậy, trong suốt quá trình tuyển sinh và học tập, bạn được tự do sử dụng Công cụ AI, với điều kiện khai báo trung thực và tự chịu trách nhiệm về bài làm của mình.
 
-Khi nộp mỗi bài, bạn khai báo:
+**Khi nộp mỗi bài, bạn khai báo:**
 
-a\) có hay không sử dụng Công cụ AI;
+- có hay không sử dụng Công cụ AI;
 
-b\) tên công cụ và mục đích sử dụng, như tìm hiểu khái niệm, gợi ý hướng giải, viết hoặc sửa mã, gỡ lỗi, biên tập câu chữ;
+- tên công cụ và mục đích sử dụng, như tìm hiểu khái niệm, gợi ý hướng giải, viết hoặc sửa mã, gỡ lỗi, biên tập câu chữ;
 
-c\) cách bạn đã kiểm chứng kết quả do AI tạo ra;
+- cách bạn đã kiểm chứng kết quả do AI tạo ra;
 
-d\) đường liên kết chia sẻ tới các hội thoại AI đã dùng cho bài đó. Nếu công cụ không có chức năng chia sẻ, bạn gửi bản xuất dạng văn bản, PDF hoặc ảnh chụp màn hình.
+- đường liên kết chia sẻ tới các hội thoại AI đã dùng cho bài đó. Nếu công cụ không có chức năng chia sẻ, bạn gửi bản xuất dạng văn bản, PDF hoặc ảnh chụp màn hình.
 
-Ví dụ khai báo: “Có sử dụng. Công cụ: một trợ lý AI dạng hội thoại. Mục đích: hỏi lại cách dùng window function và nhờ gợi ý tối ưu một truy vấn. Kiểm chứng: chạy truy vấn trên dữ liệu mẫu, đối chiếu với cách tính thủ công và tài liệu chính thức của PostgreSQL.” Nếu không dùng AI, bạn chỉ cần chọn “Không sử dụng”.
+**Ví dụ khai báo:**
 
-Vì sao chúng tôi đề nghị chia sẻ hội thoại AI? Hội thoại cho thấy cách bạn đặt vấn đề, phản biện và kiểm chứng, những điều mà bài nộp cuối cùng không thể hiện hết. Nhờ đó, việc đánh giá khách quan hơn và chúng tôi góp ý được cho bạn cách học cùng AI hiệu quả hơn. Mức độ sử dụng AI được khai báo trung thực không bị đánh giá bất lợi. Khai báo không trung thực hoặc không khai báo là vi phạm liêm chính học thuật.
+> “Có sử dụng. **Công cụ:** một trợ lý AI dạng hội thoại. **Mục đích:** hỏi lại cách dùng window function và nhờ gợi ý tối ưu một truy vấn. **Kiểm chứng:** chạy truy vấn trên dữ liệu mẫu, đối chiếu với cách tính thủ công và tài liệu chính thức của PostgreSQL.”
+
+Nếu không dùng AI, bạn chỉ cần chọn “Không sử dụng”.
+
+**Vì sao chúng tôi đề nghị chia sẻ hội thoại AI?** Hội thoại cho thấy cách bạn đặt vấn đề, phản biện và kiểm chứng, những điều mà bài nộp cuối cùng không thể hiện hết. Nhờ đó, việc đánh giá khách quan hơn và chúng tôi góp ý được cho bạn cách học cùng AI hiệu quả hơn. Mức độ sử dụng AI được khai báo trung thực không bị đánh giá bất lợi. Khai báo không trung thực hoặc không khai báo là vi phạm liêm chính học thuật.
 
 Hội thoại AI của bạn được tôn trọng và bảo vệ như sau:
 
@@ -191,11 +195,11 @@ Bảng dưới đây là nguồn thông tin chính thức về lịch tuyển si
 |----|----|
 | Nhận hồ sơ vòng 1 | Từ 01/01/2027 đến 23:59 Chủ nhật, 24/01/2027 |
 | Thông báo kết quả vòng 1 và gửi đề bài vòng 2 | Thứ Sáu, 29/01/2027 |
-| Hạn nộp bài tập vòng 2 | 23:59 Thứ Tư, 03/02/2027 |
+| Hạn nộp bài tập vòng 2 | **23:59 Thứ Tư, 03/02/2027** |
 | Nghỉ Tết Nguyên đán | 04/02 – 10/02/2027. Thư gửi trong thời gian này được phản hồi từ 11/02/2027 |
 | Phỏng vấn vòng 2 | 11/02 – 14/02/2027 |
 | Thông báo kết quả cuối cùng | Thứ Hai, 15/02/2027 |
-| Hạn xác nhận nhập học | 23:59 Thứ Năm, 18/02/2027 |
+| Hạn xác nhận nhập học | **23:59 Thứ Năm, 18/02/2027** |
 | Tuần định hướng | 15/02 – 21/02/2027 |
 | Bắt đầu Tuần 1 | Thứ Hai, 22/02/2027 |
 | Buổi sinh hoạt đầu tiên (khai giảng) | 19:30 Thứ Sáu, 26/02/2027 |
@@ -209,15 +213,15 @@ Lịch chi tiết từng buổi sinh hoạt và hạn nộp bài trong thời gi
 
 ## 8. Hướng dẫn nộp hồ sơ
 
-Bước 1. Đọc Thông báo này cùng [Quy chế tổ chức và hoạt động](/policies/quy-che-to-chuc-va-hoat-dong/), [Chính sách bảo vệ dữ liệu cá nhân](/policies/chinh-sach-bao-ve-du-lieu-ca-nhan/) và [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/).
+**Bước 1.** Đọc Thông báo này cùng [Quy chế tổ chức và hoạt động](/policies/quy-che-to-chuc-va-hoat-dong/), [Chính sách bảo vệ dữ liệu cá nhân](/policies/chinh-sach-bao-ve-du-lieu-ca-nhan/) và [Chương trình đào tạo](/courses/chuong-trinh-dao-tao/).
 
-Bước 2. Chuẩn bị CV dạng PDF, khuyến nghị không quá 02 trang. Bạn có thể lược bỏ ảnh, ngày sinh, địa chỉ, số điện thoại và điểm trung bình; Chương trình không dùng các thông tin này để đánh giá.
+**Bước 2.** Chuẩn bị CV dạng PDF, khuyến nghị không quá 02 trang. Bạn có thể lược bỏ ảnh, ngày sinh, địa chỉ, số điện thoại và điểm trung bình; Chương trình không dùng các thông tin này để đánh giá.
 
-Bước 3. Xem phim và viết bài theo đề bài tại mục 5. Nếu có sử dụng Công cụ AI, chuẩn bị nội dung khai báo và đường liên kết hội thoại theo mục 6.
+**Bước 3.** Xem phim và viết bài theo đề bài tại mục 5. Nếu có sử dụng Công cụ AI, chuẩn bị nội dung khai báo và đường liên kết hội thoại theo mục 6.
 
-Bước 4. Đăng nhập tài khoản Google và điền biểu mẫu đăng ký: [https://forms.gle/zjhk5R9dJJ4i5416A](https://forms.gle/zjhk5R9dJJ4i5416A). Nếu đã chuẩn bị xong CV và bài viết, bạn cần khoảng 20 phút để điền biểu mẫu. Mỗi người nộp một hồ sơ; bạn có thể chỉnh sửa câu trả lời đến hạn nộp.
+**Bước 4.** Đăng nhập tài khoản Google và điền biểu mẫu đăng ký: [https://forms.gle/zjhk5R9dJJ4i5416A](https://forms.gle/zjhk5R9dJJ4i5416A). Nếu đã chuẩn bị xong CV và bài viết, bạn cần khoảng 20 phút để điền biểu mẫu. Mỗi người nộp một hồ sơ; bạn có thể chỉnh sửa câu trả lời đến hạn nộp.
 
-Bước 5. Kiểm tra hộp thư, kể cả thư mục Spam hoặc Quảng cáo, để nhận bản sao câu trả lời và các thông báo tiếp theo.
+**Bước 5.** Kiểm tra hộp thư, kể cả thư mục Spam hoặc Quảng cáo, để nhận bản sao câu trả lời và các thông báo tiếp theo.
 
 Biểu mẫu yêu cầu đăng nhập tài khoản Google để tải tệp CV lên; địa chỉ thư điện tử của tài khoản được ghi nhận tự động. Muốn rút hồ sơ, bạn gửi thư điện tử tới địa chỉ chính thức của Chương trình; hồ sơ được xóa trong 07 ngày.
 
@@ -231,7 +235,7 @@ Chương trình không thu học phí và không nhận tiền dưới bất k�
 
 - đóng góp khoảng 8 giờ công sức tình nguyện, như làm Trợ giảng cho Lớp sau.
 
-Cam kết này không được hỏi trong quá trình tuyển chọn và không ảnh hưởng tới kết quả tuyển chọn, đánh giá hay hoàn thành. Chương trình không hỏi số tiền và không nhận chứng từ. Chi tiết tại [Nguyên tắc đóng góp vì cộng đồng](/policies/nguyen-tac-dong-gop/) (Văn bản số 03/2027/NT).
+Cam kết này không được hỏi trong quá trình tuyển chọn và không ảnh hưởng tới kết quả tuyển chọn, đánh giá hay hoàn thành. Chương trình không hỏi số tiền và không nhận chứng từ. Chi tiết tại [Nguyên tắc đóng góp vì cộng đồng](/policies/nguyen-tac-dong-gop/).
 
 ## 10. Dữ liệu cá nhân
 
@@ -245,7 +249,7 @@ Cam kết này không được hỏi trong quá trình tuyển chọn và không
 
 - Bạn có quyền xem, chỉnh sửa, yêu cầu xóa dữ liệu và rút lại sự đồng ý bằng thư điện tử gửi Chương trình. Chương trình xác nhận đã nhận yêu cầu trong 02 ngày làm việc và hoàn tất trong 07 ngày.
 
-Chi tiết tại Chính sách bảo vệ dữ liệu cá nhân (Văn bản số 02/2027/CS).
+Chi tiết tại Chính sách bảo vệ dữ liệu cá nhân.
 
 ## 11. Câu hỏi thường gặp
 
@@ -311,12 +315,12 @@ Không. Chương trình hoạt động độc lập, do các thành viên Ban Đ
 
 ## 12. Liên hệ
 
-- Thư điện tử: [datafellowship.vn@gmail.com](mailto:datafellowship.vn@gmail.com)
+- **Thư điện tử:** [datafellowship.vn@gmail.com](mailto:datafellowship.vn@gmail.com)
 
-- Trang thông tin chính thức: [https://datafellowship-vn.github.io/](/)
+- **Trang thông tin chính thức:** [https://datafellowship-vn.github.io/](/)
 
 Chúng tôi phản hồi thư trong khoảng 02 ngày làm việc. Chương trình chỉ liên hệ với Ứng viên qua Kênh thông tin chính thức.
 
 Chúng tôi mong nhận được hồ sơ của bạn.
 
-*Ban Điều hành Data Fellowship Vietnam*
+*Ban Điều hành DATA FELLOWSHIP VIETNAM*

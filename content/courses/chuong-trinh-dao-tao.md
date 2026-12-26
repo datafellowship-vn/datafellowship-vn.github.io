@@ -7,8 +7,6 @@ params:
   toc: true
 ---
 
-Văn bản số 04/2027/CTĐT
-
 Chương trình đào tạo của DATA FELLOWSHIP VIETNAM gồm nhiều Khóa học nối tiếp nhau, đi từ bức tranh toàn cảnh của một hệ thống dữ liệu tới nền tảng dữ liệu sẵn sàng cho AI. Mỗi Khóa học xoay quanh một dự án làm theo nhóm, chạy được trên máy tính cá nhân, để người học hiểu nghề bằng cách tự tay làm.
 
 Văn bản này công bố lộ trình chung, đề cương chi tiết của Khóa 01 và định hướng của các khóa tiếp theo (Khóa 02, Khóa 03,…). Thời gian, quy mô và lịch học của từng Lớp được công bố trong [Thông báo tuyển sinh](/announcements/) và Sổ tay Học viên. Các thuật ngữ được hiểu theo [Quy chế tổ chức và hoạt động](/policies/quy-che-to-chuc-va-hoat-dong/) của Chương trình (sau đây gọi là Quy chế).
@@ -25,13 +23,13 @@ Văn bản này công bố lộ trình chung, đề cương chi tiết của Kh�
 
 ### Chọn Khóa học phù hợp
 
-Bạn đang học về dữ liệu nhưng chưa hình dung công việc thực tế, hoặc chưa rõ mình hợp với vai trò nào trong các vai trò Data Analyst, Analytics Engineer, Data Engineer hay AI Product: hãy bắt đầu từ Khóa 01.
+Bạn đang học về dữ liệu nhưng chưa hình dung công việc thực tế, hoặc chưa rõ mình hợp với vai trò nào trong các vai trò Data Analyst, Analytics Engineer, Data Engineer hay AI Product: hãy bắt đầu từ **Khóa 01**.
 
-Bạn đã hoàn thành Khóa 01, hoặc đã có trải nghiệm thực tế tương đương, và muốn đi sâu vào Data Engineering: Khóa 02 là bước tiếp theo khi mở tuyển sinh.
+Bạn đã hoàn thành Khóa 01, hoặc đã có trải nghiệm thực tế tương đương, và muốn đi sâu vào Data Engineering: **Khóa 02** là bước tiếp theo khi mở tuyển sinh.
 
-Bạn đã vững Data Engineering và muốn tập trung vào dữ liệu cho AI cùng quản trị dữ liệu: Khóa 03 là lựa chọn phù hợp khi mở tuyển sinh.
+Bạn đã vững Data Engineering và muốn tập trung vào dữ liệu cho AI cùng quản trị dữ liệu: **Khóa 03** là lựa chọn phù hợp khi mở tuyển sinh.
 
-Khóa 01 không phải khóa nhập môn lập trình. Người học cần có sẵn nền tảng Python, SQL và cơ sở dữ liệu ở mức cơ bản. Điều kiện tham gia Khóa 02, Khóa 03 được nêu trong đề cương khi công bố.
+Khóa 01 **không phải khóa nhập môn lập trình**. Người học cần có sẵn nền tảng Python, SQL và cơ sở dữ liệu ở mức cơ bản. Điều kiện tham gia Khóa 02, Khóa 03 được nêu trong đề cương khi công bố.
 
 ## 2. Khóa 01: Hệ thống dữ liệu qua góc nhìn Data Engineer
 
@@ -44,7 +42,7 @@ Khóa 01 không phải khóa nhập môn lập trình. Người học cần có 
 | Hình thức | Trực tuyến. Mỗi tuần có 01 buổi sinh hoạt trực tuyến khoảng 2 giờ vào buổi tối; hỏi đáp không đồng bộ trên kênh trao đổi của Lớp. |
 | Kiến thức nền | Python, SQL và cơ sở dữ liệu quan hệ ở mức cơ bản. CLI, Docker và Git được hướng dẫn làm quen trong tuần định hướng. |
 | Dự án | Dựng hệ thống dữ liệu cho một cửa hàng thời trang bán hàng đa kênh bằng công cụ mã nguồn mở, chạy trên máy tính cá nhân bằng Docker. |
-| Học liệu | Slide, tài liệu từng tuần và bộ bài thực hành data-serving-for-ai. |
+| Học liệu | Slide, tài liệu từng tuần và bộ bài thực hành `data-serving-for-ai`. |
 | Ngôn ngữ | Tiếng Việt; thuật ngữ chuyên ngành giữ nguyên tiếng Anh. |
 | Chi phí | Không thu học phí. Công cụ sử dụng là phần mềm mã nguồn mở hoặc gói miễn phí của nhà cung cấp. Cấu hình máy tính khuyến nghị được nêu trong Thông báo tuyển sinh. |
 
@@ -58,13 +56,13 @@ Thứ hai, nhìn toàn bộ hệ thống dữ liệu từ góc nhìn Data Engine
 
 Học viên hoàn thành Khóa 01 có khả năng:
 
-a\) vẽ và giải thích một hệ thống dữ liệu từ nguồn tới sản phẩm, gồm cả phần vận hành và quản trị;
+- vẽ và giải thích một hệ thống dữ liệu từ nguồn tới sản phẩm, gồm cả phần vận hành và quản trị;
 
-b\) cùng nhóm tự dựng một hệ thống dữ liệu hoàn chỉnh ở quy mô nhỏ: nạp, lưu trữ, biến đổi, phục vụ dữ liệu, có dashboard BI và ứng dụng AI;
+- cùng nhóm tự dựng một hệ thống dữ liệu hoàn chỉnh ở quy mô nhỏ: nạp, lưu trữ, biến đổi, phục vụ dữ liệu, có dashboard BI và ứng dụng AI;
 
-c\) kiểm tra chất lượng dữ liệu, kiểm chứng kết quả do mô hình và Công cụ AI tạo ra trước khi sử dụng;
+- kiểm tra chất lượng dữ liệu, kiểm chứng kết quả do mô hình và Công cụ AI tạo ra trước khi sử dụng;
 
-d\) nêu được mỗi vai trò nhận gì, giao gì, dùng công cụ nào, và xác định được hướng học tiếp của bản thân.
+- nêu được mỗi vai trò nhận gì, giao gì, dùng công cụ nào, và xác định được hướng học tiếp của bản thân.
 
 ### 2.4. Dự án xuyên suốt
 
@@ -88,23 +86,23 @@ Bảng dưới đây là bộ công cụ (techstack) dự kiến; danh sách nà
 |----|----|----|----|
 | Chuẩn bị | Định hướng | Làm quen công cụ, kênh trao đổi; cài đặt môi trường thực hành |  |
 | 1 · Bức tranh và dữ liệu vào hệ thống | 1 | Ngành dữ liệu và bức tranh một hệ thống dữ liệu |  |
-|  | 2 | Nguồn dữ liệu |  |
-|  | 3 | Ingestion |  |
-|  | 4 | Storage | Mốc 1 |
+| ^ | 2 | Nguồn dữ liệu |  |
+| ^ | 3 | Ingestion |  |
+| ^ | 4 | Storage | Mốc 1 |
 | 2 · Biến dữ liệu thành thứ dùng được | 5 | Transform và data modeling |  |
-|  | 6 | Câu hỏi kinh doanh, metric và BI |  |
-|  | 7 | AI processor: biến dữ liệu phi cấu trúc thành bảng |  |
-|  | 8 | Data Serving cho AI | Mốc 2 |
+| ^ | 6 | Câu hỏi kinh doanh, metric và BI |  |
+| ^ | 7 | AI processor: biến dữ liệu phi cấu trúc thành bảng |  |
+| ^ | 8 | Data Serving cho AI | Mốc 2 |
 | 3 · Ứng dụng, vận hành, định hướng | 9 | AI consumer và sản phẩm AI |  |
-|  | 10 | Operation: vận hành pipeline |  |
-|  | 11 | Data Governance và AI operator |  |
-|  | 12 | Demo dự án và định hướng vai trò | Mốc 3 |
+| ^ | 10 | Operation: vận hành pipeline |  |
+| ^ | 11 | Data Governance và AI operator |  |
+| ^ | 12 | Demo dự án và định hướng vai trò | Mốc 3 |
 
 Mỗi Lớp có 01 tuần nghỉ, bố trí trùng dịp nghỉ lễ hoặc mùa thi tùy lịch của Lớp. Vị trí tuần nghỉ và ngày cụ thể của từng tuần được công bố trong Sổ tay Học viên.
 
 ### 2.6. Đánh giá
 
-Khóa học đánh giá qua ba mốc dự án nhóm. Mỗi mốc có kết quả Đạt hoặc Chưa đạt, kèm nhận xét; mốc Chưa đạt được nộp lại một lần trong thời hạn 07 ngày kể từ ngày nhận nhận xét, theo Điều 21 Quy chế.
+Khóa học đánh giá qua ba mốc dự án nhóm. Mỗi mốc có kết quả *Đạt* hoặc *Chưa đạt*, kèm nhận xét; mốc Chưa đạt được nộp lại một lần trong thời hạn 07 ngày kể từ ngày nhận nhận xét, theo Điều 21 Quy chế.
 
 | Mốc | Thời điểm | Sản phẩm nộp | Cách kiểm tra |
 |----|----|----|----|
@@ -120,17 +118,17 @@ Mỗi Sản phẩm học tập được nộp kèm khai báo sử dụng Công c
 
 Học viên được cấp Thư xác nhận hoàn thành khi đáp ứng đủ các điều kiện sau:
 
-a\) hoàn thành tối thiểu 10/12 check-in tuần. Một check-in tuần gồm việc tham gia buổi sinh hoạt hoặc xem bản ghi, và gửi cập nhật ngắn về tiến độ theo mẫu trong Sổ tay Học viên;
+- hoàn thành tối thiểu **10/12 check-in tuần**. Một check-in tuần gồm việc tham gia buổi sinh hoạt hoặc xem bản ghi, và gửi cập nhật ngắn về tiến độ theo mẫu trong Sổ tay Học viên;
 
-b\) hoàn thành tối thiểu 80% số bài thực hành được giao;
+- hoàn thành tối thiểu **80%** số bài thực hành được giao;
 
-c\) cả ba mốc dự án đạt yêu cầu;
+- **cả ba mốc dự án** đạt yêu cầu;
 
-d\) có đóng góp cá nhân kiểm chứng được vào dự án nhóm, thể hiện qua lịch sử thay đổi mã nguồn, tài liệu và bảng phân công;
+- có đóng góp cá nhân kiểm chứng được vào dự án nhóm, thể hiện qua lịch sử thay đổi mã nguồn, tài liệu và bảng phân công;
 
-đ) nộp bài thu hoạch cá nhân khoảng 600–1.000 từ về những điều đã học, vai trò nghề nghiệp phù hợp và kế hoạch học tiếp.
+- nộp bài thu hoạch cá nhân khoảng **600–1.000 từ** về những điều đã học, vai trò nghề nghiệp phù hợp và kế hoạch học tiếp.
 
-Vắng mặt có báo trước hoặc trong thời gian tạm nghỉ được bù bằng hoạt động thay thế nêu trong Sổ tay Học viên. Học viên chưa đủ điều kiện khi Lớp kết thúc có thể hoàn thành phần còn thiếu trong thời hạn 04 tuần theo Điều 23 Quy chế. Đóng góp vì cộng đồng không phải là điều kiện hoàn thành.
+Vắng mặt có báo trước hoặc trong thời gian tạm nghỉ được bù bằng hoạt động thay thế nêu trong Sổ tay Học viên. Học viên chưa đủ điều kiện khi Lớp kết thúc có thể hoàn thành phần còn thiếu trong thời hạn **04 tuần** theo Điều 23 Quy chế. Đóng góp vì cộng đồng không phải là điều kiện hoàn thành.
 
 ## 3. Nội dung chi tiết từng tuần
 
@@ -139,7 +137,7 @@ Vắng mặt có báo trước hoặc trong thời gian tạm nghỉ được b�
 | Hạng mục | Nội dung |
 |----|----|
 | Hoạt động | Nhận quyền truy cập kênh trao đổi và kho học liệu của Lớp; đọc Sổ tay Học viên; giới thiệu bản thân với Lớp. |
-| Thực hành | Bắt đầu Lab 0: cài đặt môi trường bằng docker compose và mở giao diện các công cụ. Lab 0 hoàn thành trong Tuần 1. |
+| Thực hành | Bắt đầu **Lab 0:** cài đặt môi trường bằng `docker compose` và mở giao diện các công cụ. Lab 0 hoàn thành trong Tuần 1. |
 | Mục tiêu | Biết nơi tìm thông tin và nơi đặt câu hỏi; máy tính cá nhân sẵn sàng cho môi trường thực hành. |
 
 *Giai đoạn 1 · Bức tranh và dữ liệu vào hệ thống: hiểu một hệ thống dữ liệu gồm những gì và đưa được dữ liệu từ nguồn vào hệ thống.*
@@ -169,7 +167,7 @@ Vắng mặt có báo trước hoặc trong thời gian tạm nghỉ được b�
 | Hạng mục | Nội dung |
 |----|----|
 | Kiến thức | Batch và streaming; full load và incremental; CDC (change data capture). Chạy lại không nhân đôi dữ liệu: idempotent, phân vùng (partition) theo ngày. Vì sao vùng raw giữ nguyên dữ liệu nguồn trước khi xử lý. |
-| Thực hành | Lab 1: nạp tệp từ object storage (Ceph) vào PostgreSQL; chạy lại lần nạp và kiểm tra số dòng không đổi. |
+| Thực hành | **Lab 1:** nạp tệp từ object storage (Ceph) vào PostgreSQL; chạy lại lần nạp và kiểm tra số dòng không đổi. |
 | Mục tiêu tuần | Chọn được cách nạp phù hợp cho từng nguồn và giải thích lý do; pipeline nạp chạy lại nhiều lần mà kết quả không đổi. |
 | Dự án | Pipeline nạp dữ liệu nguồn vào vùng raw. |
 | Vai trò liên quan | DE |
@@ -179,9 +177,9 @@ Vắng mặt có báo trước hoặc trong thời gian tạm nghỉ được b�
 | Hạng mục | Nội dung |
 |----|----|
 | Kiến thức | Object storage, database, data warehouse, data lake, lakehouse. Định dạng tệp CSV, JSON, Parquet; lưu theo hàng và theo cột. Tổ chức dữ liệu theo vùng raw, staging, mart; quy ước đặt tên và phân quyền theo vùng. |
-| Thực hành | Quan sát cách dữ liệu được tổ chức trên Ceph theo thư mục dt= và trong các schema của PostgreSQL; so sánh dung lượng và tốc độ đọc giữa các định dạng tệp. |
+| Thực hành | Quan sát cách dữ liệu được tổ chức trên Ceph theo thư mục `dt=` và trong các schema của PostgreSQL; so sánh dung lượng và tốc độ đọc giữa các định dạng tệp. |
 | Mục tiêu tuần | Giải thích được vì sao một hệ thống cần nhiều vùng lưu trữ; chọn được nơi lưu và định dạng phù hợp cho từng loại dữ liệu của cửa hàng. |
-| Dự án | Mốc 1: dữ liệu đi từ nguồn vào vùng raw, kèm tài liệu mô tả nguồn và sơ đồ lưu trữ. |
+| Dự án | **Mốc 1:** dữ liệu đi từ nguồn vào vùng raw, kèm tài liệu mô tả nguồn và sơ đồ lưu trữ. |
 | Vai trò liên quan | DE |
 
 *Giai đoạn 2 · Biến dữ liệu thành thứ dùng được: làm sạch, mô hình hóa, định nghĩa metric, dùng AI xử lý dữ liệu phi cấu trúc và phục vụ dữ liệu cho AI.*
@@ -190,8 +188,8 @@ Vắng mặt có báo trước hoặc trong thời gian tạm nghỉ được b�
 
 | Hạng mục | Nội dung |
 |----|----|
-| Kiến thức | ETL và ELT; biến đổi dữ liệu bằng SQL. Mô hình hình sao (star schema): bảng fact, bảng dimension, grain. Kiểm thử dữ liệu: unique, not null, quan hệ giữa các bảng; tài liệu đi cùng mã nguồn. dbt: model, test, tài liệu, lineage. |
-| Thực hành | Lab 2: làm sạch dữ liệu và dựng mô hình hình sao bằng dbt; viết test cho các lỗi đã phát hiện ở Tuần 2. |
+| Kiến thức | ETL và ELT; biến đổi dữ liệu bằng SQL. Mô hình hình sao (star schema): bảng fact, bảng dimension, grain. Kiểm thử dữ liệu: `unique`, `not null`, quan hệ giữa các bảng; tài liệu đi cùng mã nguồn. dbt: model, test, tài liệu, lineage. |
+| Thực hành | **Lab 2:** làm sạch dữ liệu và dựng mô hình hình sao bằng dbt; viết test cho các lỗi đã phát hiện ở Tuần 2. |
 | Mục tiêu tuần | Chọn được grain cho bảng fact và giải thích được; mọi lỗi nguồn ghi nhận ở Tuần 2 đều có test phát hiện. |
 | Dự án | Vùng staging và mart của cửa hàng, có test. |
 | Vai trò liên quan | AE, DE |
@@ -211,7 +209,7 @@ Vắng mặt có báo trước hoặc trong thời gian tạm nghỉ được b�
 | Hạng mục | Nội dung |
 |----|----|
 | Kiến thức | Ba vai trò của AI trong hệ thống dữ liệu: processor, consumer, operator. AI processor: OCR, trích xuất thuộc tính, phân loại, phân tích cảm xúc (sentiment). Kết quả của mô hình cũng là dữ liệu: cần kiểm tra, ghi nguồn và chạy lại được. Giới hạn khi gọi mô hình: hạn mức (quota), chi phí, độ trễ. |
-| Thực hành | Lab 3: dùng hàm AI trong SQL để chuyển bình luận thành bảng. Lab 4: trích xuất thuộc tính sản phẩm bằng notebook. Lab 5: đọc ảnh phiếu nhập kho thành bảng. |
+| Thực hành | **Lab 3:** dùng hàm AI trong SQL để chuyển bình luận thành bảng. **Lab 4:** trích xuất thuộc tính sản phẩm bằng notebook. **Lab 5:** đọc ảnh phiếu nhập kho thành bảng. |
 | Mục tiêu tuần | Đặt được bước AI processor vào đúng vị trí trong pipeline; kiểm tra được kết quả của mô hình bằng SQL trước khi sử dụng. |
 | Dự án | Ít nhất một bước AI processor chạy trong pipeline của cửa hàng. |
 | Vai trò liên quan | DE, AI Product |
@@ -221,9 +219,9 @@ Vắng mặt có báo trước hoặc trong thời gian tạm nghỉ được b�
 | Hạng mục | Nội dung |
 |----|----|
 | Kiến thức | Bốn hình dạng dữ liệu: bảng, vector, graph, semantic layer, và loại câu hỏi mà mỗi hình dạng trả lời. Bảng feature cho mô hình học máy: dạng bảng có thêm trục thời gian; feature store giữ lịch sử để huấn luyện đúng thời điểm và giữ giá trị mới nhất để dự đoán. Mọi hình dạng đều dựng từ cùng một data warehouse. Metadata đi cùng dữ liệu. |
-| Thực hành | Lab 6: đồng bộ văn bản sang Qdrant để tìm kiếm theo ngữ nghĩa. Lab 7: đồng bộ dữ liệu dạng graph sang Neo4j. Lab 8: xây dựng semantic layer bằng dbt MetricFlow. Lab 8b: bảng feature theo ngày bằng dbt và feature store bằng Feast. |
+| Thực hành | **Lab 6:** đồng bộ văn bản sang Qdrant để tìm kiếm theo ngữ nghĩa. **Lab 7:** đồng bộ dữ liệu dạng graph sang Neo4j. **Lab 8:** xây dựng semantic layer bằng dbt MetricFlow. Lab 8b: bảng feature theo ngày bằng dbt và feature store bằng Feast. |
 | Mục tiêu tuần | Chọn được hình dạng dữ liệu phù hợp cho một câu hỏi cho trước; đồng bộ được dữ liệu từ data warehouse sang vector database và graph database; lấy được tập huấn luyện với feature đúng thời điểm của từng mẫu. |
-| Dự án | Mốc 2: mart có test, bộ định nghĩa metric, dashboard, semantic layer, ít nhất một bước AI processor và một hình dạng dữ liệu cho AI. |
+| Dự án | **Mốc 2:** mart có test, bộ định nghĩa metric, dashboard, semantic layer, ít nhất một bước AI processor và một hình dạng dữ liệu cho AI. |
 | Vai trò liên quan | DE, AE, AI Product |
 
 *Giai đoạn 3 · Ứng dụng, vận hành, định hướng: dựng sản phẩm AI trên dữ liệu, vận hành và quản trị hệ thống, chọn vai trò nghề nghiệp.*
@@ -233,7 +231,7 @@ Vắng mặt có báo trước hoặc trong thời gian tạm nghỉ được b�
 | Hạng mục | Nội dung |
 |----|----|
 | Kiến thức | Agent: mô hình, công cụ (tool), phiên hội thoại. Agent truy vấn số liệu qua semantic layer thay vì tự viết SQL. Trợ lý sử dụng đồng thời vector, graph và bảng. Quyền của agent: chỉ đọc, chỉ thấy phần dữ liệu cần thiết. |
-| Thực hành | Lab 9: agent truy vấn số liệu qua semantic layer. Lab 10: trợ lý mua sắm sử dụng vector, graph và bảng. |
+| Thực hành | **Lab 9:** agent truy vấn số liệu qua semantic layer. **Lab 10:** trợ lý mua sắm sử dụng vector, graph và bảng. |
 | Mục tiêu tuần | Giải thích được vì sao agent nên dùng semantic layer cho câu hỏi về số liệu; phát hiện được khi agent trả lời sai và xác định nguyên nhân do dữ liệu hay do mô hình. |
 | Dự án | Một sản phẩm AI của cửa hàng chạy trên dữ liệu của nhóm. |
 | Vai trò liên quan | AI Product, DE |
@@ -253,7 +251,7 @@ Vắng mặt có báo trước hoặc trong thời gian tạm nghỉ được b�
 | Hạng mục | Nội dung |
 |----|----|
 | Kiến thức | Metadata, data catalog, lineage. Phân quyền, dữ liệu cá nhân (PII) và che dữ liệu (masking). Người chịu trách nhiệm cho từng bảng (data owner). AI operator: agent đọc metadata để kiểm kê, truy vết lineage, chẩn đoán lỗi. |
-| Thực hành | Lab 11: nạp metadata và lineage vào OpenMetadata; agent vận hành ở chế độ chỉ đọc. Gắn mô tả, owner và nhãn PII cho các bảng của nhóm. |
+| Thực hành | **Lab 11:** nạp metadata và lineage vào OpenMetadata; agent vận hành ở chế độ chỉ đọc. Gắn mô tả, owner và nhãn PII cho các bảng của nhóm. |
 | Mục tiêu tuần | Truy vết được một con số trên dashboard ngược về tận tệp nguồn; liệt kê được bảng nào chứa dữ liệu cá nhân và ai được quyền đọc. |
 | Dự án | Catalog của cửa hàng có mô tả, owner, lineage và nhãn PII. |
 | Vai trò liên quan | DE, DA, AI Product |
@@ -263,9 +261,9 @@ Vắng mặt có báo trước hoặc trong thời gian tạm nghỉ được b�
 | Hạng mục | Nội dung |
 |----|----|
 | Kiến thức | Nhìn lại toàn hệ thống: mỗi phần đã làm thuộc khối nào, gắn với vai trò nào. Lộ trình học tiếp cho từng vai trò. |
-| Thực hành | Trình diễn toàn bộ hệ thống của nhóm. Lab 12: dọn dẹp môi trường. |
+| Thực hành | Trình diễn toàn bộ hệ thống của nhóm. **Lab 12:** dọn dẹp môi trường. |
 | Mục tiêu tuần | Trình bày được hệ thống của nhóm từ nguồn tới sản phẩm AI; mỗi Học viên xác định được vai trò muốn theo đuổi và bước tiếp theo. |
-| Dự án | Mốc 3: trình diễn toàn bộ hệ thống. Học viên không thể tham dự buổi trình diễn vì lý do chính đáng được bố trí hình thức thay thế. |
+| Dự án | **Mốc 3:** trình diễn toàn bộ hệ thống. Học viên không thể tham dự buổi trình diễn vì lý do chính đáng được bố trí hình thức thay thế. |
 | Vai trò liên quan | Mọi vai trò |
 
 ### Định hướng vai trò nghề nghiệp
