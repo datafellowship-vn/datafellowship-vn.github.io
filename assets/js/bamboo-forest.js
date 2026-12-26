@@ -101,6 +101,7 @@ let particleCounts;
 let stalkScale = 1;
 let swarmSize = offsets.length;
 const rest = { x: 108, y: 74, reveal: 0 };
+let bendX = rest.x;
 const light = { ...rest };
 let target = rest;
 let frame;
@@ -188,19 +189,19 @@ function drawShadows() {
 }
 
 function stalkBend(x, strength) {
-  const distance = light.x - x;
-  const proximity = Math.max(0, 1 - Math.abs(distance) / 110);
-  let bend = motion.matches ? 0 : Math.tanh(distance / 30) * proximity * light.reveal * strength;
+  const distance = bendX - x;
+  const proximity = Math.max(0, 1 - Math.abs(distance) / 60);
+  let bend = motion.matches ? 0 : Math.tanh(distance / 16) * proximity * light.reveal * strength;
   if (!motion.matches && events.vortexX !== undefined) {
     const offset = (x - events.vortexX) / 52;
     bend += 19 * offset * Math.exp(-offset * offset);
   }
-  return Math.round((bend - effects.wind * 2) * 2) / 2;
+  return Math.round((bend - effects.windAt(x) * 2) * 2) / 2;
 }
 
 function paintShadows() {
   const funnel = events.vortexX === undefined ? '' : Math.round(events.vortexX);
-  const key = `${Math.round(light.x)}:${Math.round(light.y)}:${light.reveal.toFixed(2)}:${Math.round(effects.wind * 20)}:${motion.matches}:${funnel}`;
+  const key = `${Math.round(light.x)}:${Math.round(light.y)}:${Math.round(bendX)}:${light.reveal.toFixed(2)}:${effects.windKey}:${motion.matches}:${funnel}`;
   if (key === shadowKey) return;
 
   const shadowX = snap(light.x);
@@ -833,6 +834,9 @@ function tick(now) {
 
   const follow = 1 - Math.exp(-elapsed / 95);
 
+  // Let the shadows return home without bending every stalk along the way.
+  if (target.reveal) bendX += (target.x - bendX) * follow;
+
   for (const axis of ['x', 'y', 'reveal']) {
     light[axis] += (target[axis] - light[axis]) * follow;
 
@@ -861,6 +865,7 @@ function syncAnimation() {
 }
 
 function aim(next) {
+  if (next.reveal && (!target.reveal || Math.abs(next.x - bendX) > 60)) bendX = next.x;
   target = next;
 
   if (motion.matches) {

@@ -81,8 +81,9 @@ export function forestEvents(scene, motion, ground) {
     vortexX = undefined;
     layers.clear();
     group.replaceChildren();
-    control.title = labels[mode] || originalLabel;
-    control.setAttribute('aria-label', control.title);
+    if (labels[mode]) control.title = labels[mode];
+    else control.removeAttribute('title');
+    control.setAttribute('aria-label', labels[mode] || originalLabel);
     if (!renderers[mode]) return;
     if (changing) fadeIn = group.animate({ opacity: [0, 1] }, 240);
 

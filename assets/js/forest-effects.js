@@ -46,6 +46,8 @@ export function forestEffects(scene, ground, motion) {
   let nextLeaf = 1;
   let nextGustLeaf = 0;
   let wind = 0;
+  let gust = 0;
+  let gustX = 0;
   let previousMove;
   let pulses = [];
   let delivery;
@@ -204,7 +206,7 @@ export function forestEffects(scene, ground, motion) {
     fading.clear();
     paused.clear();
     leaves.length = 0;
-    wind = 0;
+    wind = gust = 0;
     nextLeaf = time;
     draw(foliage, '');
     resetWeather();
@@ -232,7 +234,8 @@ export function forestEffects(scene, ground, motion) {
       const dt = now - previousMove.now;
       const velocity = (x - previousMove.x) / Math.max(12, dt);
       if (dt < 150 && Math.abs(velocity) > .45) {
-        wind = Math.max(-1, Math.min(1, velocity / 2));
+        gustX = x;
+        gust = Math.max(-1, Math.min(1, velocity / 2));
         if (time >= nextGustLeaf) {
           shed(grove.find(s => Math.abs(s.x - x) < 48));
           nextGustLeaf = time + .18;
@@ -240,6 +243,11 @@ export function forestEffects(scene, ground, motion) {
       }
     }
     previousMove = { x, now };
+  }
+
+  function windAt(x) {
+    if (!gust) return wind;
+    return wind + gust * Math.max(0, 1 - Math.abs(x - gustX) / 60);
   }
 
   function weather(dt) {
@@ -271,7 +279,7 @@ export function forestEffects(scene, ground, motion) {
       const age = (drop.y - drop.floor) / drop.speed;
       if (age < 0) {
         const drift = spring ? Math.sin(time * 2 + drop.speed) * 32 : -12;
-        if (!binary) drop.x += (wind * 80 + drift) * dt;
+        if (!binary) drop.x += (windAt(drop.x) * 80 + drift) * dt;
         water += point(drop.x, drop.y) + drop.shape;
       } else if (!spring && !binary && age < .22) {
         const t = age / .22;
@@ -289,7 +297,7 @@ export function forestEffects(scene, ground, motion) {
     for (let i = leaves.length - 1; i >= 0; i--) {
       const leaf = leaves[i];
       const sway = Math.sin(time * 3 + leaf.phase);
-      leaf.x += (wind * 150 + sway * 48) * dt;
+      leaf.x += (windAt(leaf.x) * 150 + sway * 48) * dt;
       leaf.y += leaf.speed * dt;
       if (leaf.y > ground + 30) leaves.splice(i, 1);
       else path += point(leaf.x, leaf.y) + (sway > 0 ? 'h5v2h-3v2h-5v-2h3Z' : 'h-5v2h3v2h5v-2h-3Z');
@@ -325,7 +333,10 @@ export function forestEffects(scene, ground, motion) {
     let breeze = 0;
     if (mode === 'wind') breeze = .55 + .4 * Math.sin(time * 2.4);
     if (mode === 'storm') breeze = .9 + .55 * Math.sin(time * 3);
-    wind += (breeze - wind) * (1 - Math.exp(-dt * 3));
+    const decay = Math.exp(-dt * 3);
+    wind += (breeze - wind) * (1 - decay);
+    gust *= decay;
+    if (Math.abs(gust) < .01) gust = 0;
     weather(dt);
 
     let lights = '';
@@ -407,7 +418,8 @@ export function forestEffects(scene, ground, motion) {
 
   return {
     resize, reset, breeze, pulse, send, advance, propagate,
-    get wind() { return wind; },
+    windAt,
+    get windKey() { return `${Math.round(wind * 20)}:${Math.round(gustX)}:${Math.round(gust * 20)}`; },
     isTransferring(ant) { return delivery?.from === ant || delivery?.to === ant; },
   };
 }
